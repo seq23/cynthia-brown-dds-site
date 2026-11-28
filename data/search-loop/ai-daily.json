@@ -518,6 +518,24 @@
         "since": "2026-11-26T21:37:44.708Z",
         "until": "2026-11-27T21:37:44.708Z"
       }
+    },
+    "2026-11-28": {
+      "ai_visitors": {
+        "total": 0,
+        "by_engine": {},
+        "by_path": {},
+        "source": "web-analytics"
+      },
+      "ai_bot_hits": {
+        "total": 16,
+        "by_bot": {
+          "ChatGPT-User (ChatGPT fetch)": 1,
+          "OAI-SearchBot (ChatGPT search)": 2,
+          "Amazonbot": 4,
+          "ClaudeBot": 7,
+          "GPTBot (OpenAI training)": 2
+        }
+      }
     }
   }
 }
