@@ -555,6 +555,10 @@
           "Amazonbot": 12,
           "GPTBot (OpenAI training)": 1
         }
+      },
+      "window": {
+        "since": "2026-11-28T20:52:39.118Z",
+        "until": "2026-11-29T20:52:39.118Z"
       }
     }
   }
