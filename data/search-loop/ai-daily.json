@@ -540,6 +540,22 @@
         "since": "2026-11-27T20:33:06.837Z",
         "until": "2026-11-28T20:33:06.837Z"
       }
+    },
+    "2026-11-29": {
+      "ai_visitors": {
+        "total": 0,
+        "by_engine": {},
+        "by_path": {},
+        "source": "web-analytics"
+      },
+      "ai_bot_hits": {
+        "total": 16,
+        "by_bot": {
+          "OAI-SearchBot (ChatGPT search)": 3,
+          "Amazonbot": 12,
+          "GPTBot (OpenAI training)": 1
+        }
+      }
     }
   }
 }
