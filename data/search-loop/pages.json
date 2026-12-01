@@ -37,6 +37,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 4,
+          "position": 46.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "indexnow_at": "2026-11-02",
@@ -83,6 +95,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -139,12 +163,25 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 10,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "indexnow_at": "2026-11-02",
       "inspected_at": "2026-11-16",
       "indexed": true,
-      "indexed_at": "2026-11-16"
+      "indexed_at": "2026-11-16",
+      "winner": "2026-11-30"
     },
     {
       "slug": "dental-anxiety-in-adults",
@@ -178,6 +215,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -222,6 +271,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "indexnow_at": "2026-11-02",
@@ -263,12 +324,29 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 24,
+          "position": 84.8,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "indexnow_at": "2026-11-02",
       "inspected_at": "2026-11-16",
       "indexed": true,
-      "indexed_at": "2026-11-16"
+      "indexed_at": "2026-11-16",
+      "extra_queries": [
+        "porcelain veneers vs composite bonding",
+        "composite resin bonding vs veneers",
+        "composite teeth bonding vs veneers"
+      ]
     },
     {
       "slug": "dental-olive-branch-ms",
@@ -302,6 +380,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-11-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 5,
+          "position": 18.4,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -1049,6 +1139,132 @@
       "indexed": true,
       "indexed_at": "2026-11-18",
       "winner": "2026-11-18"
+    },
+    {
+      "slug": "dr-cynthia-brown",
+      "query": "dr cynthia brown",
+      "lane": "can_be_one",
+      "score": 45.5,
+      "scores": {
+        "striking": 43.8,
+        "can_be_one": 45.5
+      },
+      "reasons": [
+        "easy-win neighbour of \"dr cynthia brown southaven\" (top 2 with 25 impressions)",
+        "weak top 10 (0.23): 2 directories, 0 forums, 0 off-target national, 0 thin or old, 5 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 11,
+        "gsc_impressions": 4,
+        "gsc_page": "https://cynthiabrowndds.com/about/",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "dr cynthia brown southaven",
+          "why": "top 2 with 25 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.23,
+          "counts": {
+            "results": 10,
+            "directories": 2,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 5
+          },
+          "reasons": [
+            "top 10: 2 directories, 0 forums, 0 off-target national, 0 thin or old, 5 answer the exact question"
+          ]
+        }
+      },
+      "rel": "questions/dr-cynthia-brown/index.html",
+      "route": "/questions/dr-cynthia-brown/",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "published_at": "2026-11-30",
+      "status": "live",
+      "hash": "24941f02444bb9bb056e3dab68a4277c4116d28481f34e3aa09f4f81c7c2c7b2",
+      "model": "free-route",
+      "facts": [
+        "https://www.nidcr.nih.gov/health-info/oral-hygiene",
+        "https://www.ada.org/resources/ada-library/oral-health-topics/home-care"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/can-dental-implants-cause-anxiety/index.html",
+          "route": "/questions/can-dental-implants-cause-anxiety/",
+          "before_hash": "88d99fc11e174751bdbd76ee54f382d96733cf2e7299e617f172692ae7323ac4",
+          "after_hash": "2151753253d63477db4258b6f31193fc413fa332f313bd334bbf9e0de6896be0"
+        },
+        {
+          "rel": "questions/can-dentist-give-anxiety-meds/index.html",
+          "route": "/questions/can-dentist-give-anxiety-meds/",
+          "before_hash": "fcc597d32fe3cd18a8f89c551abd0a493994b1681c4675b47e7daa4008af5dd7",
+          "after_hash": "5b743c08f177e08023d63e202334360bf1cf558412f1c5be08050f654ce68b2e"
+        }
+      ],
+      "checks": {},
+      "gate_notes": [
+        "b1 title does not put the search first"
+      ]
+    },
+    {
+      "slug": "dentist-office-in-memphis-tn",
+      "query": "dentist office in memphis tn",
+      "lane": "can_be_one",
+      "score": 40,
+      "scores": {
+        "striking": 25,
+        "can_be_one": 40
+      },
+      "reasons": [
+        "no site page answers this 4-word question, and the site holds its parts at position 7.4",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "bing_suggest": true,
+        "local": true,
+        "unanswered": {
+          "words": 4,
+          "covered": 0.25,
+          "parts_best_position": 7.4,
+          "parts_rows": 1
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 1
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
+          ]
+        }
+      },
+      "rel": "questions/dentist-office-in-memphis-tn/index.html",
+      "route": "/questions/dentist-office-in-memphis-tn/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
+      "published_at": "2026-11-30",
+      "status": "live",
+      "hash": "1498767af1a520d262c443173cf05decc1de6d1bdd80cb77e3c2887dc4acf091",
+      "model": "free-route",
+      "facts": [
+        "https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth",
+        "https://www.cdc.gov/oral-health/about/index.html"
+      ],
+      "linked_from": [],
+      "checks": {}
     }
   ],
   "dropped": [
@@ -1222,6 +1438,30 @@
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1)"
       ]
+    },
+    {
+      "query": "dr cynthia brown southaven",
+      "at": "2026-11-30",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.ada.org/resources/ada-library/oral-health-topics/checkups (HTTP 404); https://www.cdc.gov/fluoridation/basics/index.htm (HTTP 404)"
+      ]
+    },
+    {
+      "query": "dr cynthia brown olive branch",
+      "at": "2026-11-30",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.mouthhealthy.org/all-topics-a-z/dental-visits (HTTP 404); https://www.cdc.gov/oralhealth/basics/adult-oral-health/index.html (HTTP 404)"
+      ]
+    },
+    {
+      "query": "good smile website down",
+      "at": "2026-11-30",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search term 'good smile website down' refers to an unrelated third-party brand or portal issue and does not relate t"
+      ]
     }
   ],
   "redirected": [
@@ -1294,6 +1534,36 @@
       "matched_by": "high token overlap (0.75 >= 0.6)",
       "matched_text": "what causes dental anxiety",
       "stage": "draft"
+    },
+    {
+      "query": "porcelain veneers vs composite bonding",
+      "at": "2026-11-30",
+      "url": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
+      "route": "/questions/veneers-vs-composite-bonding/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "matched_text": "veneers vs composite bonding",
+      "stage": "search"
+    },
+    {
+      "query": "composite resin bonding vs veneers",
+      "at": "2026-11-30",
+      "url": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
+      "route": "/questions/veneers-vs-composite-bonding/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "matched_text": "veneers vs composite bonding",
+      "stage": "search"
+    },
+    {
+      "query": "composite teeth bonding vs veneers",
+      "at": "2026-11-30",
+      "url": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
+      "route": "/questions/veneers-vs-composite-bonding/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "matched_text": "veneers vs composite bonding",
+      "stage": "search"
     }
   ]
 }

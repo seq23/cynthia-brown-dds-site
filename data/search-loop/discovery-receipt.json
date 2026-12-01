@@ -1,14 +1,14 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "cynthiabrowndds.com",
-  "week": "2026-W48",
-  "generated_at": "2026-11-23T23:56:57.763Z",
+  "week": "2026-W49",
+  "generated_at": "2026-12-01T02:16:19.245Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
     "searchconsole.googleapis.com": {
-      "calls": 1,
-      "ok": 1,
+      "calls": 2,
+      "ok": 2,
       "failed": 0,
       "cost_usd": 0
     },
@@ -31,23 +31,24 @@
       "cost_usd": 0
     },
     "api.search.brave.com": {
-      "calls": 15,
-      "ok": 15,
+      "calls": 5,
+      "ok": 5,
       "failed": 0,
       "cost_usd": 0
     }
   },
   "sources": {
-    "search_console": "ok: 52 rows",
+    "search_console": "ok: 62 rows",
+    "comparison_pull": "ok: 4 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 4 easy win(s) in Search Console",
+    "easy_wins": "ok: 6 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 68 of 150 (free model)",
-    "top10": "ok: 15 top-10 read(s) via brave"
+    "relevance_screen": "ok: kept 89 of 150 (free model)",
+    "top10": "ok: 5 top-10 read(s) via brave"
   },
   "seeds": {
-    "planned": 697,
+    "planned": 705,
     "asked": 40,
     "topics": 14,
     "topics_asked": 14,
@@ -55,16 +56,26 @@
     "priority_targets": 0
   },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls (40 of 697 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (40 of 705 planned questions asked)"
   ],
-  "competition": "ok: 15 top-10 read(s) via brave",
+  "competition": "ok: 5 top-10 read(s) via brave",
+  "comparison": {
+    "pulled": "ok: 4 row(s)",
+    "candidates": 3,
+    "confirmed": 3,
+    "queued": [
+      "porcelain veneers vs composite bonding",
+      "composite resin bonding vs veneers",
+      "composite teeth bonding vs veneers"
+    ]
+  },
   "lanes": {
     "ratio": {
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 7,
-    "striking": 61,
+    "can_be_one": 6,
+    "striking": 83,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -73,8 +84,8 @@
     }
   },
   "counts": {
-    "candidates": 356,
-    "targets": 68,
+    "candidates": 366,
+    "targets": 89,
     "strengthen_candidates": 17,
     "dropped_shared_audience": 0
   }
