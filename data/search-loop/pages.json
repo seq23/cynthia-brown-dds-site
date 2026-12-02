@@ -234,7 +234,14 @@
       "indexnow_at": "2026-11-02",
       "inspected_at": "2026-11-16",
       "indexed": true,
-      "indexed_at": "2026-11-16"
+      "indexed_at": "2026-11-16",
+      "refreshed": {
+        "at": "2026-12-02",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); shape: the body needs at least one list or table (give one section \"bullets\")"
+        ]
+      }
     },
     {
       "slug": "teeth-whitening-options-at-dentist",
@@ -452,6 +459,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 5,
+          "position": 8.8,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -500,6 +519,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 20,
+          "position": 23.9,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -544,6 +575,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 42,
+          "position": 9.9,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -607,6 +650,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 86,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -662,6 +717,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -721,6 +788,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 70,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -787,6 +866,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 33,
+          "position": 18,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -846,6 +937,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -901,6 +1004,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 1,
+          "position": 11,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -961,6 +1076,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 8.7,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "indexnow_at": "2026-11-03",
@@ -1015,6 +1142,18 @@
           "checkpoint": "w2",
           "lane": "striking",
           "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 19,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1025,7 +1164,17 @@
       "indexnow_at": "2026-11-05",
       "inspected_at": "2026-11-18",
       "indexed": true,
-      "indexed_at": "2026-11-18"
+      "indexed_at": "2026-11-18",
+      "modified_at": "2026-12-02",
+      "strengthen": {
+        "at": "2026-12-02",
+        "before_hash": "04ff420bb86f1f5bb06653db409bc00b74fd0be72060c8077bda67e9af71426e",
+        "after_hash": "ddfaa3226c092a9ea305cb39d4212dc09e65dd90da0a69eeaa33fe30730de4cc",
+        "baseline_position": 19,
+        "queries": [
+          "fear of dentist rogers ar"
+        ]
+      }
     },
     {
       "slug": "can-dentist-give-anxiety-meds",
@@ -1061,6 +1210,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 3,
+          "impressions": 195,
+          "position": 8.2,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -1124,6 +1285,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        },
+        "w4": {
+          "at": "2026-12-02",
+          "source": "search_console",
+          "clicks": 1,
+          "impressions": 66,
+          "position": 11.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w4",
           "lane": "striking",
           "top3": false
         }
@@ -1209,7 +1382,8 @@
       "checks": {},
       "gate_notes": [
         "b1 title does not put the search first"
-      ]
+      ],
+      "indexnow_at": "2026-12-02"
     },
     {
       "slug": "dentist-office-in-memphis-tn",
@@ -1264,7 +1438,8 @@
         "https://www.cdc.gov/oral-health/about/index.html"
       ],
       "linked_from": [],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-02"
     }
   ],
   "dropped": [
