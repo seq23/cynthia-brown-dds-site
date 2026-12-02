@@ -597,6 +597,10 @@
           "GPTBot (OpenAI training)": 1,
           "DuckAssistBot": 2
         }
+      },
+      "window": {
+        "since": "2026-12-01T11:18:09.213Z",
+        "until": "2026-12-02T11:18:09.213Z"
       }
     }
   }
