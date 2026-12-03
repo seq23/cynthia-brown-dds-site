@@ -618,6 +618,10 @@
           "PerplexityBot": 3,
           "GPTBot (OpenAI training)": 1
         }
+      },
+      "window": {
+        "since": "2026-12-02T15:21:08.716Z",
+        "until": "2026-12-03T15:21:08.716Z"
       }
     }
   }
