@@ -59,7 +59,14 @@
       ],
       "inspected_at": "2026-11-16",
       "indexed": true,
-      "indexed_at": "2026-11-16"
+      "indexed_at": "2026-11-16",
+      "refreshed": {
+        "at": "2026-12-04",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: shape: the body needs at least one list or table (give one section \"bullets\")"
+        ]
+      }
     },
     {
       "slug": "how-to-ease-dental-anxiety",
