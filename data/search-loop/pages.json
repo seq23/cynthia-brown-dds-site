@@ -364,7 +364,14 @@
         "porcelain veneers vs composite bonding",
         "composite resin bonding vs veneers",
         "composite teeth bonding vs veneers"
-      ]
+      ],
+      "refreshed": {
+        "at": "2026-12-06",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: facts: needs at least 2 distinct sources whose URLs answered 200 (found 1)"
+        ]
+      }
     },
     {
       "slug": "dental-olive-branch-ms",
