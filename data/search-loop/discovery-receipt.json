@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "cynthiabrowndds.com",
-  "week": "2026-W49",
-  "generated_at": "2026-12-01T02:16:19.245Z",
+  "week": "2026-W50",
+  "generated_at": "2026-12-08T02:06:47.260Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
@@ -19,46 +19,46 @@
       "cost_usd": 0
     },
     "suggestqueries.google.com": {
-      "calls": 40,
-      "ok": 40,
+      "calls": 77,
+      "ok": 77,
       "failed": 0,
       "cost_usd": 0
     },
     "api.bing.com": {
-      "calls": 40,
-      "ok": 40,
-      "failed": 0,
+      "calls": 3,
+      "ok": 0,
+      "failed": 3,
       "cost_usd": 0
     },
     "api.search.brave.com": {
-      "calls": 5,
-      "ok": 5,
+      "calls": 15,
+      "ok": 15,
       "failed": 0,
       "cost_usd": 0
     }
   },
   "sources": {
-    "search_console": "ok: 62 rows",
+    "search_console": "ok: 72 rows",
     "comparison_pull": "ok: 4 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 6 easy win(s) in Search Console",
+    "easy_wins": "ok: 7 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
-    "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 89 of 150 (free model)",
-    "top10": "ok: 5 top-10 read(s) via brave"
+    "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
+    "relevance_screen": "ok: kept 124 of 150 (free model)",
+    "top10": "ok: 15 top-10 read(s) via brave"
   },
   "seeds": {
-    "planned": 705,
-    "asked": 40,
+    "planned": 700,
+    "asked": 77,
     "topics": 14,
     "topics_asked": 14,
     "priority_topics": 0,
     "priority_targets": 0
   },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls (40 of 705 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (77 of 700 planned questions asked)"
   ],
-  "competition": "ok: 5 top-10 read(s) via brave",
+  "competition": "ok: 15 top-10 read(s) via brave",
   "comparison": {
     "pulled": "ok: 4 row(s)",
     "candidates": 3,
@@ -74,8 +74,8 @@
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 6,
-    "striking": 83,
+    "can_be_one": 8,
+    "striking": 116,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -84,9 +84,9 @@
     }
   },
   "counts": {
-    "candidates": 366,
-    "targets": 89,
-    "strengthen_candidates": 17,
+    "candidates": 182,
+    "targets": 124,
+    "strengthen_candidates": 9,
     "dropped_shared_audience": 0
   }
 }

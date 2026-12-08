@@ -1,23 +1,22 @@
 {
   "schema": "search-loop-targets-v1",
   "site": "cynthiabrowndds.com",
-  "week": "2026-W49",
-  "generated_at": "2026-12-01T02:16:19.245Z",
+  "week": "2026-W50",
+  "generated_at": "2026-12-08T02:06:47.260Z",
   "sources": {
-    "search_console": "ok: 62 rows",
+    "search_console": "ok: 72 rows",
     "comparison_pull": "ok: 4 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 6 easy win(s) in Search Console",
+    "easy_wins": "ok: 7 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
-    "api.bing.com": "ok",
-    "relevance_screen": "ok: kept 89 of 150 (free model)",
-    "top10": "ok: 5 top-10 read(s) via brave"
+    "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
+    "relevance_screen": "ok: kept 124 of 150 (free model)",
+    "top10": "ok: 15 top-10 read(s) via brave"
   },
   "targets": [
     {
       "query": "porcelain veneers vs composite bonding",
       "variants": [
-        "composite bonding vs porcelain veneers",
         "porcelain veneers or composite bonding"
       ],
       "signals": {
@@ -27,15 +26,14 @@
         "comparison_position": 75.6,
         "comparison_impressions": 7,
         "comparison_page": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
-        "bing_suggest": true,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 40,
+        "striking": 25,
         "can_be_one": 0
       },
-      "score": 40,
+      "score": 25,
       "kind": "new",
       "lane": "striking",
       "reasons": [
@@ -108,64 +106,90 @@
         "neighbour": {
           "sim": 0.75,
           "of": "dr cynthia brown",
-          "why": "top 2 with 1 impressions"
+          "why": "top 1 with 1 impressions"
         },
         "unanswered": {
           "words": 4,
           "covered": 0.25,
-          "parts_best_position": 2,
-          "parts_rows": 14
+          "parts_best_position": 1,
+          "parts_rows": 17
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.38,
+          "weakness": 0.23,
           "counts": {
             "results": 10,
-            "directories": 3,
+            "directories": 2,
             "forums": 0,
-            "off_target_national": 1,
+            "off_target_national": 0,
             "thin_or_old": 0,
-            "exact_answer": 5
+            "exact_answer": 4
           },
           "reasons": [
-            "top 10: 3 directories, 0 forums, 1 off-target national, 0 thin or old, 5 answer the exact question"
+            "top 10: 2 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
           ]
         }
       },
       "scores": {
         "striking": 52.7,
-        "can_be_one": 81.5
+        "can_be_one": 75.5
       },
-      "score": 81.5,
+      "score": 75.5,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"dr cynthia brown\" (top 2 with 1 impressions)",
-        "no site page answers this 4-word question, and the site holds its parts at position 2",
-        "weak top 10 (0.38): 3 directories, 0 forums, 1 off-target national, 0 thin or old, 5 answer the exact question",
+        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
+        "no site page answers this 4-word question, and the site holds its parts at position 1",
+        "weak top 10 (0.23): 2 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "emergency dentist near southaven",
+      "query": "dr brown dentist office",
       "variants": [],
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 10.8,
-        "gsc_impressions": 12,
-        "gsc_page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
-        "top10": "not read: outside this run's top-10 budget"
+        "gsc_position": 8,
+        "gsc_impressions": 7,
+        "gsc_page": "https://cynthiabrowndds.com/",
+        "neighbour": {
+          "sim": 0.5,
+          "of": "dr cynthia brown",
+          "why": "top 1 with 1 impressions"
+        },
+        "unanswered": {
+          "words": 4,
+          "covered": 0.25,
+          "parts_best_position": 1,
+          "parts_rows": 14
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
       },
       "scores": {
-        "striking": 59.7,
-        "can_be_one": 0
+        "striking": 62,
+        "can_be_one": 57.5
       },
-      "score": 59.7,
+      "score": 62,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 10.8 in Search Console (12 impressions)"
+        "already ranks 8 in Search Console (7 impressions)",
+        "can-be-#1 score 57.5 too (taken by the striking lane's turn)"
       ]
     },
     {
@@ -179,13 +203,57 @@
         "neighbour": {
           "sim": 0.6,
           "of": "dr cynthia brown",
-          "why": "top 2 with 1 impressions"
+          "why": "top 1 with 1 impressions"
         },
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 2,
-          "parts_rows": 14
+          "parts_best_position": 1,
+          "parts_rows": 19
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.15,
+          "counts": {
+            "results": 10,
+            "directories": 2,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 2
+          },
+          "reasons": [
+            "top 10: 2 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 57
+      },
+      "score": 57,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
+        "no site page answers this 5-word question, and the site holds its parts at position 1",
+        "weak top 10 (0.15): 2 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
+      ]
+    },
+    {
+      "query": "8179 mcgregor crossing olive branch",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "gsc_position": 10,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/locations/",
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 7.2,
+          "parts_rows": 2
         },
         "top10": {
           "provider": "brave",
@@ -196,67 +264,23 @@
             "forums": 0,
             "off_target_national": 0,
             "thin_or_old": 0,
-            "exact_answer": 2
+            "exact_answer": 4
           },
           "reasons": [
-            "top 10: 3 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
+            "top 10: 3 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 15,
-        "can_be_one": 60.2
-      },
-      "score": 60.2,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"dr cynthia brown\" (top 2 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 2",
-        "weak top 10 (0.23): 3 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
-      ]
-    },
-    {
-      "query": "good smile website down",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 8,
-        "gsc_impressions": 1,
-        "gsc_page": "https://cynthiabrowndds.com/resources/insights/tiktok-teeth-trends/",
-        "unanswered": {
-          "words": 4,
-          "covered": 0,
-          "parts_best_position": 8,
-          "parts_rows": 1
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.23,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 2,
-            "off_target_national": 0,
-            "thin_or_old": 2,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 2 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 54,
+        "striking": 50.4,
         "can_be_one": 49.2
       },
       "score": 49.2,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 8",
-        "weak top 10 (0.23): 0 directories, 2 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
+        "no site page answers this 5-word question, and the site holds its parts at position 7.2",
+        "weak top 10 (0.23): 3 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -269,76 +293,246 @@
         "gsc_position": 9,
         "gsc_impressions": 2,
         "gsc_page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
-        "top10": "not read: outside this run's top-10 budget"
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.54,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 1,
+            "off_target_national": 0,
+            "thin_or_old": 4,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 1 forums, 0 off-target national, 4 thin or old, 0 answer the exact question"
+          ]
+        }
       },
       "scores": {
         "striking": 59.5,
-        "can_be_one": 0
+        "can_be_one": 31.6
       },
       "score": 59.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 9 in Search Console (2 impressions)"
+        "already ranks 9 in Search Console (2 impressions)",
+        "can-be-#1 score 31.6 too (taken by the striking lane's turn)"
       ]
     },
     {
-      "query": "dr cynthia brown",
+      "query": "cynthia brown dds",
       "variants": [],
       "signals": {
         "words": 3,
         "question": false,
-        "gsc_position": 11,
-        "gsc_impressions": 4,
-        "gsc_page": "https://cynthiabrowndds.com/about/",
+        "gsc_position": 8.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://cynthiabrowndds.com/questions/",
         "neighbour": {
-          "sim": 0.75,
-          "of": "dr cynthia brown southaven",
-          "why": "top 2 with 25 impressions"
+          "sim": 0.67,
+          "of": "dr cynthia brown",
+          "why": "top 1 with 1 impressions"
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.23,
+          "weakness": 0.31,
           "counts": {
             "results": 10,
-            "directories": 2,
-            "forums": 0,
+            "directories": 3,
+            "forums": 1,
             "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 5
+            "thin_or_old": 1,
+            "exact_answer": 4
           },
           "reasons": [
-            "top 10: 2 directories, 0 forums, 0 off-target national, 0 thin or old, 5 answer the exact question"
+            "top 10: 3 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 43.8,
-        "can_be_one": 45.5
+        "striking": 45.4,
+        "can_be_one": 45.9
       },
-      "score": 45.5,
+      "score": 45.9,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"dr cynthia brown southaven\" (top 2 with 25 impressions)",
-        "weak top 10 (0.23): 2 directories, 0 forums, 0 off-target national, 0 thin or old, 5 answer the exact question",
+        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
+        "weak top 10 (0.31): 3 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "dentist office in memphis tn",
+      "query": "cynthia brown doctor",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 20,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/about/",
+        "neighbour": {
+          "sim": 0.67,
+          "of": "dr cynthia brown",
+          "why": "top 1 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.31,
+          "counts": {
+            "results": 10,
+            "directories": 3,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 4
+          },
+          "reasons": [
+            "top 10: 3 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 22.2,
+        "can_be_one": 45.9
+      },
+      "score": 45.9,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
+        "weak top 10 (0.31): 3 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "emergency dentist near southaven",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 10.8,
+        "gsc_impressions": 10,
+        "gsc_page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.08,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 1,
+            "exact_answer": 2
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 2 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 58.7,
+        "can_be_one": 13.2
+      },
+      "score": 58.7,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 10.8 in Search Console (10 impressions)",
+        "can-be-#1 evidence too thin (13.2 < 15)"
+      ]
+    },
+    {
+      "query": "where is there an emergency dentist near me",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "local": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 7.8,
+          "parts_rows": 1
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.08,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 1,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 35,
+        "can_be_one": 43.2
+      },
+      "score": 43.2,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 7.8",
+        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "fear of the dentist name",
       "variants": [],
       "signals": {
         "words": 5,
         "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 7.4,
-          "parts_rows": 1
-        },
+        "gsc_position": 17,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.46,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 4,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 4 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 37.6,
+        "can_be_one": 28.4
+      },
+      "score": 28.4,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "weak top 10 (0.46): 0 directories, 0 forums, 0 off-target national, 4 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "walk in dentist southaven ms",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "gsc_position": 11.8,
+        "gsc_impressions": 5,
+        "gsc_page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
         "top10": {
           "provider": "brave",
           "weakness": 0,
@@ -356,203 +550,15 @@
         }
       },
       "scores": {
-        "striking": 25,
-        "can_be_one": 40
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 4-word question, and the site holds its parts at position 7.4",
-        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "can a dentist prescribe diazepam",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "gsc_position": 9,
-        "gsc_impressions": 1,
-        "gsc_page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 57.2,
+        "striking": 53.4,
         "can_be_one": 0
       },
-      "score": 57.2,
+      "score": 53.4,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 9 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "cynthia brown dds",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 8.5,
-        "gsc_impressions": 4,
-        "gsc_page": "https://cynthiabrowndds.com/questions/",
-        "neighbour": {
-          "sim": 0.67,
-          "of": "cheryl brown dds",
-          "why": "top 3 with 1 impressions"
-        },
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 48.4,
-        "can_be_one": 33.5
-      },
-      "score": 33.5,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"cheryl brown dds\" (top 3 with 1 impressions)",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "walk in dentist southaven ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 11.7,
-        "gsc_impressions": 7,
-        "gsc_page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 55.3,
-        "can_be_one": 0
-      },
-      "score": 55.3,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 11.7 in Search Console (7 impressions)"
-      ]
-    },
-    {
-      "query": "dentist office olive branch ms",
-      "variants": [
-        "dentist office in olive branch ms"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 45,
-        "can_be_one": 0
-      },
-      "score": 45,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dentist southaven ms church rd",
-      "variants": [
-        "dentist on church rd in southaven ms"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 45,
-        "can_be_one": 0
-      },
-      "score": 45,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "are coffee stains on teeth permanent",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 45,
-        "can_be_one": 0
-      },
-      "score": 45,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can dentist prescribe anxiety meds",
-      "variants": [
-        "can dentists prescribe anxiety meds"
-      ],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 45,
-        "can_be_one": 0
-      },
-      "score": 45,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can a dentist prescribe anxiety medication",
-      "variants": [
-        "do dentists prescribe anxiety medication"
-      ],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 45,
-        "can_be_one": 0
-      },
-      "score": 45,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
+        "already ranks 11.8 in Search Console (5 impressions)",
+        "can-be-#1 evidence too thin (0 < 15)"
       ]
     },
     {
@@ -564,264 +570,69 @@
         "gsc_position": 10,
         "gsc_impressions": 1,
         "gsc_page": "https://cynthiabrowndds.com/smile-philosophy/",
-        "top10": "not read: outside this run's top-10 budget"
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.15,
+          "counts": {
+            "results": 10,
+            "directories": 1,
+            "forums": 1,
+            "off_target_national": 0,
+            "thin_or_old": 1,
+            "exact_answer": 4
+          },
+          "reasons": [
+            "top 10: 1 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question"
+          ]
+        }
       },
       "scores": {
         "striking": 40.4,
-        "can_be_one": 0
+        "can_be_one": 16
       },
-      "score": 40.4,
+      "score": 16,
       "kind": "new",
-      "lane": "striking",
+      "lane": "can_be_one",
       "reasons": [
-        "already ranks 10 in Search Console (1 impressions)"
+        "weak top 10 (0.15): 1 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question",
+        "people search it (autocomplete or impressions)"
       ]
     },
     {
-      "query": "teeth whitening options at home",
+      "query": "doctor brown dentist",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 3,
         "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "veneers vs bonding teeth",
-      "variants": [
-        "veneers or bonding teeth",
-        "teeth veneers vs bonding",
-        "teeth bonding vs veneers"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "veneers vs bonding front teeth",
-      "variants": [
-        "veneers or bonding for front teeth"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bleeding gums when flossing",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bleeding gums when brushing",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bad breath causes and treatment",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dental emergency what to do",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dental cleaning how often",
-      "variants": [
-        "how often should you get a dental cleaning",
-        "how often to get dental cleaning",
-        "how often should i get a dental cleaning"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "coffee stains on teeth",
-      "variants": [
-        "prevent coffee stains on teeth",
-        "avoid coffee stains on teeth"
-      ],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "coffee stains on teeth how to remove",
-      "variants": [
-        "remove coffee stains on teeth"
-      ],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 40,
-        "can_be_one": 0
-      },
-      "score": 40,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "fear of the dentist name",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 17,
+        "gsc_position": 8,
         "gsc_impressions": 1,
-        "gsc_page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
-        "top10": "not read: outside this run's top-10 budget"
+        "gsc_page": "https://cynthiabrowndds.com/",
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 1
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
+          ]
+        }
       },
       "scores": {
-        "striking": 37.6,
+        "striking": 44,
         "can_be_one": 0
       },
-      "score": 37.6,
+      "score": 44,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 17 in Search Console (1 impressions)"
+        "already ranks 8 in Search Console (1 impressions)",
+        "can-be-#1 evidence too thin (0 < 15)"
       ]
     },
     {
@@ -833,7 +644,21 @@
         "gsc_position": 18,
         "gsc_impressions": 1,
         "gsc_page": "https://cynthiabrowndds.com/questions/is-dental-anxiety-real/",
-        "top10": "not read: outside this run's top-10 budget"
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 1
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
+          ]
+        }
       },
       "scores": {
         "striking": 35.8,
@@ -843,29 +668,8 @@
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 18 in Search Console (1 impressions)"
-      ]
-    },
-    {
-      "query": "dental southaven ms",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 35,
-        "can_be_one": 0
-      },
-      "score": 35,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
+        "already ranks 18 in Search Console (1 impressions)",
+        "can-be-#1 evidence too thin (0 < 15)"
       ]
     },
     {
@@ -876,7 +680,21 @@
         "question": true,
         "google_suggest": true,
         "local": true,
-        "top10": "not read: outside this run's top-10 budget"
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
       },
       "scores": {
         "striking": 35,
@@ -886,7 +704,8 @@
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "autocomplete demand (google/bing)"
+        "autocomplete demand (google/bing)",
+        "can-be-#1 evidence too thin (0 < 15)"
       ]
     },
     {
@@ -995,6 +814,27 @@
       ]
     },
     {
+      "query": "dentist office olive branch ms",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "affordable dentist olive branch ms",
       "variants": [],
       "signals": {
@@ -1037,6 +877,27 @@
       ]
     },
     {
+      "query": "dentist southaven ms church rd",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "dentist southaven ms accepting payment plans",
       "variants": [],
       "signals": {
@@ -1058,122 +919,12 @@
       ]
     },
     {
-      "query": "dental anxiety dentist",
-      "variants": [
-        "dentist for dental anxiety"
-      ],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bleeding gums",
+      "query": "are coffee stains on teeth permanent",
       "variants": [],
       "signals": {
-        "words": 2,
-        "question": false,
+        "words": 6,
+        "question": true,
         "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bleeding gums treatment",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bleeding gums pregnancy",
-      "variants": [
-        "bleeding gums in pregnancy"
-      ],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bad breath causes",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "cavity signs",
-      "variants": [],
-      "signals": {
-        "words": 2,
-        "question": false,
-        "google_suggest": true,
-        "bing_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
@@ -1192,6 +943,288 @@
       "variants": [],
       "signals": {
         "words": 7,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "why do i have such bad dental anxiety",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "why do i have so much dental anxiety",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "why do people have dental anxiety",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "why do people have dental phobia",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "what to do if i have dental anxiety",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "why do so many people have dental anxiety",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can anxiety affect your teeth",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "why do i feel anxiety in my teeth",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can dental implants cause neurological problems",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can dental implants cause dizziness",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can dental implants affect your health",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can dental implants cause nerve pain",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can dentist prescribe anxiety meds",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can a dentist prescribe anxiety medication",
+      "variants": [
+        "do dentists prescribe anxiety medication"
+      ],
+      "signals": {
+        "words": 6,
         "question": true,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
@@ -1228,52 +1261,50 @@
       ]
     },
     {
+      "query": "can anxiety cause teeth sensitivity",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can stress and anxiety affect your teeth",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": true,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "emergency dental southaven ms",
       "variants": [],
       "signals": {
         "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "whats the number for emergency dentist",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "braces in olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
         "question": false,
         "google_suggest": true,
         "local": true,
@@ -1330,27 +1361,6 @@
       "lane": "striking",
       "reasons": [
         "already ranks 25.7 in Search Console (3 impressions)"
-      ]
-    },
-    {
-      "query": "dentist office in southaven ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
       ]
     },
     {
@@ -1554,10 +1564,95 @@
       ]
     },
     {
+      "query": "teeth whitening options at home",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "teeth whitening products that actually work",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "veneers vs bonding teeth",
+      "variants": [
+        "veneers or bonding teeth",
+        "teeth bonding vs veneers"
+      ],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "veneers vs bonding cost",
       "variants": [],
       "signals": {
         "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "veneers vs bonding front teeth",
+      "variants": [
+        "veneers or bonding for front teeth"
+      ],
+      "signals": {
+        "words": 5,
         "question": false,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
@@ -1594,10 +1689,170 @@
       ]
     },
     {
+      "query": "bleeding gums during pregnancy",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bleeding gums when flossing",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bleeding gums when brushing",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "bleeding gums means perio",
       "variants": [],
       "signals": {
         "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bleeding gums after flossing",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bad breath causes and treatment",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bad breath causes from stomach",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bad breath causes from gut",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bad breath causes tonsil stones",
+      "variants": [],
+      "signals": {
+        "words": 5,
         "question": false,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
@@ -1634,10 +1889,50 @@
       ]
     },
     {
-      "query": "bad breath causes tonsil stones",
+      "query": "dental emergency what to do",
       "variants": [],
       "signals": {
         "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental emergency doctor near me",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental cleaning how often",
+      "variants": [],
+      "signals": {
+        "words": 4,
         "question": false,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
@@ -1714,32 +2009,12 @@
       ]
     },
     {
-      "query": "how often need dental cleaning",
+      "query": "dental cleaning how long does it take",
       "variants": [],
       "signals": {
-        "words": 5,
-        "question": true,
-        "bing_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "how often do you need a deep dental cleaning",
-      "variants": [],
-      "signals": {
-        "words": 9,
-        "question": true,
-        "bing_suggest": true,
+        "words": 7,
+        "question": false,
+        "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
@@ -2032,149 +2307,569 @@
       "reasons": [
         "autocomplete demand (google/bing)"
       ]
-    }
-  ],
-  "strengthen": [
-    {
-      "query": "composite teeth bonding vs veneers",
-      "page": "/questions/veneers-vs-composite-bonding/",
-      "url": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
-      "score": 10,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.75 >= 0.6)",
-      "at": "2026-11-30"
     },
     {
-      "query": "composite resin bonding vs veneers",
-      "page": "/questions/veneers-vs-composite-bonding/",
-      "url": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
-      "score": 10,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.75 >= 0.6)",
-      "at": "2026-11-30"
-    },
-    {
-      "query": "porcelain veneers vs composite bonding",
-      "page": "/questions/veneers-vs-composite-bonding/",
-      "url": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
-      "score": 40,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.75 >= 0.6)",
-      "at": "2026-11-30"
-    },
-    {
-      "query": "dentist olive branch ms",
+      "query": "coffee stains on teeth",
       "variants": [
-        "dentist in olive branch ms",
-        "olive branch ms dentist"
+        "prevent coffee stains on teeth",
+        "avoid coffee stains on teeth"
       ],
       "signals": {
         "words": 4,
         "question": false,
         "google_suggest": true,
-        "local": true,
-        "bing_suggest": true
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 45,
+        "striking": 25,
         "can_be_one": 0
       },
-      "score": 45,
-      "page": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/"
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
     },
     {
-      "query": "how common is dental anxiety",
+      "query": "coffee stains on teeth how to remove",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "coffee spots on teeth",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "coffee marks on teeth",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "coffee stains on tooth",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "porcelain veneers vs dental bonding",
       "variants": [],
       "signals": {
         "words": 5,
-        "question": true,
+        "question": false,
         "google_suggest": true,
-        "bing_suggest": true
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 45,
+        "striking": 25,
         "can_be_one": 0
       },
-      "score": 45,
-      "page": "/questions/why-is-dental-anxiety-so-common/"
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
     },
     {
-      "query": "dentist southaven ms",
-      "variants": [
-        "dentist in southaven ms"
-      ],
+      "query": "porcelain veneers or composite bonding which is better",
+      "variants": [],
+      "signals": {
+        "words": 8,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "difference between porcelain veneers and composite bonding",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental veneers vs composite bonding",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "composite bonding vs porcelain veneers price",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "porcelain veneers vs bonding",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "composite bonding vs veneers cost",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "composite bonding vs veneers pros and cons",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "composite bonding vs veneers vs crowns",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "composite bonding vs veneers difference",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "composite bonding vs veneers pictures",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "teeth bonding vs veneers cost",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental southaven ms",
+      "variants": [],
       "signals": {
         "words": 3,
         "question": false,
         "google_suggest": true,
         "local": true,
-        "bing_suggest": true
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 35,
+        "striking": 20,
         "can_be_one": 0
       },
-      "score": 35,
-      "page": "/questions/dentist-southaven-ms-getwell/"
+      "score": 20,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
     },
     {
-      "query": "dental anxiety",
-      "variants": [
-        "dental anxiety tips",
-        "dental anxiety definition",
-        "how to deal with dental anxiety",
-        "how to prevent dental anxiety",
-        "how to manage dental anxiety",
-        "how to overcome dental anxiety",
-        "how to reduce dental anxiety",
-        "how to cope with dental anxiety"
-      ],
+      "query": "dds southaven ms",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 20,
+        "can_be_one": 0
+      },
+      "score": 20,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental anxiety dentist",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental anxiety symptoms",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental anxiety meds",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental anxiety treatment",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "teeth whitening cost",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "teeth whitening products",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bleeding gums",
+      "variants": [],
       "signals": {
         "words": 2,
         "question": false,
         "google_suggest": true,
-        "bing_suggest": true
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 30,
+        "striking": 15,
         "can_be_one": 0
       },
-      "score": 30,
-      "page": "/questions/can-dental-implants-cause-anxiety/"
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
     },
     {
-      "query": "teeth whitening options",
+      "query": "bleeding gums pregnancy",
       "variants": [],
       "signals": {
         "words": 3,
         "question": false,
         "google_suggest": true,
-        "bing_suggest": true
+        "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
-        "striking": 30,
+        "striking": 15,
         "can_be_one": 0
       },
-      "score": 30,
-      "page": "/questions/teeth-whitening-options-at-dentist/"
-    },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    }
+  ],
+  "strengthen": [
     {
-      "query": "veneers vs bonding",
-      "variants": [
-        "veneers or bonding"
-      ],
+      "query": "dentist olive branch ms",
+      "variants": [],
       "signals": {
-        "words": 3,
+        "words": 4,
         "question": false,
         "google_suggest": true,
-        "bing_suggest": true
+        "local": true
       },
       "scores": {
         "striking": 30,
         "can_be_one": 0
       },
       "score": 30,
-      "page": "/questions/veneers-vs-composite-bonding/"
+      "page": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/"
     },
     {
       "query": "emergency dentist what to do",
@@ -2195,6 +2890,21 @@
       "page": "/questions/emergency-dentist-southaven-ms/"
     },
     {
+      "query": "how common is dental anxiety",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": true,
+        "google_suggest": true
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "page": "/questions/why-is-dental-anxiety-so-common/"
+    },
+    {
       "query": "what can a dentist give you for anxiety",
       "variants": [],
       "signals": {
@@ -2210,143 +2920,82 @@
       "page": "/questions/can-dentist-give-anxiety-meds/"
     },
     {
-      "query": "how to reduce anxiety at the dentist",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": true,
-        "bing_suggest": true
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "page": "/questions/can-dentist-give-anxiety-meds/"
-    },
-    {
-      "query": "olive branch dental care olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "bing_suggest": true,
-        "local": true
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "page": "/questions/dental-olive-branch-ms/"
-    },
-    {
-      "query": "dental care olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "bing_suggest": true,
-        "local": true
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "page": "/questions/dental-olive-branch-ms/"
-    },
-    {
-      "query": "dentist in olive branch",
+      "query": "olive branches near me",
       "variants": [],
       "signals": {
         "words": 4,
         "question": false,
-        "bing_suggest": true,
+        "google_suggest": true,
         "local": true
       },
       "scores": {
-        "striking": 25,
+        "striking": 30,
         "can_be_one": 0
       },
-      "score": 25,
-      "page": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/"
+      "score": 30,
+      "page": "/questions/dentist-office-in-memphis-tn/"
     },
     {
-      "query": "dental in olive branch",
+      "query": "dentist southaven ms",
       "variants": [],
       "signals": {
-        "words": 4,
+        "words": 3,
         "question": false,
-        "bing_suggest": true,
+        "google_suggest": true,
         "local": true
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "page": "/questions/dental-olive-branch-ms/"
-    },
-    {
-      "query": "olive branch dental care",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true,
-        "local": true
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "page": "/questions/dental-olive-branch-ms/"
-    },
-    {
-      "query": "anxiety meds for dentist",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "bing_suggest": true
       },
       "scores": {
         "striking": 20,
         "can_be_one": 0
       },
       "score": 20,
-      "page": "/questions/can-dentist-give-anxiety-meds/"
+      "page": "/questions/dentist-southaven-ms-getwell/"
     },
     {
-      "query": "dentist visit with anxiety",
+      "query": "dental anxiety",
       "variants": [],
       "signals": {
-        "words": 4,
+        "words": 2,
         "question": false,
-        "bing_suggest": true
+        "google_suggest": true
       },
       "scores": {
-        "striking": 20,
+        "striking": 15,
         "can_be_one": 0
       },
-      "score": 20,
-      "page": "/questions/can-dentist-give-anxiety-meds/"
+      "score": 15,
+      "page": "/questions/can-dental-implants-cause-anxiety/"
     },
     {
-      "query": "composite bonding vs composite veneers",
+      "query": "teeth whitening options",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 3,
         "question": false,
-        "bing_suggest": true
+        "google_suggest": true
       },
       "scores": {
-        "striking": 20,
+        "striking": 15,
         "can_be_one": 0
       },
-      "score": 20,
+      "score": 15,
+      "page": "/questions/teeth-whitening-options-at-dentist/"
+    },
+    {
+      "query": "veneers vs bonding",
+      "variants": [
+        "veneers or bonding"
+      ],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
       "page": "/questions/veneers-vs-composite-bonding/"
     }
   ]
