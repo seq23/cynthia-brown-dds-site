@@ -692,12 +692,16 @@
         "source": "web-analytics"
       },
       "ai_bot_hits": {
-        "total": 12,
+        "total": 11,
         "by_bot": {
           "OAI-SearchBot (ChatGPT search)": 2,
-          "Amazonbot": 9,
+          "Amazonbot": 8,
           "GPTBot (OpenAI training)": 1
         }
+      },
+      "window": {
+        "since": "2026-12-07T02:33:43.745Z",
+        "until": "2026-12-08T02:33:43.745Z"
       }
     }
   }
