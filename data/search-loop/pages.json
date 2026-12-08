@@ -188,7 +188,11 @@
       "inspected_at": "2026-11-16",
       "indexed": true,
       "indexed_at": "2026-11-16",
-      "winner": "2026-11-30"
+      "winner": "2026-11-30",
+      "refreshed": {
+        "at": "2026-12-08",
+        "changes": []
+      }
     },
     {
       "slug": "dental-anxiety-in-adults",
@@ -1408,7 +1412,11 @@
       "gate_notes": [
         "b1 title does not put the search first"
       ],
-      "indexnow_at": "2026-12-02"
+      "indexnow_at": "2026-12-02",
+      "extra_queries": [
+        "cynthia brown dds",
+        "cynthia brown doctor"
+      ]
     },
     {
       "slug": "dentist-office-in-memphis-tn",
@@ -1464,7 +1472,10 @@
       ],
       "linked_from": [],
       "checks": {},
-      "indexnow_at": "2026-12-02"
+      "indexnow_at": "2026-12-02",
+      "extra_queries": [
+        "where is there an emergency dentist near me"
+      ]
     }
   ],
   "dropped": [
@@ -1671,6 +1682,47 @@
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.mouthhealthy.org/all-topics-a-z/dental-visits (HTTP 404)",
         "invented: credential or expert claim \"Dr. C\""
       ]
+    },
+    {
+      "query": "dr cynthia brown olive branch",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.ada.org/resources/research/science-and-research/oral-health-topics/oral-health-care (HTTP 404); https://www.cdc.gov/oralhealth/basics/adult-oral-health/index.html (HTTP 404)",
+        "invented: credential or expert claim \"Dr. C\""
+      ]
+    },
+    {
+      "query": "8179 mcgregor crossing olive branch",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.ada.org/resources/research/science-and-research/oral-health-topics/dental-exams (HTTP 404); https://www.cdc.gov/oralhealth/basics/adult-oral-health/index.html (HTTP 404)"
+      ]
+    },
+    {
+      "query": "fear of the dentist name",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/oral-health-care-can-be-safe-at-the-dentist (HTTP 404)"
+      ]
+    },
+    {
+      "query": "smile philosophy",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/oral-health-care (HTTP 404)"
+      ]
+    },
+    {
+      "query": "dr brown dentist office",
+      "at": "2026-12-08",
+      "gate": 2,
+      "reason": [
+        "invented: credential or expert claim \"Dr. B\""
+      ]
     }
   ],
   "redirected": [
@@ -1773,6 +1825,36 @@
       "matched_by": "high token overlap (0.75 >= 0.6)",
       "matched_text": "veneers vs composite bonding",
       "stage": "search"
+    },
+    {
+      "query": "cynthia brown dds",
+      "at": "2026-12-08",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "route": "/questions/dr-cynthia-brown/",
+      "kind": "page",
+      "matched_by": "same wording",
+      "matched_text": "Who is and What Does the Practice Offer? — Cynthia Brown DDS",
+      "stage": "draft"
+    },
+    {
+      "query": "cynthia brown doctor",
+      "at": "2026-12-08",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "route": "/questions/dr-cynthia-brown/",
+      "kind": "page",
+      "matched_by": "same wording",
+      "matched_text": "Who is and What Does the Practice Offer? — Cynthia Brown DDS",
+      "stage": "draft"
+    },
+    {
+      "query": "where is there an emergency dentist near me",
+      "at": "2026-12-08",
+      "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
+      "route": "/questions/dentist-office-in-memphis-tn/",
+      "kind": "page",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "Finding a Dentist Near Memphis — Cynthia Brown DDS",
+      "stage": "draft"
     }
   ]
 }

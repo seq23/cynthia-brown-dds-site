@@ -2856,6 +2856,33 @@
   ],
   "strengthen": [
     {
+      "query": "where is there an emergency dentist near me",
+      "page": "/questions/dentist-office-in-memphis-tn/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
+      "score": 43.2,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-08"
+    },
+    {
+      "query": "cynthia brown doctor",
+      "page": "/questions/dr-cynthia-brown/",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "score": 45.9,
+      "from": "distinct-gate",
+      "matched_by": "same wording",
+      "at": "2026-12-08"
+    },
+    {
+      "query": "cynthia brown dds",
+      "page": "/questions/dr-cynthia-brown/",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "score": 45.9,
+      "from": "distinct-gate",
+      "matched_by": "same wording",
+      "at": "2026-12-08"
+    },
+    {
       "query": "dentist olive branch ms",
       "variants": [],
       "signals": {
