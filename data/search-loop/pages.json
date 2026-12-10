@@ -55,7 +55,10 @@
       "extra_queries": [
         "affordable dentist olive branch ms",
         "dentist near olive branch ms",
-        "dentist southaven ms accepting payment plans"
+        "dentist southaven ms accepting payment plans",
+        "emergency dentist olive branch ms",
+        "dentist office olive branch ms",
+        "family dentist olive branch ms"
       ],
       "inspected_at": "2026-11-16",
       "indexed": true,
@@ -703,7 +706,14 @@
       "indexnow_at": "2026-11-03",
       "inspected_at": "2026-11-17",
       "indexed": true,
-      "indexed_at": "2026-11-17"
+      "indexed_at": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-10",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: facts: needs at least 2 distinct sources whose URLs answered 200 (found 1)"
+        ]
+      }
     },
     {
       "slug": "dental-anxiety-management",
@@ -1488,6 +1498,147 @@
       "extra_queries": [
         "where is there an emergency dentist near me"
       ]
+    },
+    {
+      "slug": "dentist-olive-branch-ms-hacks-cross",
+      "query": "dentist olive branch ms hacks cross",
+      "lane": "striking",
+      "score": 30,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "rel": "questions/dentist-olive-branch-ms-hacks-cross/index.html",
+      "route": "/questions/dentist-olive-branch-ms-hacks-cross/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-ms-hacks-cross/",
+      "published_at": "2026-12-10",
+      "status": "live",
+      "hash": "9b5ad8452adf4ff25d95fb4950a51dd9dc0c9da29235e3c069c38626b5ef390e",
+      "model": "free-route",
+      "facts": [
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+        "https://www.nidcr.nih.gov/health-info/gum-disease",
+        "https://medlineplus.gov/ency/article/003067.htm"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/dentist-in-olive-branch-ms-on-goodman-rd/index.html",
+          "route": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/",
+          "before_hash": "454e35e53b1b88cb5c4a56e220761d04fab2f8303cbb2a43c853343ef4c14fd7",
+          "after_hash": "b057c6ba27de25573e0fe6a298a9d370f674d8e3a91cc4605de38a7eb187448d"
+        },
+        {
+          "rel": "questions/dental-olive-branch-ms/index.html",
+          "route": "/questions/dental-olive-branch-ms/",
+          "before_hash": "82559c0fc45def8317b5ea49cde231432116358c2c09132cc6ebac6591c1eda8",
+          "after_hash": "875b2ba2328908c81c6dda331dec637d731d50bbf2c4264c5f4425f766e8d5cc"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "slug": "dentist-southaven-ms-church-rd",
+      "query": "dentist southaven ms church rd",
+      "lane": "striking",
+      "score": 30,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "rel": "questions/dentist-southaven-ms-church-rd/index.html",
+      "route": "/questions/dentist-southaven-ms-church-rd/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-church-rd/",
+      "published_at": "2026-12-10",
+      "status": "live",
+      "hash": "0053caff47d03a2a411f64188082bc0dbf739ee3370a73bb26237187bea416a5",
+      "model": "free-route",
+      "facts": [
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+        "https://www.nidcr.nih.gov/health-info/gum-disease",
+        "https://www.mouthhealthy.org/all-topics-a-z/dental-emergencies"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/dentist-in-olive-branch-ms-on-goodman-rd/index.html",
+          "route": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/",
+          "before_hash": "b057c6ba27de25573e0fe6a298a9d370f674d8e3a91cc4605de38a7eb187448d",
+          "after_hash": "e88d126045921be65b8a9906b88614bfe2d62369b8d144ce6339eb627d8b150d"
+        },
+        {
+          "rel": "questions/emergency-dentist-southaven-ms/index.html",
+          "route": "/questions/emergency-dentist-southaven-ms/",
+          "before_hash": "ecf4db3925ceb0fff5e45106566526b3e6a9236723e0bbde1bb1b0c1663c194a",
+          "after_hash": "4b4b529d4d99a8861b3174262280375138083d4430ae7e54f2a36943c4d7c989"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "slug": "dentist-southaven-ms-accepting-payment-plans",
+      "query": "dentist southaven ms accepting payment plans",
+      "lane": "striking",
+      "score": 30,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "rel": "questions/dentist-southaven-ms-accepting-payment-plans/index.html",
+      "route": "/questions/dentist-southaven-ms-accepting-payment-plans/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-accepting-payment-plans/",
+      "published_at": "2026-12-10",
+      "status": "live",
+      "hash": "7f9a121a04a3115010b71f159e1f07d269f56ac83be1320ca1ad83b2c0fdcde3",
+      "model": "free-route",
+      "facts": [
+        "https://www.nidcr.nih.gov/health-info/tooth-decay",
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+        "https://medlineplus.gov/ency/article/003067.htm"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/emergency-dentist-southaven-ms/index.html",
+          "route": "/questions/emergency-dentist-southaven-ms/",
+          "before_hash": "4b4b529d4d99a8861b3174262280375138083d4430ae7e54f2a36943c4d7c989",
+          "after_hash": "827c3f77ddbfb9ff9c4f4c84cd810368e3c086ab149fed240fa559d6b2f86dfe"
+        },
+        {
+          "rel": "questions/dentist-southaven-ms-getwell/index.html",
+          "route": "/questions/dentist-southaven-ms-getwell/",
+          "before_hash": "cb1ac40c20d4d30c785fa6d62f0754937376c1a025ef5d85156e5a6ccb9da97a",
+          "after_hash": "fa6615306a9bda3bb82e0283690cefa3f42d1880c057b7fb7c38fda02432fde6"
+        }
+      ],
+      "checks": {}
     }
   ],
   "dropped": [
@@ -1946,6 +2097,46 @@
       "matched_by": "high token overlap (0.75 >= 0.6)",
       "matched_text": "Who is and What Does the Practice Offer? — Cynthia Brown DDS",
       "stage": "draft"
+    },
+    {
+      "query": "emergency dentist olive branch ms",
+      "at": "2026-12-10",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "route": "/questions/dentist-olive-branch-mississippi/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "dentist olive branch mississippi",
+      "stage": "search"
+    },
+    {
+      "query": "dentist office olive branch ms",
+      "at": "2026-12-10",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "route": "/questions/dentist-olive-branch-mississippi/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "dentist olive branch mississippi",
+      "stage": "search"
+    },
+    {
+      "query": "affordable dentist olive branch ms",
+      "at": "2026-12-10",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "route": "/questions/dentist-olive-branch-mississippi/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "dentist olive branch mississippi",
+      "stage": "search"
+    },
+    {
+      "query": "family dentist olive branch ms",
+      "at": "2026-12-10",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "route": "/questions/dentist-olive-branch-mississippi/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "dentist olive branch mississippi",
+      "stage": "search"
     }
   ]
 }

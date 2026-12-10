@@ -2856,6 +2856,42 @@
   ],
   "strengthen": [
     {
+      "query": "family dentist olive branch ms",
+      "page": "/questions/dentist-olive-branch-mississippi/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "score": 30,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-10"
+    },
+    {
+      "query": "affordable dentist olive branch ms",
+      "page": "/questions/dentist-olive-branch-mississippi/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "score": 30,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-10"
+    },
+    {
+      "query": "dentist office olive branch ms",
+      "page": "/questions/dentist-olive-branch-mississippi/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "score": 30,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-10"
+    },
+    {
+      "query": "emergency dentist olive branch ms",
+      "page": "/questions/dentist-olive-branch-mississippi/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "score": 30,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-10"
+    },
+    {
       "query": "doctor brown dentist",
       "page": "/questions/dr-cynthia-brown/",
       "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
