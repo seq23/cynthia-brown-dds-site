@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "cynthiabrowndds.com",
-  "generated_at": "2026-12-08T23:53:19.503Z",
+  "generated_at": "2026-12-10T03:36:50.087Z",
   "state": "running",
   "published": 0,
   "indexed": 20,
   "pace": 10,
   "ai_visitors": 0,
-  "ai_bot_hits": 74,
+  "ai_bot_hits": 68,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 50,
+  "held_by_cap": 40,
   "redirected": [
     {
       "query": "cynthia brown dds",
@@ -32,6 +32,24 @@
       "strengthen": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
       "matched_by": "high token overlap (0.60 >= 0.6)",
       "at": "2026-12-08"
+    },
+    {
+      "query": "emergency dentist near southaven",
+      "strengthen": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "at": "2026-12-09"
+    },
+    {
+      "query": "walk in dentist southaven ms",
+      "strengthen": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-09"
+    },
+    {
+      "query": "doctor brown dentist",
+      "strengthen": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "at": "2026-12-09"
     }
   ],
   "cap": {
@@ -41,7 +59,7 @@
     "why": "up from 22 to 25: Google impressions 836 in the last 28 days beat 164 in the 28 before"
   },
   "notes": [
-    "AI totals cover 7 measured day(s): 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
+    "AI totals cover 7 measured day(s): 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-07, 2026-12-08, 2026-12-09. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
   ],
   "lanes": {
     "ratio": {
@@ -90,5 +108,5 @@
     ]
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/48189793294"
+  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/48465678267"
 }
