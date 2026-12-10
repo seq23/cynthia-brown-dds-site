@@ -55,5 +55,32 @@
   "analytics": { "ai_referrals": "cloudflare", "ai_bot_hits": "cloudflare", "zone": "cynthiabrowndds.com" },
   "conversions": { "source": "none" },
   "shares_audience_with": [],
-  "ledger_dir": "data/search-loop"
+  "ledger_dir": "data/search-loop",
+  "sources": [
+    { "url": "https://www.cdc.gov/oral-health/about/index.html", "name": "CDC: About oral health" },
+    { "url": "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html", "name": "CDC: Oral health tips for adults" },
+    { "url": "https://www.nidcr.nih.gov/health-info/gum-disease", "name": "NIDCR: Periodontal (gum) disease" },
+    { "url": "https://www.nidcr.nih.gov/health-info/tooth-decay", "name": "NIDCR: Tooth decay" },
+    { "url": "https://www.nidcr.nih.gov/health-info/oral-hygiene", "name": "NIDCR: Oral hygiene" },
+    { "url": "https://www.nidcr.nih.gov/health-info/dry-mouth", "name": "NIDCR: Dry mouth" },
+    { "url": "https://medlineplus.gov/dentalhealth.html", "name": "MedlinePlus: Dental health" },
+    { "url": "https://medlineplus.gov/toothdisorders.html", "name": "MedlinePlus: Tooth disorders" },
+    { "url": "https://medlineplus.gov/ency/article/003067.htm", "name": "MedlinePlus: Toothaches" },
+    { "url": "https://medlineplus.gov/ency/article/001060.htm", "name": "MedlinePlus: Tooth abscess" },
+    { "url": "https://medlineplus.gov/ency/article/000058.htm", "name": "MedlinePlus: Broken or knocked out tooth" },
+    { "url": "https://medlineplus.gov/ency/article/001055.htm", "name": "MedlinePlus: Dental cavities" },
+    { "url": "https://medlineplus.gov/gumdisease.html", "name": "MedlinePlus: Gum disease" },
+    { "url": "https://medlineplus.gov/dentures.html", "name": "MedlinePlus: Dentures" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/dental-emergencies", "name": "ADA MouthHealthy: Dental emergencies" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/anxiety/", "name": "ADA MouthHealthy: Anxiety" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/anesthesia-and-sedation", "name": "ADA MouthHealthy: Anesthesia and sedation" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/brushing-your-teeth", "name": "ADA MouthHealthy: Brushing your teeth" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/sensitive-teeth", "name": "ADA MouthHealthy: Sensitive teeth" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/teeth-whitening", "name": "ADA MouthHealthy: Teeth whitening" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/veneers", "name": "ADA MouthHealthy: Veneers" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/crowns", "name": "ADA MouthHealthy: Crowns" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/root-canals", "name": "ADA MouthHealthy: Root canals" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/implants", "name": "ADA MouthHealthy: Implants" },
+    { "url": "https://www.mouthhealthy.org/all-topics-a-z/dentures", "name": "ADA MouthHealthy: Dentures" }
+  ]
 }
