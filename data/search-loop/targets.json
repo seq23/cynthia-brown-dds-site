@@ -2856,6 +2856,33 @@
   ],
   "strengthen": [
     {
+      "query": "doctor brown dentist",
+      "page": "/questions/dr-cynthia-brown/",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "score": 44,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "at": "2026-12-09"
+    },
+    {
+      "query": "walk in dentist southaven ms",
+      "page": "/questions/emergency-dentist-southaven-ms/",
+      "url": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+      "score": 53.4,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-09"
+    },
+    {
+      "query": "emergency dentist near southaven",
+      "page": "/questions/emergency-dentist-southaven-ms/",
+      "url": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+      "score": 58.7,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "at": "2026-12-09"
+    },
+    {
       "query": "where is there an emergency dentist near me",
       "page": "/questions/dentist-office-in-memphis-tn/",
       "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",

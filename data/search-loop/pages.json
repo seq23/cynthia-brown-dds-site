@@ -630,7 +630,11 @@
       "inspected_at": "2026-11-17",
       "indexed": true,
       "indexed_at": "2026-11-17",
-      "winner": "2026-11-17"
+      "winner": "2026-11-17",
+      "extra_queries": [
+        "emergency dentist near southaven",
+        "walk in dentist southaven ms"
+      ]
     },
     {
       "slug": "dental-anxiety-medication",
@@ -771,7 +775,14 @@
       "indexnow_at": "2026-11-03",
       "inspected_at": "2026-11-17",
       "indexed": true,
-      "indexed_at": "2026-11-17"
+      "indexed_at": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-09",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); shape: the body needs at least one list or table (give one section \"bullets\")"
+        ]
+      }
     },
     {
       "slug": "how-to-relieve-dental-anxiety",
@@ -1415,7 +1426,8 @@
       "indexnow_at": "2026-12-02",
       "extra_queries": [
         "cynthia brown dds",
-        "cynthia brown doctor"
+        "cynthia brown doctor",
+        "doctor brown dentist"
       ]
     },
     {
@@ -1723,6 +1735,55 @@
       "reason": [
         "invented: credential or expert claim \"Dr. B\""
       ]
+    },
+    {
+      "query": "can a dentist prescribe zofran",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.ada.org/resources/research/science-and-research/a-to-z-topics/prescribing-medications (HTTP 404); https://www.fsmb.org/siteassets/advocacy/publications/us-medical-regulatory-trends-and-actions.pdf (HTTP 403: this site refuses automated checks, so cite a different publisher)"
+      ]
+    },
+    {
+      "query": "fear of dentist rogers ar",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.mouthhealthy.org/all-topics-a-z/dental-visits (HTTP 404)"
+      ]
+    },
+    {
+      "query": "where can i go for emergency dentist",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.ada.org/resources/ada-library/oral-health-topics/dental-exams (HTTP 404); https://www.aae.org/patients/dental-symptoms/knocked-out-teeth/ (HTTP 403: this site refuses automated checks, so cite a different publisher)"
+      ]
+    },
+    {
+      "query": "who to call for emergency dentist",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.aae.org/patients/dental-symptoms/knocked-out-teeth/ (HTTP 403: this site refuses automated checks, so cite a different publisher)"
+      ]
+    },
+    {
+      "query": "what number do you call for emergency dentist",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); these failed the check, replace each with a page that exists: https://www.ada.org/resources/research/science-and-research-institute/oral-health-topics/dental-exams (HTTP 404)"
+      ]
+    },
+    {
+      "query": "where can i get an emergency dentist appointment",
+      "at": "2026-12-09",
+      "gate": 2,
+      "reason": [
+        "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.mouthhealthy.org/all-topics-a-z/knocked-out-tooth (HTTP 404); https://www.mayoclinic.org/first-aid/first-aid-tooth-emergency/basics/art-20056676 (HTTP 403: this site refuses automated checks, so cite a different publisher)",
+        "health: outcome or treatment claim \"guarantee\""
+      ]
     }
   ],
   "redirected": [
@@ -1854,6 +1915,36 @@
       "kind": "page",
       "matched_by": "high token overlap (0.60 >= 0.6)",
       "matched_text": "Finding a Dentist Near Memphis — Cynthia Brown DDS",
+      "stage": "draft"
+    },
+    {
+      "query": "emergency dentist near southaven",
+      "at": "2026-12-09",
+      "url": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+      "route": "/questions/emergency-dentist-southaven-ms/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "matched_text": "emergency dentist southaven ms",
+      "stage": "search"
+    },
+    {
+      "query": "walk in dentist southaven ms",
+      "at": "2026-12-09",
+      "url": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+      "route": "/questions/emergency-dentist-southaven-ms/",
+      "kind": "page",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "Need an emergency dentist in Southaven, MS?",
+      "stage": "draft"
+    },
+    {
+      "query": "doctor brown dentist",
+      "at": "2026-12-09",
+      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
+      "route": "/questions/dr-cynthia-brown/",
+      "kind": "page",
+      "matched_by": "high token overlap (0.75 >= 0.6)",
+      "matched_text": "Who is and What Does the Practice Offer? — Cynthia Brown DDS",
       "stage": "draft"
     }
   ]

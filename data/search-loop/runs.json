@@ -1,28 +1,29 @@
 {
-  "last_check": "2026-12-08",
+  "last_check": "2026-12-09",
   "history": [],
   "zero_published": {
     "since": "2026-12-08T02:06:47.260Z",
-    "runs": 2,
-    "last_at": "2026-12-08T23:35:46.781Z",
+    "runs": 3,
+    "last_at": "2026-12-10T03:11:21.047Z",
     "quota": 3,
     "drop_reasons": {
       "no answer from the free model": 1,
-      "same intent as an existing page, so no new page": 3,
-      "facts: needs at least 2 distinct sources whose URLs answered 200": 5,
-      "invented: credential or expert claim \"…\"": 3
+      "invented: credential or expert claim \"…\"": 3,
+      "same intent as an existing page, so no new page": 5,
+      "facts: needs at least 2 distinct sources whose URLs answered 200": 11,
+      "health: outcome or treatment claim \"…\"": 1
     },
     "reasons": [
       {
         "reason": "facts: needs at least 2 distinct sources whose URLs answered 200",
+        "count": 11
+      },
+      {
+        "reason": "same intent as an existing page, so no new page",
         "count": 5
       },
       {
         "reason": "invented: credential or expert claim \"…\"",
-        "count": 3
-      },
-      {
-        "reason": "same intent as an existing page, so no new page",
         "count": 3
       }
     ]
