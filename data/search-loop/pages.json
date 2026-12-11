@@ -515,7 +515,11 @@
       "inspected_at": "2026-11-17",
       "indexed": true,
       "indexed_at": "2026-11-17",
-      "winner": "2026-11-17"
+      "winner": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-10",
+        "changes": []
+      }
     },
     {
       "slug": "dentist-southaven-ms-getwell",
@@ -1544,7 +1548,8 @@
           "after_hash": "875b2ba2328908c81c6dda331dec637d731d50bbf2c4264c5f4425f766e8d5cc"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-10"
     },
     {
       "slug": "dentist-southaven-ms-church-rd",
@@ -1591,7 +1596,8 @@
           "after_hash": "4b4b529d4d99a8861b3174262280375138083d4430ae7e54f2a36943c4d7c989"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-10"
     },
     {
       "slug": "dentist-southaven-ms-accepting-payment-plans",
@@ -1638,7 +1644,8 @@
           "after_hash": "fa6615306a9bda3bb82e0283690cefa3f42d1880c057b7fb7c38fda02432fde6"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-10"
     }
   ],
   "dropped": [
