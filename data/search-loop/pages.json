@@ -577,7 +577,14 @@
       "indexnow_at": "2026-11-03",
       "inspected_at": "2026-11-17",
       "indexed": true,
-      "indexed_at": "2026-11-17"
+      "indexed_at": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-11",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); shape: the body needs at least one list or table (give one section \"bullets\")"
+        ]
+      }
     },
     {
       "slug": "emergency-dentist-southaven-ms",
