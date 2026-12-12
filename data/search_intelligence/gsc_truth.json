@@ -1,19 +1,19 @@
 {
   "schema": "cbdds-gsc-truth-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-11T06:10:46.946Z",
-  "day": "2026-12-11",
+  "collected_at": "2026-12-12T06:10:54.552Z",
+  "day": "2026-12-12",
   "window": {
-    "start": "2026-11-11",
-    "end": "2026-12-09",
+    "start": "2026-11-12",
+    "end": "2026-12-10",
     "days": 28,
     "lag_days": 2
   },
   "totals": {
-    "clicks": 22,
-    "impressions": 866,
-    "ctr": 2.54,
-    "position": 12.65,
+    "clicks": 20,
+    "impressions": 865,
+    "ctr": 2.31,
+    "position": 12.7,
     "source": "searchAnalytics with no dimensions, the same window as the rows below"
   },
   "queries": [
@@ -27,16 +27,16 @@
     {
       "query": "50 goodman rd w southaven ms 38671",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 29
+      "position": 24.8
     },
     {
       "query": "8179 mcgregor crossing olive branch",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 10,
       "ctr": 0,
-      "position": 7.67
+      "position": 7.8
     },
     {
       "query": "are they black?",
@@ -62,9 +62,9 @@
     {
       "query": "can a dentist prescribe anxiety medication",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 6.38
+      "position": 5.71
     },
     {
       "query": "can a dentist prescribe diazepam?",
@@ -97,9 +97,9 @@
     {
       "query": "can dentists prescribe anxiety medication",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 5.4
+      "position": 4
     },
     {
       "query": "can dentists prescribe diazepam",
@@ -118,7 +118,7 @@
     {
       "query": "cindy brown dds",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
       "position": 3
     },
@@ -139,9 +139,9 @@
     {
       "query": "cynthia brown dds",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 2.6
+      "position": 2.5
     },
     {
       "query": "cynthia brown doctor",
@@ -179,11 +179,18 @@
       "position": 18
     },
     {
+      "query": "dentist in 38654",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
+    },
+    {
       "query": "dentist in 38671",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 44.33
+      "position": 44
     },
     {
       "query": "dentist in olive branch",
@@ -237,23 +244,23 @@
     {
       "query": "dr cynthia brown",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 12.83
+      "position": 11.14
     },
     {
       "query": "dr cynthia brown reviews",
       "clicks": 0,
-      "impressions": 29,
+      "impressions": 28,
       "ctr": 0,
-      "position": 12.45
+      "position": 12.57
     },
     {
       "query": "dr cynthia brown southaven",
       "clicks": 0,
-      "impressions": 57,
+      "impressions": 58,
       "ctr": 0,
-      "position": 7.19
+      "position": 7.33
     },
     {
       "query": "dr cynthia dentist",
@@ -275,20 +282,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 6
-    },
-    {
-      "query": "emergency dentist near southaven",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 11
-    },
-    {
-      "query": "emergency dentist southaven ms",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
     },
     {
       "query": "fear of the dentist name",
@@ -321,23 +314,23 @@
     {
       "query": "orthodontics olive branch ms",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 10,
       "ctr": 0,
-      "position": 60.14
+      "position": 66.6
     },
     {
       "query": "orthodontist olive branch ms",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 55
+      "position": 52.71
     },
     {
       "query": "porcelain veneers vs composite bonding",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 4,
       "ctr": 0,
-      "position": 75.57
+      "position": 84.25
     },
     {
       "query": "smile philosophy",
@@ -349,9 +342,9 @@
     {
       "query": "teeth whitening near olive branch",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 51.57
+      "position": 56.33
     },
     {
       "query": "what is the fear of dentists called",
@@ -364,38 +357,38 @@
   "pages": [
     {
       "page": "https://cynthiabrowndds.com/",
-      "clicks": 13,
-      "impressions": 249,
-      "ctr": 5.22,
-      "position": 10.51
+      "clicks": 11,
+      "impressions": 251,
+      "ctr": 4.38,
+      "position": 10.69
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
       "clicks": 5,
-      "impressions": 298,
-      "ctr": 1.68,
-      "position": 9.41
+      "impressions": 292,
+      "ctr": 1.71,
+      "position": 9.42
     },
     {
       "page": "https://cynthiabrowndds.com/about/",
       "clicks": 2,
-      "impressions": 107,
-      "ctr": 1.87,
-      "position": 8.28
+      "impressions": 105,
+      "ctr": 1.9,
+      "position": 8.41
     },
     {
       "page": "https://cynthiabrowndds.com/locations/",
       "clicks": 1,
-      "impressions": 82,
-      "ctr": 1.22,
-      "position": 12.56
+      "impressions": 92,
+      "ctr": 1.09,
+      "position": 15.48
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dental-implants-cause-anxiety/",
       "clicks": 1,
-      "impressions": 91,
-      "ctr": 1.1,
-      "position": 11.31
+      "impressions": 93,
+      "ctr": 1.08,
+      "position": 11.17
     },
     {
       "page": "https://cynthiabrowndds.com/book/",
@@ -428,9 +421,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/dental-olive-branch-ms/",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 16
+      "position": 9
     },
     {
       "page": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
@@ -463,9 +456,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 5,
       "ctr": 0,
-      "position": 9.78
+      "position": 10
     },
     {
       "page": "https://cynthiabrowndds.com/questions/teeth-whitening-options-at-dentist/",
@@ -477,9 +470,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 8,
       "ctr": 0,
-      "position": 73.08
+      "position": 74.75
     },
     {
       "page": "https://cynthiabrowndds.com/questions/what-causes-dental-anxiety/",
@@ -491,16 +484,16 @@
     {
       "page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 40,
       "ctr": 0,
-      "position": 10.82
+      "position": 10.65
     },
     {
       "page": "https://cynthiabrowndds.com/questions/why-do-i-have-dental-anxiety/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 10
+      "position": 10.5
     },
     {
       "page": "https://cynthiabrowndds.com/resources/",
@@ -538,18 +531,11 @@
       "position": 14.77
     },
     {
-      "page": "https://cynthiabrowndds.com/resources/white-papers/dental-anxiety-avoidance/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
-    },
-    {
       "page": "https://cynthiabrowndds.com/services/",
       "clicks": 0,
-      "impressions": 32,
+      "impressions": 29,
       "ctr": 0,
-      "position": 16.94
+      "position": 17.66
     },
     {
       "page": "https://cynthiabrowndds.com/smile-philosophy/",
@@ -560,11 +546,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-11",
-      "clicks": 2,
-      "impressions": 37
-    },
     {
       "date": "2026-11-12",
       "clicks": 1,
@@ -704,6 +685,11 @@
       "date": "2026-12-09",
       "clicks": 2,
       "impressions": 43
+    },
+    {
+      "date": "2026-12-10",
+      "clicks": 0,
+      "impressions": 36
     }
   ]
 }
