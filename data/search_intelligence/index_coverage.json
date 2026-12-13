@@ -1,7 +1,7 @@
 {
   "schema": "cbdds-index-coverage-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-12T06:11:38.861Z",
+  "collected_at": "2026-12-13T04:53:29.364Z",
   "day": "2026-12-12",
   "sitemap_total": 49,
   "inspected_today": 49,
@@ -14,9 +14,9 @@
   "counts": {
     "indexed": 44,
     "crawled_not_indexed": 0,
-    "discovered": 2,
+    "discovered": 1,
     "excluded": 0,
-    "unknown": 3
+    "unknown": 4
   },
   "urls": {
     "https://cynthiabrowndds.com/": {
@@ -111,7 +111,7 @@
       "state": "indexed",
       "verdict": "PASS",
       "coverage_state": "Submitted and indexed",
-      "last_crawl": "2026-11-20T06:21:21Z",
+      "last_crawl": "2026-12-13T03:07:41Z",
       "robots": "ALLOWED",
       "inspected_at": "2026-12-12"
     },
@@ -164,9 +164,9 @@
       "inspected_at": "2026-12-12"
     },
     "https://cynthiabrowndds.com/resources/insights/dental-emergencies-real-life/": {
-      "state": "discovered",
+      "state": "unknown",
       "verdict": "NEUTRAL",
-      "coverage_state": "Discovered - currently not indexed",
+      "coverage_state": "URL is unknown to Google",
       "last_crawl": null,
       "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
       "inspected_at": "2026-12-12"

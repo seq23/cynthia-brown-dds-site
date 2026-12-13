@@ -484,10 +484,10 @@
       "impressions_total": 1
     }
   },
-  "updated_at": "2026-12-12T06:10:54.552Z",
+  "updated_at": "2026-12-13T04:52:45.107Z",
   "counts": {
     "known": 60,
     "in_window_today": 48,
-    "new_today": 1
+    "new_today": 0
   }
 }
