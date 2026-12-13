@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W50",
   "site": "cynthiabrowndds.com",
-  "generated_at": "2026-12-12T06:10:59.242Z",
+  "generated_at": "2026-12-13T04:52:45.238Z",
   "state": "running",
   "published": 3,
   "indexed": 20,
   "pace": 10,
   "ai_visitors": 0,
-  "ai_bot_hits": 82,
+  "ai_bot_hits": 68,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 34,
+  "held_by_cap": 44,
   "redirected": [
     {
       "query": "cynthia brown dds",
@@ -119,7 +119,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 8
   },
   "comparison": {
     "pulled": "ok: 4 row(s)",
@@ -132,5 +132,5 @@
     ]
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/48939928980"
+  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/49068792760"
 }
