@@ -648,7 +648,14 @@
       "extra_queries": [
         "emergency dentist near southaven",
         "walk in dentist southaven ms"
-      ]
+      ],
+      "refreshed": {
+        "at": "2026-12-12",
+        "changes": [],
+        "left": [
+          "the refreshed page failed the gate, left as it was: facts: needs at least 2 distinct sources whose URLs answered 200 (found 1); shape: the body needs at least one list or table (give one section \"bullets\")"
+        ]
+      }
     },
     {
       "slug": "dental-anxiety-medication",
