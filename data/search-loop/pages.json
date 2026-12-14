@@ -1101,7 +1101,11 @@
       ],
       "inspected_at": "2026-11-17",
       "indexed": true,
-      "indexed_at": "2026-11-17"
+      "indexed_at": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-13",
+        "changes": []
+      }
     },
     {
       "slug": "why-is-dental-anxiety-so-common",
