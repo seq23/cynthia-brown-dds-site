@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T03:20:36.750Z",
+  "generatedAt": "2026-12-15T10:23:30.242Z",
   "adminSecurityNotice": "The static admin panel is a convenience review dashboard, not real authentication. It must not contain patient data, secrets, or private health information.",
   "items": [
     {
@@ -729,7 +729,7 @@
       "wordCount": 945,
       "minimumWords": 900,
       "validationPassed": true,
-      "publicPath": null,
+      "publicPath": "/resources/insights/confidence-smile-plan/",
       "previewPath": "/previews/resources/insights/confidence-smile-plan/",
       "githubEditUrl": "https://github.com/seq23/cynthia-brown-dds-site/edit/main/content/insights/2026-12-confidence-smile-plan.md",
       "sourceBasis": [

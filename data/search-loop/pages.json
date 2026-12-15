@@ -956,7 +956,11 @@
       "indexnow_at": "2026-11-03",
       "inspected_at": "2026-11-17",
       "indexed": true,
-      "indexed_at": "2026-11-17"
+      "indexed_at": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-15",
+        "changes": []
+      }
     },
     {
       "slug": "what-is-severe-dental-anxiety",
@@ -1451,7 +1455,20 @@
           "after_hash": "5b743c08f177e08023d63e202334360bf1cf558412f1c5be08050f654ce68b2e"
         }
       ],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-15",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 12,
+          "position": 14.2,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "gate_notes": [
         "b1 title does not put the search first"
       ],
@@ -1460,7 +1477,10 @@
         "cynthia brown dds",
         "cynthia brown doctor",
         "doctor brown dentist"
-      ]
+      ],
+      "inspected_at": "2026-12-15",
+      "indexed": true,
+      "indexed_at": "2026-12-15"
     },
     {
       "slug": "dentist-office-in-memphis-tn",
@@ -1515,11 +1535,28 @@
         "https://www.cdc.gov/oral-health/about/index.html"
       ],
       "linked_from": [],
-      "checks": {},
+      "checks": {
+        "w2": {
+          "at": "2026-12-15",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 8.5,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "can_be_one",
+          "top3": false
+        }
+      },
       "indexnow_at": "2026-12-02",
       "extra_queries": [
         "where is there an emergency dentist near me"
-      ]
+      ],
+      "inspected_at": "2026-12-15",
+      "indexed": true,
+      "indexed_at": "2026-12-15",
+      "winner": "2026-12-15"
     },
     {
       "slug": "dentist-olive-branch-ms-hacks-cross",
@@ -1664,6 +1701,201 @@
       ],
       "checks": {},
       "indexnow_at": "2026-12-10"
+    },
+    {
+      "slug": "50-goodman-rd-w-southaven-ms-38671",
+      "query": "50 goodman rd w southaven ms 38671",
+      "lane": "can_be_one",
+      "score": 64.8,
+      "scores": {
+        "striking": 56.3,
+        "can_be_one": 64.8
+      },
+      "reasons": [
+        "no site page answers this 7-word question, and the site holds its parts at position 7",
+        "weak top 10 (0.62): 6 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 7,
+        "question": false,
+        "gsc_position": 8,
+        "gsc_impressions": 2,
+        "gsc_page": "https://cynthiabrowndds.com/locations/",
+        "unanswered": {
+          "words": 7,
+          "covered": 0.43,
+          "parts_best_position": 7,
+          "parts_rows": 2
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.62,
+          "counts": {
+            "results": 10,
+            "directories": 6,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 4
+          },
+          "reasons": [
+            "top 10: 6 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
+          ]
+        }
+      },
+      "rel": "questions/50-goodman-rd-w-southaven-ms-38671/index.html",
+      "route": "/questions/50-goodman-rd-w-southaven-ms-38671/",
+      "url": "https://cynthiabrowndds.com/questions/50-goodman-rd-w-southaven-ms-38671/",
+      "published_at": "2026-12-15",
+      "status": "live",
+      "hash": "b8eba5578506cd4332eb67d16a9d3e452afb0f05ba3474619a4ebc4d93cd69f6",
+      "model": "free-route",
+      "facts": [
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+        "https://www.nidcr.nih.gov/health-info/gum-disease"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/dentist-in-olive-branch-ms-on-goodman-rd/index.html",
+          "route": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/",
+          "before_hash": "e88d126045921be65b8a9906b88614bfe2d62369b8d144ce6339eb627d8b150d",
+          "after_hash": "4b49a03b21a47dcc9a26d7d30067dee1082e904d2933b3b33ced53164b36d2b9"
+        },
+        {
+          "rel": "questions/dentist-southaven-ms-church-rd/index.html",
+          "route": "/questions/dentist-southaven-ms-church-rd/",
+          "before_hash": "0053caff47d03a2a411f64188082bc0dbf739ee3370a73bb26237187bea416a5",
+          "after_hash": "9787859f0226033b3a4be5eb506be66da8c27be292feab24fcdb2c04f3c15011"
+        }
+      ],
+      "checks": {}
+    },
+    {
+      "slug": "how-can-i-calm-my-anxiety-before-going-to-the-dentist",
+      "query": "how can i calm my anxiety before going to the dentist",
+      "lane": "can_be_one",
+      "score": 49.2,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 49.2
+      },
+      "reasons": [
+        "no site page answers this 5-word question, and the site holds its parts at position 4",
+        "weak top 10 (0.23): 0 directories, 0 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 11,
+        "question": true,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 4,
+          "parts_rows": 4
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.23,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 2,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "rel": "questions/how-can-i-calm-my-anxiety-before-going-to-the-dentist/index.html",
+      "route": "/questions/how-can-i-calm-my-anxiety-before-going-to-the-dentist/",
+      "url": "https://cynthiabrowndds.com/questions/how-can-i-calm-my-anxiety-before-going-to-the-dentist/",
+      "published_at": "2026-12-15",
+      "status": "live",
+      "hash": "200433f90aa87d9ea03c2a088eed23e95c36af5ae58bbf975b9bb3b61931020a",
+      "model": "free-route",
+      "facts": [
+        "https://www.mouthhealthy.org/all-topics-a-z/anxiety/",
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html"
+      ],
+      "linked_from": [],
+      "checks": {},
+      "gate_notes": [
+        "b1 title does not put the search first"
+      ]
+    },
+    {
+      "slug": "dentist-in-38654",
+      "query": "dentist in 38654",
+      "lane": "can_be_one",
+      "score": 27.5,
+      "scores": {
+        "striking": 13.1,
+        "can_be_one": 27.5
+      },
+      "reasons": [
+        "easy-win neighbour of \"brown dentist\" (top 2 with 1 impressions)",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 6 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 25,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/",
+        "neighbour": {
+          "sim": 0.5,
+          "of": "brown dentist",
+          "why": "top 2 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 6
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 6 answer the exact question"
+          ]
+        }
+      },
+      "rel": "questions/dentist-in-38654/index.html",
+      "route": "/questions/dentist-in-38654/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-in-38654/",
+      "published_at": "2026-12-15",
+      "status": "live",
+      "hash": "9ed306633effd231deeaf64648fb7bd22463f7129afc6d08e31181266813180e",
+      "model": "free-route",
+      "facts": [
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+        "https://medlineplus.gov/ency/article/000058.htm",
+        "https://www.nidcr.nih.gov/health-info/gum-disease"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/dentist-in-olive-branch-ms-on-goodman-rd/index.html",
+          "route": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/",
+          "before_hash": "4b49a03b21a47dcc9a26d7d30067dee1082e904d2933b3b33ced53164b36d2b9",
+          "after_hash": "bc76d2205640eb31f4dc7ba8ed902f4d3e549b1d29b3b6e3af0062640406101a"
+        },
+        {
+          "rel": "questions/dentist-office-in-memphis-tn/index.html",
+          "route": "/questions/dentist-office-in-memphis-tn/",
+          "before_hash": "1498767af1a520d262c443173cf05decc1de6d1bdd80cb77e3c2887dc4acf091",
+          "after_hash": "8c2659d6c31d731974b61ce116abb41b2c79212c60682bedda9f89482642940a"
+        }
+      ],
+      "checks": {}
     }
   ],
   "dropped": [
@@ -1959,6 +2191,14 @@
       "reason": [
         "facts: needs at least 2 distinct sources whose URLs answered 200 (found 0); these failed the check, replace each with a page that exists: https://www.mouthhealthy.org/all-topics-a-z/knocked-out-tooth (HTTP 404); https://www.mayoclinic.org/first-aid/first-aid-tooth-emergency/basics/art-20056676 (HTTP 403: this site refuses automated checks, so cite a different publisher)",
         "health: outcome or treatment claim \"guarantee\""
+      ]
+    },
+    {
+      "query": "dr cynthia dentist",
+      "at": "2026-12-15",
+      "gate": 2,
+      "reason": [
+        "invented: credential or expert claim \"Dr. C\""
       ]
     }
   ],

@@ -1,56 +1,28 @@
 {
   "schema": "search-loop-targets-v1",
   "site": "cynthiabrowndds.com",
-  "week": "2026-W50",
-  "generated_at": "2026-12-08T02:06:47.260Z",
+  "week": "2026-W51",
+  "generated_at": "2026-12-15T10:06:39.089Z",
   "sources": {
-    "search_console": "ok: 72 rows",
-    "comparison_pull": "ok: 4 row(s)",
+    "search_console": "ok: 71 rows",
+    "comparison_pull": "ok: 2 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 7 easy win(s) in Search Console",
+    "easy_wins": "ok: 8 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
-    "relevance_screen": "ok: kept 124 of 150 (free model)",
+    "relevance_screen": "ok: kept 104 of 150 (free model)",
     "top10": "ok: 15 top-10 read(s) via brave"
   },
   "targets": [
     {
-      "query": "porcelain veneers vs composite bonding",
-      "variants": [
-        "porcelain veneers or composite bonding"
-      ],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "comparison_pull": true,
-        "comparison_position": 75.6,
-        "comparison_impressions": 7,
-        "comparison_page": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "comparison search: Search Console shows people choosing between options here (position 75.6, 7 impressions); built after AI answer misses, before other searches",
-        "autocomplete demand (google/bing)"
-      ],
-      "comparison": true
-    },
-    {
-      "query": "composite resin bonding vs veneers",
+      "query": "composite teeth bonding vs veneers",
       "variants": [],
       "signals": {
         "words": 5,
         "question": false,
         "comparison_only": true,
         "comparison_pull": true,
-        "comparison_position": 98,
+        "comparison_position": 79,
         "comparison_impressions": 1,
         "comparison_page": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
         "top10": "not read: outside this run's top-10 budget"
@@ -63,21 +35,21 @@
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "comparison search: Search Console shows people choosing between options here (position 98, 1 impressions); built after AI answer misses, before other searches",
+        "comparison search: Search Console shows people choosing between options here (position 79, 1 impressions); built after AI answer misses, before other searches",
         "autocomplete demand (google/bing)"
       ],
       "comparison": true
     },
     {
-      "query": "composite teeth bonding vs veneers",
+      "query": "porcelain veneers vs composite bonding",
       "variants": [],
       "signals": {
         "words": 5,
         "question": false,
         "comparison_only": true,
         "comparison_pull": true,
-        "comparison_position": 87.7,
-        "comparison_impressions": 3,
+        "comparison_position": 85,
+        "comparison_impressions": 1,
         "comparison_page": "https://cynthiabrowndds.com/questions/veneers-vs-composite-bonding/",
         "top10": "not read: outside this run's top-10 budget"
       },
@@ -89,7 +61,7 @@
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "comparison search: Search Console shows people choosing between options here (position 87.7, 3 impressions); built after AI answer misses, before other searches",
+        "comparison search: Search Console shows people choosing between options here (position 85, 1 impressions); built after AI answer misses, before other searches",
         "autocomplete demand (google/bing)"
       ],
       "comparison": true
@@ -100,8 +72,8 @@
       "signals": {
         "words": 4,
         "question": false,
-        "gsc_position": 14.4,
-        "gsc_impressions": 11,
+        "gsc_position": 14.9,
+        "gsc_impressions": 7,
         "gsc_page": "https://cynthiabrowndds.com/services/",
         "neighbour": {
           "sim": 0.75,
@@ -112,132 +84,36 @@
           "words": 4,
           "covered": 0.25,
           "parts_best_position": 1,
-          "parts_rows": 17
+          "parts_rows": 16
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.23,
+          "weakness": 0.31,
           "counts": {
             "results": 10,
-            "directories": 2,
+            "directories": 3,
             "forums": 0,
             "off_target_national": 0,
             "thin_or_old": 0,
-            "exact_answer": 4
+            "exact_answer": 5
           },
           "reasons": [
-            "top 10: 2 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
+            "top 10: 3 directories, 0 forums, 0 off-target national, 0 thin or old, 5 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 52.7,
-        "can_be_one": 75.5
+        "striking": 49.5,
+        "can_be_one": 78.7
       },
-      "score": 75.5,
+      "score": 78.7,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
         "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
         "no site page answers this 4-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.23): 2 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
+        "weak top 10 (0.31): 3 directories, 0 forums, 0 off-target national, 0 thin or old, 5 answer the exact question",
         "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "dr brown dentist office",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "gsc_position": 8,
-        "gsc_impressions": 7,
-        "gsc_page": "https://cynthiabrowndds.com/",
-        "neighbour": {
-          "sim": 0.5,
-          "of": "dr cynthia brown",
-          "why": "top 1 with 1 impressions"
-        },
-        "unanswered": {
-          "words": 4,
-          "covered": 0.25,
-          "parts_best_position": 1,
-          "parts_rows": 14
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 62,
-        "can_be_one": 57.5
-      },
-      "score": 62,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 8 in Search Console (7 impressions)",
-        "can-be-#1 score 57.5 too (taken by the striking lane's turn)"
-      ]
-    },
-    {
-      "query": "dr cynthia brown olive branch",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "local": true,
-        "place_variant_of": "dr cynthia brown southaven",
-        "neighbour": {
-          "sim": 0.6,
-          "of": "dr cynthia brown",
-          "why": "top 1 with 1 impressions"
-        },
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 1,
-          "parts_rows": 19
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.15,
-          "counts": {
-            "results": 10,
-            "directories": 2,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 2
-          },
-          "reasons": [
-            "top 10: 2 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 57
-      },
-      "score": 57,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
-        "no site page answers this 5-word question, and the site holds its parts at position 1",
-        "weak top 10 (0.15): 2 directories, 0 forums, 0 off-target national, 0 thin or old, 2 answer the exact question"
       ]
     },
     {
@@ -246,14 +122,16 @@
       "signals": {
         "words": 5,
         "question": false,
-        "gsc_position": 10,
-        "gsc_impressions": 1,
+        "gsc_position": 8.6,
+        "gsc_impressions": 5,
         "gsc_page": "https://cynthiabrowndds.com/locations/",
+        "google_suggest": true,
+        "local": true,
         "unanswered": {
           "words": 5,
           "covered": 0.4,
-          "parts_best_position": 7.2,
-          "parts_rows": 2
+          "parts_best_position": 1,
+          "parts_rows": 5
         },
         "top10": {
           "provider": "brave",
@@ -272,15 +150,100 @@
         }
       },
       "scores": {
-        "striking": 50.4,
+        "striking": 79.2,
+        "can_be_one": 49.2
+      },
+      "score": 79.2,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 8.6 in Search Console (5 impressions)",
+        "can-be-#1 score 49.2 too (taken by the striking lane's turn)"
+      ]
+    },
+    {
+      "query": "50 goodman rd w southaven ms 38671",
+      "variants": [],
+      "signals": {
+        "words": 7,
+        "question": false,
+        "gsc_position": 8,
+        "gsc_impressions": 2,
+        "gsc_page": "https://cynthiabrowndds.com/locations/",
+        "unanswered": {
+          "words": 7,
+          "covered": 0.43,
+          "parts_best_position": 7,
+          "parts_rows": 2
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.62,
+          "counts": {
+            "results": 10,
+            "directories": 6,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 4
+          },
+          "reasons": [
+            "top 10: 6 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 56.3,
+        "can_be_one": 64.8
+      },
+      "score": 64.8,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "no site page answers this 7-word question, and the site holds its parts at position 7",
+        "weak top 10 (0.62): 6 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "how can i calm my anxiety before going to the dentist",
+      "variants": [],
+      "signals": {
+        "words": 11,
+        "question": true,
+        "google_suggest": true,
+        "unanswered": {
+          "words": 5,
+          "covered": 0.4,
+          "parts_best_position": 4,
+          "parts_rows": 4
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.23,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 2,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 2 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 30,
         "can_be_one": 49.2
       },
       "score": 49.2,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 7.2",
-        "weak top 10 (0.23): 3 directories, 0 forums, 0 off-target national, 0 thin or old, 4 answer the exact question",
+        "no site page answers this 5-word question, and the site holds its parts at position 4",
+        "weak top 10 (0.23): 0 directories, 0 forums, 0 off-target national, 2 thin or old, 0 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -291,11 +254,11 @@
         "words": 5,
         "question": true,
         "gsc_position": 9,
-        "gsc_impressions": 2,
+        "gsc_impressions": 4,
         "gsc_page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
         "top10": {
           "provider": "brave",
-          "weakness": 0.54,
+          "weakness": 0.46,
           "counts": {
             "results": 10,
             "directories": 0,
@@ -310,57 +273,56 @@
         }
       },
       "scores": {
-        "striking": 59.5,
-        "can_be_one": 31.6
+        "striking": 62.5,
+        "can_be_one": 28.4
       },
-      "score": 59.5,
+      "score": 62.5,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 9 in Search Console (2 impressions)",
-        "can-be-#1 score 31.6 too (taken by the striking lane's turn)"
+        "already ranks 9 in Search Console (4 impressions)",
+        "can-be-#1 score 28.4 too (taken by the striking lane's turn)"
       ]
     },
     {
-      "query": "cynthia brown dds",
+      "query": "affordable dentist olive branch ms",
       "variants": [],
       "signals": {
-        "words": 3,
+        "words": 5,
         "question": false,
-        "gsc_position": 8.5,
-        "gsc_impressions": 2,
-        "gsc_page": "https://cynthiabrowndds.com/questions/",
+        "google_suggest": true,
+        "local": true,
         "neighbour": {
-          "sim": 0.67,
-          "of": "dr cynthia brown",
+          "sim": 0.8,
+          "of": "dentist olive branch ms",
           "why": "top 1 with 1 impressions"
         },
         "top10": {
           "provider": "brave",
-          "weakness": 0.31,
+          "weakness": 0.23,
           "counts": {
             "results": 10,
             "directories": 3,
-            "forums": 1,
+            "forums": 0,
             "off_target_national": 0,
             "thin_or_old": 1,
-            "exact_answer": 4
+            "exact_answer": 2
           },
           "reasons": [
-            "top 10: 3 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question"
+            "top 10: 3 directories, 0 forums, 0 off-target national, 1 thin or old, 2 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 45.4,
-        "can_be_one": 45.9
+        "striking": 30,
+        "can_be_one": 47.2
       },
-      "score": 45.9,
+      "score": 47.2,
       "kind": "new",
       "lane": "can_be_one",
       "reasons": [
-        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
-        "weak top 10 (0.31): 3 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question",
+        "easy-win neighbour of \"dentist olive branch ms\" (top 1 with 1 impressions)",
+        "weak top 10 (0.23): 3 directories, 0 forums, 0 off-target national, 1 thin or old, 2 answer the exact question",
         "people search it (autocomplete or impressions)"
       ]
     },
@@ -408,131 +370,19 @@
       ]
     },
     {
-      "query": "emergency dentist near southaven",
+      "query": "doctor brown dentist",
       "variants": [],
       "signals": {
-        "words": 4,
+        "words": 3,
         "question": false,
-        "gsc_position": 10.8,
-        "gsc_impressions": 10,
-        "gsc_page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.08,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 1,
-            "exact_answer": 2
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 2 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 58.7,
-        "can_be_one": 13.2
-      },
-      "score": 58.7,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "already ranks 10.8 in Search Console (10 impressions)",
-        "can-be-#1 evidence too thin (13.2 < 15)"
-      ]
-    },
-    {
-      "query": "where is there an emergency dentist near me",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "local": true,
-        "unanswered": {
-          "words": 5,
-          "covered": 0.4,
-          "parts_best_position": 7.8,
-          "parts_rows": 1
-        },
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.08,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 1,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 35,
-        "can_be_one": 43.2
-      },
-      "score": 43.2,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "no site page answers this 5-word question, and the site holds its parts at position 7.8",
-        "weak top 10 (0.08): 0 directories, 0 forums, 0 off-target national, 1 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "fear of the dentist name",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 17,
+        "gsc_position": 8,
         "gsc_impressions": 1,
-        "gsc_page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
-        "top10": {
-          "provider": "brave",
-          "weakness": 0.46,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 4,
-            "exact_answer": 0
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 4 thin or old, 0 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 37.6,
-        "can_be_one": 28.4
-      },
-      "score": 28.4,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "weak top 10 (0.46): 0 directories, 0 forums, 0 off-target national, 4 thin or old, 0 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "walk in dentist southaven ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "gsc_position": 11.8,
-        "gsc_impressions": 5,
-        "gsc_page": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
+        "gsc_page": "https://cynthiabrowndds.com/",
+        "neighbour": {
+          "sim": 0.67,
+          "of": "brown dentist",
+          "why": "top 2 with 1 impressions"
+        },
         "top10": {
           "provider": "brave",
           "weakness": 0,
@@ -550,15 +400,100 @@
         }
       },
       "scores": {
-        "striking": 53.4,
-        "can_be_one": 0
+        "striking": 44,
+        "can_be_one": 33.5
       },
-      "score": 53.4,
+      "score": 44,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 11.8 in Search Console (5 impressions)",
-        "can-be-#1 evidence too thin (0 < 15)"
+        "already ranks 8 in Search Console (1 impressions)",
+        "can-be-#1 score 33.5 too (taken by the striking lane's turn)"
+      ]
+    },
+    {
+      "query": "family dentist olive branch ms",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "neighbour": {
+          "sim": 0.8,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.15,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 2,
+            "exact_answer": 2
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 2 thin or old, 2 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 44
+      },
+      "score": 44,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"dentist olive branch ms\" (top 1 with 1 impressions)",
+        "weak top 10 (0.15): 0 directories, 0 forums, 0 off-target national, 2 thin or old, 2 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "dr cynthia dentist",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 8,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/",
+        "neighbour": {
+          "sim": 0.67,
+          "of": "dr cynthia brown",
+          "why": "top 1 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.23,
+          "counts": {
+            "results": 10,
+            "directories": 3,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 1,
+            "exact_answer": 5
+          },
+          "reasons": [
+            "top 10: 3 directories, 0 forums, 0 off-target national, 1 thin or old, 5 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 44,
+        "can_be_one": 42.7
+      },
+      "score": 42.7,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"dr cynthia brown\" (top 1 with 1 impressions)",
+        "weak top 10 (0.23): 3 directories, 0 forums, 0 off-target national, 1 thin or old, 5 answer the exact question",
+        "people search it (autocomplete or impressions)"
       ]
     },
     {
@@ -590,60 +525,69 @@
         "striking": 40.4,
         "can_be_one": 16
       },
-      "score": 16,
-      "kind": "new",
-      "lane": "can_be_one",
-      "reasons": [
-        "weak top 10 (0.15): 1 directories, 1 forums, 0 off-target national, 1 thin or old, 4 answer the exact question",
-        "people search it (autocomplete or impressions)"
-      ]
-    },
-    {
-      "query": "doctor brown dentist",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "gsc_position": 8,
-        "gsc_impressions": 1,
-        "gsc_page": "https://cynthiabrowndds.com/",
-        "top10": {
-          "provider": "brave",
-          "weakness": 0,
-          "counts": {
-            "results": 10,
-            "directories": 0,
-            "forums": 0,
-            "off_target_national": 0,
-            "thin_or_old": 0,
-            "exact_answer": 1
-          },
-          "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
-          ]
-        }
-      },
-      "scores": {
-        "striking": 44,
-        "can_be_one": 0
-      },
-      "score": 44,
+      "score": 40.4,
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 8 in Search Console (1 impressions)",
-        "can-be-#1 evidence too thin (0 < 15)"
+        "already ranks 10 in Search Console (1 impressions)",
+        "can-be-#1 score 16 too (taken by the striking lane's turn)"
       ]
     },
     {
-      "query": "fear of dentist rogers ar",
+      "query": "dentist office olive branch ms",
       "variants": [],
       "signals": {
         "words": 5,
         "question": false,
-        "gsc_position": 18,
-        "gsc_impressions": 1,
-        "gsc_page": "https://cynthiabrowndds.com/questions/is-dental-anxiety-real/",
+        "google_suggest": true,
+        "local": true,
+        "neighbour": {
+          "sim": 0.8,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.08,
+          "counts": {
+            "results": 10,
+            "directories": 1,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 0
+          },
+          "reasons": [
+            "top 10: 1 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 41.2
+      },
+      "score": 41.2,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"dentist olive branch ms\" (top 1 with 1 impressions)",
+        "weak top 10 (0.08): 1 directories, 0 forums, 0 off-target national, 0 thin or old, 0 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
+      "query": "emergency dentist olive branch ms",
+      "variants": [],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "neighbour": {
+          "sim": 0.8,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        },
         "top10": {
           "provider": "brave",
           "weakness": 0,
@@ -653,23 +597,24 @@
             "forums": 0,
             "off_target_national": 0,
             "thin_or_old": 0,
-            "exact_answer": 1
+            "exact_answer": 8
           },
           "reasons": [
-            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 1 answer the exact question"
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 8 answer the exact question"
           ]
         }
       },
       "scores": {
-        "striking": 35.8,
-        "can_be_one": 0
+        "striking": 30,
+        "can_be_one": 38
       },
-      "score": 35.8,
+      "score": 38,
       "kind": "new",
-      "lane": "striking",
+      "lane": "can_be_one",
       "reasons": [
-        "already ranks 18 in Search Console (1 impressions)",
-        "can-be-#1 evidence too thin (0 < 15)"
+        "easy-win neighbour of \"dentist olive branch ms\" (top 1 with 1 impressions)",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 8 answer the exact question",
+        "people search it (autocomplete or impressions)"
       ]
     },
     {
@@ -709,6 +654,49 @@
       ]
     },
     {
+      "query": "dentist in 38654",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "gsc_position": 25,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/",
+        "neighbour": {
+          "sim": 0.5,
+          "of": "brown dentist",
+          "why": "top 2 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0,
+          "counts": {
+            "results": 10,
+            "directories": 0,
+            "forums": 0,
+            "off_target_national": 0,
+            "thin_or_old": 0,
+            "exact_answer": 6
+          },
+          "reasons": [
+            "top 10: 0 directories, 0 forums, 0 off-target national, 0 thin or old, 6 answer the exact question"
+          ]
+        }
+      },
+      "scores": {
+        "striking": 13.1,
+        "can_be_one": 27.5
+      },
+      "score": 27.5,
+      "kind": "new",
+      "lane": "can_be_one",
+      "reasons": [
+        "easy-win neighbour of \"brown dentist\" (top 2 with 1 impressions)",
+        "weak top 10 (0): 0 directories, 0 forums, 0 off-target national, 0 thin or old, 6 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ]
+    },
+    {
       "query": "who to call for emergency dentist",
       "variants": [],
       "signals": {
@@ -744,174 +732,6 @@
         "can_be_one": 0
       },
       "score": 35,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "where can i get an emergency dentist appointment",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": true,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 35,
-        "can_be_one": 0
-      },
-      "score": 35,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dentist olive branch ms hacks cross",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "emergency dentist olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dentist office olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "affordable dentist olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "family dentist olive branch ms",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dentist southaven ms church rd",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dentist southaven ms accepting payment plans",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "local": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
       "kind": "new",
       "lane": "striking",
       "reasons": [
@@ -1139,66 +959,6 @@
       ]
     },
     {
-      "query": "can dental implants cause dizziness",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can dental implants affect your health",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "can dental implants cause nerve pain",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": true,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 30,
-        "can_be_one": 0
-      },
-      "score": 30,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "can dentist prescribe anxiety meds",
       "variants": [],
       "signals": {
@@ -1322,10 +1082,31 @@
       ]
     },
     {
-      "query": "is composite bonding better than veneers",
+      "query": "whats the number for emergency dentist",
       "variants": [],
       "signals": {
         "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 30,
+        "can_be_one": 0
+      },
+      "score": 30,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "can dentist give you something for anxiety",
+      "variants": [],
+      "signals": {
+        "words": 7,
         "question": true,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
@@ -1342,14 +1123,36 @@
       ]
     },
     {
-      "query": "teeth whitening near olive branch",
+      "query": "can dentists prescribe xanax",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 4,
+        "question": true,
+        "gsc_position": 27,
+        "gsc_impressions": 2,
+        "gsc_page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 26.8,
+        "can_be_one": 0
+      },
+      "score": 26.8,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "already ranks 27 in Search Console (2 impressions)"
+      ]
+    },
+    {
+      "query": "dentist anxiety medication",
+      "variants": [],
+      "signals": {
+        "words": 3,
         "question": false,
-        "gsc_position": 25.7,
-        "gsc_impressions": 3,
-        "gsc_page": "https://cynthiabrowndds.com/questions/dental-olive-branch-ms/",
+        "gsc_position": 18,
+        "gsc_impressions": 1,
+        "gsc_page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
         "top10": "not read: outside this run's top-10 budget"
       },
       "scores": {
@@ -1360,7 +1163,7 @@
       "kind": "new",
       "lane": "striking",
       "reasons": [
-        "already ranks 25.7 in Search Console (3 impressions)"
+        "already ranks 18 in Search Console (1 impressions)"
       ]
     },
     {
@@ -1606,8 +1409,7 @@
     {
       "query": "veneers vs bonding teeth",
       "variants": [
-        "veneers or bonding teeth",
-        "teeth bonding vs veneers"
+        "veneers or bonding teeth"
       ],
       "signals": {
         "words": 4,
@@ -1750,26 +1552,6 @@
     },
     {
       "query": "bleeding gums means perio",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "bleeding gums after flossing",
       "variants": [],
       "signals": {
         "words": 4,
@@ -2029,6 +1811,46 @@
       ]
     },
     {
+      "query": "dental cleaning how long",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "dental cleaning how long before eating",
+      "variants": [],
+      "signals": {
+        "words": 6,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 25,
+        "can_be_one": 0
+      },
+      "score": 25,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "cavity signs and symptoms",
       "variants": [],
       "signals": {
@@ -2189,10 +2011,10 @@
       ]
     },
     {
-      "query": "dentures vs implants pros cons",
+      "query": "dentures vs implants pros and cons",
       "variants": [],
       "signals": {
-        "words": 5,
+        "words": 6,
         "question": false,
         "google_suggest": true,
         "top10": "not read: outside this run's top-10 budget"
@@ -2412,246 +2234,6 @@
       ]
     },
     {
-      "query": "porcelain veneers vs dental bonding",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "porcelain veneers or composite bonding which is better",
-      "variants": [],
-      "signals": {
-        "words": 8,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "difference between porcelain veneers and composite bonding",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dental veneers vs composite bonding",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "composite bonding vs porcelain veneers price",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "porcelain veneers vs bonding",
-      "variants": [],
-      "signals": {
-        "words": 4,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "composite bonding vs veneers cost",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "composite bonding vs veneers pros and cons",
-      "variants": [],
-      "signals": {
-        "words": 7,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "composite bonding vs veneers vs crowns",
-      "variants": [],
-      "signals": {
-        "words": 6,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "composite bonding vs veneers difference",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "composite bonding vs veneers pictures",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "teeth bonding vs veneers cost",
-      "variants": [],
-      "signals": {
-        "words": 5,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 25,
-        "can_be_one": 0
-      },
-      "score": 25,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "dental southaven ms",
       "variants": [],
       "signals": {
@@ -2734,46 +2316,6 @@
       ]
     },
     {
-      "query": "dental anxiety meds",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
-      "query": "dental anxiety treatment",
-      "variants": [],
-      "signals": {
-        "words": 3,
-        "question": false,
-        "google_suggest": true,
-        "top10": "not read: outside this run's top-10 budget"
-      },
-      "scores": {
-        "striking": 15,
-        "can_be_one": 0
-      },
-      "score": 15,
-      "kind": "new",
-      "lane": "striking",
-      "reasons": [
-        "autocomplete demand (google/bing)"
-      ]
-    },
-    {
       "query": "teeth whitening cost",
       "variants": [],
       "signals": {
@@ -2834,7 +2376,67 @@
       ]
     },
     {
+      "query": "bleeding gums causes",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
       "query": "bleeding gums pregnancy",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bleeding gums mouthwash",
+      "variants": [],
+      "signals": {
+        "words": 3,
+        "question": false,
+        "google_suggest": true,
+        "top10": "not read: outside this run's top-10 budget"
+      },
+      "scores": {
+        "striking": 15,
+        "can_be_one": 0
+      },
+      "score": 15,
+      "kind": "new",
+      "lane": "striking",
+      "reasons": [
+        "autocomplete demand (google/bing)"
+      ]
+    },
+    {
+      "query": "bad breath causes",
       "variants": [],
       "signals": {
         "words": 3,
@@ -2855,96 +2457,6 @@
     }
   ],
   "strengthen": [
-    {
-      "query": "family dentist olive branch ms",
-      "page": "/questions/dentist-olive-branch-mississippi/",
-      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
-      "score": 30,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.60 >= 0.6)",
-      "at": "2026-12-10"
-    },
-    {
-      "query": "affordable dentist olive branch ms",
-      "page": "/questions/dentist-olive-branch-mississippi/",
-      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
-      "score": 30,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.60 >= 0.6)",
-      "at": "2026-12-10"
-    },
-    {
-      "query": "dentist office olive branch ms",
-      "page": "/questions/dentist-olive-branch-mississippi/",
-      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
-      "score": 30,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.60 >= 0.6)",
-      "at": "2026-12-10"
-    },
-    {
-      "query": "emergency dentist olive branch ms",
-      "page": "/questions/dentist-olive-branch-mississippi/",
-      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
-      "score": 30,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.60 >= 0.6)",
-      "at": "2026-12-10"
-    },
-    {
-      "query": "doctor brown dentist",
-      "page": "/questions/dr-cynthia-brown/",
-      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
-      "score": 44,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.75 >= 0.6)",
-      "at": "2026-12-09"
-    },
-    {
-      "query": "walk in dentist southaven ms",
-      "page": "/questions/emergency-dentist-southaven-ms/",
-      "url": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
-      "score": 53.4,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.60 >= 0.6)",
-      "at": "2026-12-09"
-    },
-    {
-      "query": "emergency dentist near southaven",
-      "page": "/questions/emergency-dentist-southaven-ms/",
-      "url": "https://cynthiabrowndds.com/questions/emergency-dentist-southaven-ms/",
-      "score": 58.7,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.75 >= 0.6)",
-      "at": "2026-12-09"
-    },
-    {
-      "query": "where is there an emergency dentist near me",
-      "page": "/questions/dentist-office-in-memphis-tn/",
-      "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
-      "score": 43.2,
-      "from": "distinct-gate",
-      "matched_by": "high token overlap (0.60 >= 0.6)",
-      "at": "2026-12-08"
-    },
-    {
-      "query": "cynthia brown doctor",
-      "page": "/questions/dr-cynthia-brown/",
-      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
-      "score": 45.9,
-      "from": "distinct-gate",
-      "matched_by": "same wording",
-      "at": "2026-12-08"
-    },
-    {
-      "query": "cynthia brown dds",
-      "page": "/questions/dr-cynthia-brown/",
-      "url": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
-      "score": 45.9,
-      "from": "distinct-gate",
-      "matched_by": "same wording",
-      "at": "2026-12-08"
-    },
     {
       "query": "dentist olive branch ms",
       "variants": [],
@@ -2970,11 +2482,16 @@
         "words": 5,
         "question": false,
         "google_suggest": true,
-        "local": true
+        "local": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "brown dentist",
+          "why": "top 2 with 1 impressions"
+        }
       },
       "scores": {
         "striking": 30,
-        "can_be_one": 0
+        "can_be_one": 27.5
       },
       "score": 30,
       "page": "/questions/emergency-dentist-southaven-ms/"
@@ -2996,7 +2513,9 @@
     },
     {
       "query": "what can a dentist give you for anxiety",
-      "variants": [],
+      "variants": [
+        "what can dentist give you for anxiety"
+      ],
       "signals": {
         "words": 8,
         "question": true,
@@ -3016,14 +2535,41 @@
         "words": 4,
         "question": false,
         "google_suggest": true,
-        "local": true
+        "local": true,
+        "neighbour": {
+          "sim": 0.5,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        }
       },
       "scores": {
         "striking": 30,
-        "can_be_one": 0
+        "can_be_one": 27.5
       },
       "score": 30,
       "page": "/questions/dentist-office-in-memphis-tn/"
+    },
+    {
+      "query": "dentist in olive branch",
+      "variants": [],
+      "signals": {
+        "words": 4,
+        "question": false,
+        "gsc_position": 25.5,
+        "gsc_impressions": 2,
+        "gsc_page": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+        "neighbour": {
+          "sim": 0.75,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        }
+      },
+      "scores": {
+        "striking": 24.5,
+        "can_be_one": 36.3
+      },
+      "score": 24.5,
+      "page": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/"
     },
     {
       "query": "dentist southaven ms",
@@ -3031,15 +2577,21 @@
       "signals": {
         "words": 3,
         "question": false,
+        "local": true,
+        "place_variant_of": "dentist olive branch ms",
         "google_suggest": true,
-        "local": true
+        "neighbour": {
+          "sim": 0.5,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        }
       },
       "scores": {
         "striking": 20,
-        "can_be_one": 0
+        "can_be_one": 27.5
       },
       "score": 20,
-      "page": "/questions/dentist-southaven-ms-getwell/"
+      "page": "/questions/dentist-southaven-ms-accepting-payment-plans/"
     },
     {
       "query": "dental anxiety",

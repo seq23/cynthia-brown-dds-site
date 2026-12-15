@@ -1,8 +1,8 @@
 {
   "schema": "search-loop-discovery-v1",
   "site": "cynthiabrowndds.com",
-  "week": "2026-W50",
-  "generated_at": "2026-12-08T02:06:47.260Z",
+  "week": "2026-W51",
+  "generated_at": "2026-12-15T10:06:39.089Z",
   "paid_calls": 0,
   "cost_usd": 0,
   "hosts": {
@@ -38,17 +38,17 @@
     }
   },
   "sources": {
-    "search_console": "ok: 72 rows",
-    "comparison_pull": "ok: 4 row(s)",
+    "search_console": "ok: 71 rows",
+    "comparison_pull": "ok: 2 row(s)",
     "bing_webmaster": "ok: 0 rows",
-    "easy_wins": "ok: 7 easy win(s) in Search Console",
+    "easy_wins": "ok: 8 easy win(s) in Search Console",
     "suggestqueries.google.com": "ok",
     "api.bing.com": "not read: unavailable after 3 failures (last http 204)",
-    "relevance_screen": "ok: kept 124 of 150 (free model)",
+    "relevance_screen": "ok: kept 104 of 150 (free model)",
     "top10": "ok: 15 top-10 read(s) via brave"
   },
   "seeds": {
-    "planned": 700,
+    "planned": 701,
     "asked": 77,
     "topics": 14,
     "topics_asked": 14,
@@ -56,17 +56,16 @@
     "priority_targets": 0
   },
   "notes": [
-    "autocomplete stopped at its budget of 80 calls (77 of 700 planned questions asked)"
+    "autocomplete stopped at its budget of 80 calls (77 of 701 planned questions asked)"
   ],
   "competition": "ok: 15 top-10 read(s) via brave",
   "comparison": {
-    "pulled": "ok: 4 row(s)",
-    "candidates": 3,
-    "confirmed": 3,
+    "pulled": "ok: 2 row(s)",
+    "candidates": 2,
+    "confirmed": 2,
     "queued": [
-      "porcelain veneers vs composite bonding",
-      "composite resin bonding vs veneers",
-      "composite teeth bonding vs veneers"
+      "composite teeth bonding vs veneers",
+      "porcelain veneers vs composite bonding"
     ]
   },
   "lanes": {
@@ -74,8 +73,8 @@
       "can_be_one": 2,
       "striking": 1
     },
-    "can_be_one": 8,
-    "striking": 116,
+    "can_be_one": 10,
+    "striking": 94,
     "weights": {
       "neighbour": 35,
       "unanswered": 30,
@@ -84,9 +83,9 @@
     }
   },
   "counts": {
-    "candidates": 182,
-    "targets": 124,
-    "strengthen_candidates": 9,
+    "candidates": 179,
+    "targets": 104,
+    "strengthen_candidates": 10,
     "dropped_shared_audience": 0
   }
 }
