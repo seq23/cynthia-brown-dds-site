@@ -1177,7 +1177,11 @@
       "inspected_at": "2026-11-17",
       "indexed": true,
       "indexed_at": "2026-11-17",
-      "winner": "2026-11-17"
+      "winner": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-16",
+        "changes": []
+      }
     },
     {
       "slug": "is-dental-anxiety-real",
