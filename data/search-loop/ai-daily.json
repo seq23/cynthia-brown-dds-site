@@ -839,6 +839,27 @@
         "since": "2026-12-14T10:23:54.140Z",
         "until": "2026-12-15T10:23:54.140Z"
       }
+    },
+    "2026-12-16": {
+      "ai_visitors": {
+        "total": 0,
+        "by_engine": {},
+        "by_path": {},
+        "source": "web-analytics"
+      },
+      "ai_bot_hits": {
+        "total": 9,
+        "by_bot": {
+          "Meta-ExternalAgent": 1,
+          "OAI-SearchBot (ChatGPT search)": 2,
+          "Amazonbot": 4,
+          "GPTBot (OpenAI training)": 2
+        }
+      },
+      "window": {
+        "since": "2026-12-15T06:13:57.586Z",
+        "until": "2026-12-16T06:13:57.586Z"
+      }
     }
   }
 }
