@@ -1,19 +1,19 @@
 {
   "schema": "cbdds-gsc-truth-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-15T10:23:49.987Z",
-  "day": "2026-12-15",
+  "collected_at": "2026-12-16T06:13:57.233Z",
+  "day": "2026-12-16",
   "window": {
-    "start": "2026-11-15",
-    "end": "2026-12-13",
+    "start": "2026-11-16",
+    "end": "2026-12-14",
     "days": 28,
     "lag_days": 2
   },
   "totals": {
-    "clicks": 16,
-    "impressions": 857,
-    "ctr": 1.87,
-    "position": 12.32,
+    "clicks": 17,
+    "impressions": 881,
+    "ctr": 1.93,
+    "position": 12.24,
     "source": "searchAnalytics with no dimensions, the same window as the rows below"
   },
   "queries": [
@@ -116,11 +116,18 @@
       "position": 27
     },
     {
+      "query": "cynthia brown",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 25
+    },
+    {
       "query": "cynthia brown dds",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 2.33
+      "position": 2
     },
     {
       "query": "cynthia brown doctor",
@@ -216,23 +223,23 @@
     {
       "query": "dr cynthia brown",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 11.14
+      "position": 12.67
     },
     {
       "query": "dr cynthia brown reviews",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 25,
       "ctr": 0,
-      "position": 12.83
+      "position": 12.72
     },
     {
       "query": "dr cynthia brown southaven",
       "clicks": 0,
-      "impressions": 58,
+      "impressions": 61,
       "ctr": 0,
-      "position": 7.45
+      "position": 7.36
     },
     {
       "query": "dr cynthia dentist",
@@ -265,9 +272,9 @@
     {
       "query": "olive branch orthodontist",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0,
-      "position": 50.5
+      "position": 43.25
     },
     {
       "query": "orthodontics olive branch ms",
@@ -286,9 +293,9 @@
     {
       "query": "orthodontist olive branch ms",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 52.71
+      "position": 51.38
     },
     {
       "query": "smile philosophy",
@@ -322,38 +329,38 @@
   "pages": [
     {
       "page": "https://cynthiabrowndds.com/",
-      "clicks": 7,
-      "impressions": 234,
-      "ctr": 2.99,
-      "position": 11.25
+      "clicks": 8,
+      "impressions": 245,
+      "ctr": 3.27,
+      "position": 11.38
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
       "clicks": 5,
-      "impressions": 306,
-      "ctr": 1.63,
-      "position": 9.11
+      "impressions": 315,
+      "ctr": 1.59,
+      "position": 9.02
     },
     {
       "page": "https://cynthiabrowndds.com/about/",
       "clicks": 2,
-      "impressions": 97,
-      "ctr": 2.06,
-      "position": 8.61
+      "impressions": 98,
+      "ctr": 2.04,
+      "position": 8.73
     },
     {
       "page": "https://cynthiabrowndds.com/locations/",
       "clicks": 1,
-      "impressions": 95,
-      "ctr": 1.05,
-      "position": 17.75
+      "impressions": 104,
+      "ctr": 0.96,
+      "position": 18.49
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dental-implants-cause-anxiety/",
       "clicks": 1,
       "impressions": 103,
       "ctr": 0.97,
-      "position": 13.47
+      "position": 13.42
     },
     {
       "page": "https://cynthiabrowndds.com/book/",
@@ -365,9 +372,9 @@
     {
       "page": "https://cynthiabrowndds.com/disclaimer/",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 24.33
+      "position": 24.8
     },
     {
       "page": "https://cynthiabrowndds.com/privacy/",
@@ -442,9 +449,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
       "clicks": 0,
-      "impressions": 35,
+      "impressions": 38,
       "ctr": 0,
-      "position": 7.11
+      "position": 6.95
     },
     {
       "page": "https://cynthiabrowndds.com/questions/why-do-i-have-dental-anxiety/",
@@ -466,13 +473,6 @@
       "impressions": 8,
       "ctr": 0,
       "position": 40.25
-    },
-    {
-      "page": "https://cynthiabrowndds.com/resources/insights/gums-bleeding-bad-breath/",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 5
     },
     {
       "page": "https://cynthiabrowndds.com/resources/insights/new-year-smile-reset/",
@@ -504,11 +504,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-15",
-      "clicks": 0,
-      "impressions": 20
-    },
     {
       "date": "2026-11-16",
       "clicks": 0,
@@ -648,6 +643,11 @@
       "date": "2026-12-13",
       "clicks": 0,
       "impressions": 26
+    },
+    {
+      "date": "2026-12-14",
+      "clicks": 1,
+      "impressions": 44
     }
   ]
 }
