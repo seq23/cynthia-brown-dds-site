@@ -516,10 +516,10 @@
       "impressions_total": 1
     }
   },
-  "updated_at": "2026-12-16T06:13:57.233Z",
+  "updated_at": "2026-12-16T21:23:19.107Z",
   "counts": {
     "known": 64,
     "in_window_today": 44,
-    "new_today": 1
+    "new_today": 0
   }
 }
