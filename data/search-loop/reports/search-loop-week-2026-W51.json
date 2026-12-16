@@ -2,18 +2,18 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W51",
   "site": "cynthiabrowndds.com",
-  "generated_at": "2026-12-16T06:13:57.586Z",
+  "generated_at": "2026-12-16T21:23:19.886Z",
   "state": "running",
   "published": 6,
   "indexed": 22,
   "pace": 10,
   "ai_visitors": 0,
-  "ai_bot_hits": 112,
+  "ai_bot_hits": 110,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 1,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 58,
+  "held_by_cap": 68,
   "redirected": [
     {
       "query": "emergency dentist olive branch ms",
@@ -83,7 +83,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 7
+    "could_not_tell": 8
   },
   "comparison": {
     "pulled": "ok: 2 row(s)",
@@ -95,5 +95,5 @@
     ]
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/49731910458"
+  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/49908147824"
 }
