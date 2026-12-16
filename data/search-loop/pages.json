@@ -1029,7 +1029,11 @@
       "indexnow_at": "2026-11-03",
       "inspected_at": "2026-11-17",
       "indexed": true,
-      "indexed_at": "2026-11-17"
+      "indexed_at": "2026-11-17",
+      "refreshed": {
+        "at": "2026-12-15",
+        "changes": []
+      }
     },
     {
       "slug": "what-causes-dental-anxiety",
@@ -1769,7 +1773,8 @@
           "after_hash": "9787859f0226033b3a4be5eb506be66da8c27be292feab24fcdb2c04f3c15011"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-15"
     },
     {
       "slug": "how-can-i-calm-my-anxiety-before-going-to-the-dentist",
@@ -1826,7 +1831,8 @@
       "checks": {},
       "gate_notes": [
         "b1 title does not put the search first"
-      ]
+      ],
+      "indexnow_at": "2026-12-15"
     },
     {
       "slug": "dentist-in-38654",
@@ -1895,7 +1901,8 @@
           "after_hash": "8c2659d6c31d731974b61ce116abb41b2c79212c60682bedda9f89482642940a"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-15"
     }
   ],
   "dropped": [
