@@ -876,6 +876,10 @@
           "ClaudeBot": 30,
           "GPTBot (OpenAI training)": 1
         }
+      },
+      "window": {
+        "since": "2026-12-16T18:12:22.719Z",
+        "until": "2026-12-17T18:12:22.719Z"
       }
     }
   }
