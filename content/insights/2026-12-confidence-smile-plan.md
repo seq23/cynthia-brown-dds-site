@@ -4,7 +4,7 @@
   "type": "monthly_insight",
   "title": "A Confidence-Centered Smile Plan for the New Year",
   "slug": "confidence-smile-plan",
-  "status": "approved",
+  "status": "published",
   "scheduledAt": "2026-12-15",
   "summary": "A clear, confidence-centered guide to annual planning, smile goals, confidence.",
   "minimumWords": 900,
@@ -66,7 +66,8 @@
   "schemaType": "Article",
   "lastReviewed": "2026-06-03",
   "seoTitle": "A Smile Plan for the New Year",
-  "seoDescription": "A calm way to plan a year of dental care: health first, realistic cosmetic goals, and the conversations worth having with a licensed dental professional."
+  "seoDescription": "A calm way to plan a year of dental care: health first, realistic cosmetic goals, and the conversations worth having with a licensed dental professional.",
+  "publishedAt": "2026-12-17"
 }
 ---
 
