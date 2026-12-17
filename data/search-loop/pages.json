@@ -1395,7 +1395,11 @@
       "inspected_at": "2026-11-18",
       "indexed": true,
       "indexed_at": "2026-11-18",
-      "winner": "2026-11-18"
+      "winner": "2026-11-18",
+      "refreshed": {
+        "at": "2026-12-17",
+        "changes": []
+      }
     },
     {
       "slug": "dr-cynthia-brown",
