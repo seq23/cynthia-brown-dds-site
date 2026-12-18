@@ -2,13 +2,13 @@
   "schema": "search-loop-week-v1",
   "week": "2026-W51",
   "site": "cynthiabrowndds.com",
-  "generated_at": "2026-12-17T18:12:22.719Z",
+  "generated_at": "2026-12-18T17:59:24.543Z",
   "state": "running",
   "published": 3,
   "indexed": 22,
   "pace": 10,
   "ai_visitors": 0,
-  "ai_bot_hits": 140,
+  "ai_bot_hits": 162,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
   "wins": 1,
   "undone": 0,
@@ -22,7 +22,7 @@
     "why": "up from 25 to 28: Google impressions 831 in the last 28 days beat 395 in the 28 before"
   },
   "notes": [
-    "AI totals cover 6 measured day(s): 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-15, 2026-12-16, 2026-12-17. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
+    "AI totals cover 6 measured day(s): 2026-12-12, 2026-12-13, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
   ],
   "lanes": {
     "ratio": {
@@ -70,5 +70,5 @@
     ]
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/50121124751"
+  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/50354152377"
 }
