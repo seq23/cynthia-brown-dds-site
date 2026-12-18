@@ -1,17 +1,17 @@
 {
   "schema": "cbdds-gsc-sitemaps-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-17T18:12:05.448Z",
-  "day": "2026-12-17",
+  "collected_at": "2026-12-18T17:59:23.493Z",
+  "day": "2026-12-18",
   "sitemaps": [
     {
       "path": "https://cynthiabrowndds.com/sitemap.xml",
       "last_submitted": "2026-11-03T13:32:40.516Z",
-      "last_downloaded": "2026-12-10T10:32:33.955Z",
+      "last_downloaded": "2026-12-17T18:20:26.276Z",
       "errors": 0,
       "warnings": 0,
       "is_pending": false,
-      "submitted_urls": 46
+      "submitted_urls": 53
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
   "schema": "cbdds-gsc-truth-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-17T18:12:04.939Z",
-  "day": "2026-12-17",
+  "collected_at": "2026-12-18T17:59:23.120Z",
+  "day": "2026-12-18",
   "window": {
-    "start": "2026-11-17",
-    "end": "2026-12-15",
+    "start": "2026-11-18",
+    "end": "2026-12-16",
     "days": 28,
     "lag_days": 2
   },
   "totals": {
-    "clicks": 17,
-    "impressions": 879,
-    "ctr": 1.93,
-    "position": 12.41,
+    "clicks": 16,
+    "impressions": 907,
+    "ctr": 1.76,
+    "position": 12.48,
     "source": "searchAnalytics with no dimensions, the same window as the rows below"
   },
   "queries": [
@@ -83,21 +83,21 @@
     {
       "query": "can dentist give you something for anxiety",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 5,
       "ctr": 0,
-      "position": 5
+      "position": 4.8
     },
     {
       "query": "can dentist prescribe anxiety meds",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 12,
       "ctr": 0,
-      "position": 5.69
+      "position": 6.08
     },
     {
       "query": "can dentists prescribe anxiety medication",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 1,
       "ctr": 0,
       "position": 4
     },
@@ -132,9 +132,9 @@
     {
       "query": "cynthia brown doctor",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 37.67
+      "position": 29.25
     },
     {
       "query": "dental anxiety dental implants",
@@ -146,9 +146,9 @@
     {
       "query": "dental anxiety drugs",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 99
+      "position": 85.5
     },
     {
       "query": "dental anxiety medication",
@@ -160,16 +160,16 @@
     {
       "query": "dentist anxiety medication",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 52
+      "position": 47.25
     },
     {
       "query": "dentist in 38654",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 37.5
+      "position": 35.67
     },
     {
       "query": "dentist in 38671",
@@ -191,6 +191,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "query": "dentisttrend",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 99
     },
     {
       "query": "doctor brown dentist",
@@ -223,16 +230,16 @@
     {
       "query": "dr cynthia brown",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 12.67
+      "position": 12.29
     },
     {
       "query": "dr cynthia brown reviews",
       "clicks": 0,
-      "impressions": 24,
+      "impressions": 21,
       "ctr": 0,
-      "position": 12.38
+      "position": 12.86
     },
     {
       "query": "dr cynthia brown southaven",
@@ -258,9 +265,23 @@
     {
       "query": "dr. brown dds",
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 7.5
+    },
+    {
+      "query": "dr.brown dentist",
+      "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 9
+    },
+    {
+      "query": "house call dentist xanax",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     },
     {
       "query": "i prefer women",
@@ -286,9 +307,9 @@
     {
       "query": "orthodontics olive branch ms",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 66.6
+      "position": 69.44
     },
     {
       "query": "orthodontist in 38672",
@@ -307,9 +328,9 @@
     {
       "query": "orthodontist olive branch ms",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 7,
       "ctr": 0,
-      "position": 51.38
+      "position": 52.14
     },
     {
       "query": "smile philosophy",
@@ -343,38 +364,38 @@
   "pages": [
     {
       "page": "https://cynthiabrowndds.com/",
-      "clicks": 8,
-      "impressions": 247,
-      "ctr": 3.24,
-      "position": 11.44
+      "clicks": 7,
+      "impressions": 261,
+      "ctr": 2.68,
+      "position": 10.93
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
       "clicks": 5,
-      "impressions": 315,
-      "ctr": 1.59,
-      "position": 9.29
+      "impressions": 324,
+      "ctr": 1.54,
+      "position": 9.71
     },
     {
       "page": "https://cynthiabrowndds.com/about/",
       "clicks": 2,
-      "impressions": 93,
-      "ctr": 2.15,
-      "position": 8.69
+      "impressions": 92,
+      "ctr": 2.17,
+      "position": 9
     },
     {
       "page": "https://cynthiabrowndds.com/locations/",
       "clicks": 1,
-      "impressions": 108,
-      "ctr": 0.93,
-      "position": 19.17
+      "impressions": 109,
+      "ctr": 0.92,
+      "position": 19
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dental-implants-cause-anxiety/",
       "clicks": 1,
-      "impressions": 102,
-      "ctr": 0.98,
-      "position": 12.8
+      "impressions": 99,
+      "ctr": 1.01,
+      "position": 12.95
     },
     {
       "page": "https://cynthiabrowndds.com/book/",
@@ -421,9 +442,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-getwell/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 14,
       "ctr": 0,
-      "position": 16.62
+      "position": 16.43
     },
     {
       "page": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
@@ -463,9 +484,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
       "clicks": 0,
-      "impressions": 39,
+      "impressions": 44,
       "ctr": 0,
-      "position": 7
+      "position": 7.2
     },
     {
       "page": "https://cynthiabrowndds.com/questions/why-do-i-have-dental-anxiety/",
@@ -484,9 +505,9 @@
     {
       "page": "https://cynthiabrowndds.com/resources/insights/dental-anxiety-less-intimidating/",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 12,
       "ctr": 0,
-      "position": 40.25
+      "position": 30.5
     },
     {
       "page": "https://cynthiabrowndds.com/resources/insights/new-year-smile-reset/",
@@ -498,16 +519,16 @@
     {
       "page": "https://cynthiabrowndds.com/resources/insights/tiktok-teeth-trends/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 16,
       "ctr": 0,
-      "position": 18.38
+      "position": 22.25
     },
     {
       "page": "https://cynthiabrowndds.com/services/",
       "clicks": 0,
-      "impressions": 22,
+      "impressions": 19,
       "ctr": 0,
-      "position": 19.18
+      "position": 19.95
     },
     {
       "page": "https://cynthiabrowndds.com/smile-philosophy/",
@@ -518,11 +539,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-17",
-      "clicks": 1,
-      "impressions": 29
-    },
     {
       "date": "2026-11-18",
       "clicks": 0,
@@ -662,6 +678,11 @@
       "date": "2026-12-15",
       "clicks": 0,
       "impressions": 26
+    },
+    {
+      "date": "2026-12-16",
+      "clicks": 0,
+      "impressions": 57
     }
   ]
 }
