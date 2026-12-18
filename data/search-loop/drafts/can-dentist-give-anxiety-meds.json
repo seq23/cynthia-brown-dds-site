@@ -67,6 +67,10 @@
     {
       "q": "What should I tell my dentist about my medical history before sedation?",
       "a": "You should share a complete list of all current medications, past surgeries, chronic health conditions, and any previous reactions to anesthesia or sedatives to ensure your safety during the procedure."
+    },
+    {
+      "q": "Can a dentist prescribe anxiety meds for my visit?",
+      "a": "Yes, oral conscious sedation is a method where a licensed dentist prescribes medication to help you relax. Before any medication is prescribed, a dental professional must perform a complete clinical evaluation of your health history. This ensures the chosen method is safe and appropriate for your specific health background and dental needs."
     }
   ],
   "facts": [

@@ -1277,7 +1277,7 @@
       "url": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
       "published_at": "2026-11-04",
       "status": "live",
-      "hash": "0adfdf1149261d0e73b3df98af69c6721a29f2d7d315cf3e32df52c14de59737",
+      "hash": "d148aa78e2f7a35815217b1de0c765e83f9b9ec6c1c562ac81ec659d535a0fae",
       "model": "free-route",
       "facts": [
         "https://www.mouthhealthy.org/all-topics-a-z/anesthesia-and-sedation",
@@ -1320,7 +1320,16 @@
       "inspected_at": "2026-11-18",
       "indexed": true,
       "indexed_at": "2026-11-18",
-      "winner": "2026-11-18"
+      "winner": "2026-11-18",
+      "modified_at": "2026-12-18",
+      "refreshed": {
+        "at": "2026-12-18",
+        "changes": [
+          "question added from a real search: \"can dentist prescribe anxiety meds\""
+        ],
+        "before_hash": "0adfdf1149261d0e73b3df98af69c6721a29f2d7d315cf3e32df52c14de59737",
+        "after_hash": "d148aa78e2f7a35815217b1de0c765e83f9b9ec6c1c562ac81ec659d535a0fae"
+      }
     },
     {
       "slug": "can-dental-implants-cause-anxiety",
