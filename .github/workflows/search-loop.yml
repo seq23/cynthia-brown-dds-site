@@ -43,6 +43,8 @@ jobs:
       post_build_command: bash .github/scripts/search_loop_post_build.sh
     secrets:
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      CF2_ACCOUNT_ID: ${{ secrets.CF2_ACCOUNT_ID }}
+      CF2_WORKERS_AI_TOKEN: ${{ secrets.CF2_WORKERS_AI_TOKEN }}
       GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
       GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
       BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
