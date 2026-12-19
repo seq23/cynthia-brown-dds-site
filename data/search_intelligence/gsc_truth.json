@@ -1,22 +1,29 @@
 {
   "schema": "cbdds-gsc-truth-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-18T17:59:23.120Z",
-  "day": "2026-12-18",
+  "collected_at": "2026-12-19T18:05:03.289Z",
+  "day": "2026-12-19",
   "window": {
-    "start": "2026-11-18",
-    "end": "2026-12-16",
+    "start": "2026-11-19",
+    "end": "2026-12-17",
     "days": 28,
     "lag_days": 2
   },
   "totals": {
-    "clicks": 16,
-    "impressions": 907,
-    "ctr": 1.76,
-    "position": 12.48,
+    "clicks": 18,
+    "impressions": 912,
+    "ctr": 1.97,
+    "position": 12.22,
     "source": "searchAnalytics with no dimensions, the same window as the rows below"
   },
   "queries": [
+    {
+      "query": "cynthia brown dds",
+      "clicks": 2,
+      "impressions": 4,
+      "ctr": 50,
+      "position": 1
+    },
     {
       "query": "dr. cynthia brown",
       "clicks": 1,
@@ -34,9 +41,9 @@
     {
       "query": "8179 mcgregor crossing olive branch",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 15,
       "ctr": 0,
-      "position": 7.79
+      "position": 7.8
     },
     {
       "query": "are they black?",
@@ -62,9 +69,9 @@
     {
       "query": "can a dentist prescribe anxiety medication",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 5.75
+      "position": 6.33
     },
     {
       "query": "can a dentist prescribe diazepam?",
@@ -78,21 +85,21 @@
       "clicks": 0,
       "impressions": 4,
       "ctr": 0,
-      "position": 9.5
+      "position": 9
     },
     {
       "query": "can dentist give you something for anxiety",
       "clicks": 0,
       "impressions": 5,
       "ctr": 0,
-      "position": 4.8
+      "position": 8.6
     },
     {
       "query": "can dentist prescribe anxiety meds",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 11,
       "ctr": 0,
-      "position": 6.08
+      "position": 6.27
     },
     {
       "query": "can dentists prescribe anxiety medication",
@@ -121,13 +128,6 @@
       "impressions": 1,
       "ctr": 0,
       "position": 25
-    },
-    {
-      "query": "cynthia brown dds",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
     },
     {
       "query": "cynthia brown doctor",
@@ -237,16 +237,16 @@
     {
       "query": "dr cynthia brown reviews",
       "clicks": 0,
-      "impressions": 21,
+      "impressions": 19,
       "ctr": 0,
-      "position": 12.86
+      "position": 12.63
     },
     {
       "query": "dr cynthia brown southaven",
       "clicks": 0,
       "impressions": 57,
       "ctr": 0,
-      "position": 7.37
+      "position": 7.3
     },
     {
       "query": "dr cynthia dentist",
@@ -328,9 +328,9 @@
     {
       "query": "orthodontist olive branch ms",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 52.14
+      "position": 51.67
     },
     {
       "query": "smile philosophy",
@@ -342,9 +342,9 @@
     {
       "query": "teeth whitening near olive branch",
       "clicks": 0,
-      "impressions": 6,
+      "impressions": 7,
       "ctr": 0,
-      "position": 56.33
+      "position": 53.14
     },
     {
       "query": "tiktok teeth",
@@ -364,38 +364,38 @@
   "pages": [
     {
       "page": "https://cynthiabrowndds.com/",
-      "clicks": 7,
-      "impressions": 261,
-      "ctr": 2.68,
-      "position": 10.93
+      "clicks": 9,
+      "impressions": 267,
+      "ctr": 3.37,
+      "position": 10.65
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
       "clicks": 5,
       "impressions": 324,
       "ctr": 1.54,
-      "position": 9.71
+      "position": 9.81
     },
     {
       "page": "https://cynthiabrowndds.com/about/",
       "clicks": 2,
-      "impressions": 92,
-      "ctr": 2.17,
-      "position": 9
+      "impressions": 99,
+      "ctr": 2.02,
+      "position": 8.85
     },
     {
       "page": "https://cynthiabrowndds.com/locations/",
       "clicks": 1,
-      "impressions": 109,
-      "ctr": 0.92,
-      "position": 19
+      "impressions": 112,
+      "ctr": 0.89,
+      "position": 18.75
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dental-implants-cause-anxiety/",
       "clicks": 1,
-      "impressions": 99,
-      "ctr": 1.01,
-      "position": 12.95
+      "impressions": 97,
+      "ctr": 1.03,
+      "position": 11.22
     },
     {
       "page": "https://cynthiabrowndds.com/book/",
@@ -484,9 +484,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
       "clicks": 0,
-      "impressions": 44,
+      "impressions": 45,
       "ctr": 0,
-      "position": 7.2
+      "position": 7.29
     },
     {
       "page": "https://cynthiabrowndds.com/questions/why-do-i-have-dental-anxiety/",
@@ -498,9 +498,9 @@
     {
       "page": "https://cynthiabrowndds.com/resources/",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 11,
       "ctr": 0,
-      "position": 20.14
+      "position": 15.82
     },
     {
       "page": "https://cynthiabrowndds.com/resources/insights/dental-anxiety-less-intimidating/",
@@ -526,9 +526,9 @@
     {
       "page": "https://cynthiabrowndds.com/services/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 16,
       "ctr": 0,
-      "position": 19.95
+      "position": 20.94
     },
     {
       "page": "https://cynthiabrowndds.com/smile-philosophy/",
@@ -539,11 +539,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-18",
-      "clicks": 0,
-      "impressions": 28
-    },
     {
       "date": "2026-11-19",
       "clicks": 0,
@@ -683,6 +678,11 @@
       "date": "2026-12-16",
       "clicks": 0,
       "impressions": 57
+    },
+    {
+      "date": "2026-12-17",
+      "clicks": 2,
+      "impressions": 33
     }
   ]
 }
