@@ -1,19 +1,19 @@
 {
   "schema": "cbdds-gsc-truth-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-19T18:05:03.289Z",
-  "day": "2026-12-19",
+  "collected_at": "2026-12-20T18:17:01.831Z",
+  "day": "2026-12-20",
   "window": {
-    "start": "2026-11-19",
-    "end": "2026-12-17",
+    "start": "2026-11-20",
+    "end": "2026-12-18",
     "days": 28,
     "lag_days": 2
   },
   "totals": {
     "clicks": 18,
-    "impressions": 912,
+    "impressions": 916,
     "ctr": 1.97,
-    "position": 12.22,
+    "position": 12.25,
     "source": "searchAnalytics with no dimensions, the same window as the rows below"
   },
   "queries": [
@@ -69,9 +69,9 @@
     {
       "query": "can a dentist prescribe anxiety medication",
       "clicks": 0,
-      "impressions": 9,
+      "impressions": 8,
       "ctr": 0,
-      "position": 6.33
+      "position": 6.38
     },
     {
       "query": "can a dentist prescribe diazepam?",
@@ -100,13 +100,6 @@
       "impressions": 11,
       "ctr": 0,
       "position": 6.27
-    },
-    {
-      "query": "can dentists prescribe anxiety medication",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 4
     },
     {
       "query": "can dentists prescribe diazepam",
@@ -167,9 +160,9 @@
     {
       "query": "dentist in 38654",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 35.67
+      "position": 37.5
     },
     {
       "query": "dentist in 38671",
@@ -223,9 +216,9 @@
     {
       "query": "dr brown dentist office",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 7.25
+      "position": 7
     },
     {
       "query": "dr cynthia brown",
@@ -237,16 +230,16 @@
     {
       "query": "dr cynthia brown reviews",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 18,
       "ctr": 0,
-      "position": 12.63
+      "position": 12.78
     },
     {
       "query": "dr cynthia brown southaven",
       "clicks": 0,
-      "impressions": 57,
+      "impressions": 60,
       "ctr": 0,
-      "position": 7.3
+      "position": 7.32
     },
     {
       "query": "dr cynthia dentist",
@@ -342,9 +335,9 @@
     {
       "query": "teeth whitening near olive branch",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 8,
       "ctr": 0,
-      "position": 53.14
+      "position": 51.25
     },
     {
       "query": "tiktok teeth",
@@ -365,37 +358,37 @@
     {
       "page": "https://cynthiabrowndds.com/",
       "clicks": 9,
-      "impressions": 267,
-      "ctr": 3.37,
-      "position": 10.65
+      "impressions": 263,
+      "ctr": 3.42,
+      "position": 10.86
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
       "clicks": 5,
-      "impressions": 324,
-      "ctr": 1.54,
-      "position": 9.81
+      "impressions": 320,
+      "ctr": 1.56,
+      "position": 9.78
     },
     {
       "page": "https://cynthiabrowndds.com/about/",
       "clicks": 2,
-      "impressions": 99,
-      "ctr": 2.02,
-      "position": 8.85
+      "impressions": 101,
+      "ctr": 1.98,
+      "position": 8.82
     },
     {
       "page": "https://cynthiabrowndds.com/locations/",
       "clicks": 1,
-      "impressions": 112,
-      "ctr": 0.89,
-      "position": 18.75
+      "impressions": 113,
+      "ctr": 0.88,
+      "position": 19.03
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dental-implants-cause-anxiety/",
       "clicks": 1,
-      "impressions": 97,
-      "ctr": 1.03,
-      "position": 11.22
+      "impressions": 100,
+      "ctr": 1,
+      "position": 10.98
     },
     {
       "page": "https://cynthiabrowndds.com/book/",
@@ -407,16 +400,30 @@
     {
       "page": "https://cynthiabrowndds.com/disclaimer/",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 24.8
+      "position": 28.5
     },
     {
       "page": "https://cynthiabrowndds.com/privacy/",
       "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 61
+    },
+    {
+      "page": "https://cynthiabrowndds.com/questions/50-goodman-rd-w-southaven-ms-38671/",
+      "clicks": 0,
       "impressions": 3,
       "ctr": 0,
-      "position": 44.33
+      "position": 9
+    },
+    {
+      "page": "https://cynthiabrowndds.com/questions/dental-anxiety-in-adults/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     },
     {
       "page": "https://cynthiabrowndds.com/questions/dental-olive-branch-ms/",
@@ -440,11 +447,18 @@
       "position": 48
     },
     {
+      "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-church-rd/",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
       "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-getwell/",
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 16,
       "ctr": 0,
-      "position": 16.43
+      "position": 15.88
     },
     {
       "page": "https://cynthiabrowndds.com/questions/dr-cynthia-brown/",
@@ -484,9 +498,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
       "clicks": 0,
-      "impressions": 45,
+      "impressions": 48,
       "ctr": 0,
-      "position": 7.29
+      "position": 7.31
     },
     {
       "page": "https://cynthiabrowndds.com/questions/why-do-i-have-dental-anxiety/",
@@ -519,9 +533,9 @@
     {
       "page": "https://cynthiabrowndds.com/resources/insights/tiktok-teeth-trends/",
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 17,
       "ctr": 0,
-      "position": 22.25
+      "position": 21.35
     },
     {
       "page": "https://cynthiabrowndds.com/services/",
@@ -539,11 +553,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-19",
-      "clicks": 0,
-      "impressions": 22
-    },
     {
       "date": "2026-11-20",
       "clicks": 2,
@@ -683,6 +692,11 @@
       "date": "2026-12-17",
       "clicks": 2,
       "impressions": 33
+    },
+    {
+      "date": "2026-12-18",
+      "clicks": 0,
+      "impressions": 26
     }
   ]
 }
