@@ -1583,7 +1583,9 @@
       },
       "indexnow_at": "2026-12-02",
       "extra_queries": [
-        "where is there an emergency dentist near me"
+        "where is there an emergency dentist near me",
+        "dentist office on lamar in memphis tn",
+        "dentist office open on saturday memphis tn"
       ],
       "inspected_at": "2026-12-15",
       "indexed": true,
@@ -2436,6 +2438,26 @@
       "kind": "engine",
       "matched_by": "high token overlap (0.60 >= 0.6)",
       "matched_text": "dentist olive branch mississippi",
+      "stage": "search"
+    },
+    {
+      "query": "dentist office on lamar in memphis tn",
+      "at": "2026-12-21",
+      "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
+      "route": "/questions/dentist-office-in-memphis-tn/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.80 >= 0.6)",
+      "matched_text": "dentist office in memphis tn",
+      "stage": "search"
+    },
+    {
+      "query": "dentist office open on saturday memphis tn",
+      "at": "2026-12-21",
+      "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
+      "route": "/questions/dentist-office-in-memphis-tn/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.67 >= 0.6)",
+      "matched_text": "dentist office in memphis tn",
       "stage": "search"
     }
   ]
