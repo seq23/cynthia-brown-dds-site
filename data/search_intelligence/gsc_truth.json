@@ -1,19 +1,19 @@
 {
   "schema": "cbdds-gsc-truth-v1",
   "site": "sc-domain:cynthiabrowndds.com",
-  "collected_at": "2026-12-21T22:05:10.767Z",
-  "day": "2026-12-21",
+  "collected_at": "2026-12-22T20:38:57.104Z",
+  "day": "2026-12-22",
   "window": {
-    "start": "2026-11-21",
-    "end": "2026-12-19",
+    "start": "2026-11-22",
+    "end": "2026-12-20",
     "days": 28,
     "lag_days": 2
   },
   "totals": {
-    "clicks": 16,
-    "impressions": 901,
-    "ctr": 1.78,
-    "position": 12.37,
+    "clicks": 15,
+    "impressions": 926,
+    "ctr": 1.62,
+    "position": 12.17,
     "source": "searchAnalytics with no dimensions, the same window as the rows below"
   },
   "queries": [
@@ -34,16 +34,16 @@
     {
       "query": "50 goodman rd w southaven ms 38671",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 24.8
+      "position": 19.25
     },
     {
       "query": "8179 mcgregor crossing olive branch",
       "clicks": 0,
-      "impressions": 15,
+      "impressions": 16,
       "ctr": 0,
-      "position": 7.8
+      "position": 7.81
     },
     {
       "query": "are they black?",
@@ -69,9 +69,9 @@
     {
       "query": "can a dentist prescribe anxiety medication",
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 9,
       "ctr": 0,
-      "position": 7.13
+      "position": 7.56
     },
     {
       "query": "can a dentist prescribe diazepam?",
@@ -100,6 +100,13 @@
       "impressions": 11,
       "ctr": 0,
       "position": 6.27
+    },
+    {
+      "query": "can dentist prescribe xanax",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 38.5
     },
     {
       "query": "can dentists prescribe diazepam",
@@ -223,16 +230,16 @@
     {
       "query": "dr cynthia brown reviews",
       "clicks": 0,
-      "impressions": 17,
+      "impressions": 16,
       "ctr": 0,
-      "position": 12.59
+      "position": 12.38
     },
     {
       "query": "dr cynthia brown southaven",
       "clicks": 0,
-      "impressions": 60,
+      "impressions": 62,
       "ctr": 0,
-      "position": 7.48
+      "position": 7.63
     },
     {
       "query": "dr cynthia dentist",
@@ -328,23 +335,23 @@
     {
       "query": "teeth whitening near olive branch",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 5,
       "ctr": 0,
-      "position": 45.14
+      "position": 28.2
     },
     {
       "query": "tiktok teeth",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 23
+      "position": 20.5
     },
     {
       "query": "tiktok teeth trend",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 17.33
+      "position": 17
     }
   ],
   "pages": [
@@ -353,35 +360,35 @@
       "clicks": 7,
       "impressions": 255,
       "ctr": 2.75,
-      "position": 10.75
+      "position": 10.44
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dentist-give-anxiety-meds/",
-      "clicks": 5,
-      "impressions": 312,
-      "ctr": 1.6,
-      "position": 10.13
+      "clicks": 4,
+      "impressions": 314,
+      "ctr": 1.27,
+      "position": 10.38
     },
     {
       "page": "https://cynthiabrowndds.com/about/",
       "clicks": 2,
-      "impressions": 103,
-      "ctr": 1.94,
-      "position": 8.84
+      "impressions": 106,
+      "ctr": 1.89,
+      "position": 8.87
     },
     {
       "page": "https://cynthiabrowndds.com/locations/",
       "clicks": 1,
-      "impressions": 110,
-      "ctr": 0.91,
-      "position": 19.31
+      "impressions": 112,
+      "ctr": 0.89,
+      "position": 19.1
     },
     {
       "page": "https://cynthiabrowndds.com/questions/can-dental-implants-cause-anxiety/",
       "clicks": 1,
-      "impressions": 99,
-      "ctr": 1.01,
-      "position": 10.97
+      "impressions": 107,
+      "ctr": 0.93,
+      "position": 10.47
     },
     {
       "page": "https://cynthiabrowndds.com/book/",
@@ -407,9 +414,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/50-goodman-rd-w-southaven-ms-38671/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 7,
       "ctr": 0,
-      "position": 9
+      "position": 9.71
     },
     {
       "page": "https://cynthiabrowndds.com/questions/dental-anxiety-in-adults/",
@@ -440,11 +447,25 @@
       "position": 38.8
     },
     {
-      "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-church-rd/",
+      "page": "https://cynthiabrowndds.com/questions/dentist-olive-branch-ms-hacks-cross/",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 10
+    },
+    {
+      "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-accepting-payment-plans/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6.5
+    },
+    {
+      "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-church-rd/",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 10.33
     },
     {
       "page": "https://cynthiabrowndds.com/questions/dentist-southaven-ms-getwell/",
@@ -498,9 +519,9 @@
     {
       "page": "https://cynthiabrowndds.com/questions/what-is-dental-anxiety-called/",
       "clicks": 0,
-      "impressions": 49,
+      "impressions": 52,
       "ctr": 0,
-      "position": 7.39
+      "position": 7.62
     },
     {
       "page": "https://cynthiabrowndds.com/questions/why-do-i-have-dental-anxiety/",
@@ -512,9 +533,9 @@
     {
       "page": "https://cynthiabrowndds.com/resources/",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 13,
       "ctr": 0,
-      "position": 15.58
+      "position": 15.23
     },
     {
       "page": "https://cynthiabrowndds.com/resources/insights/dental-anxiety-less-intimidating/",
@@ -533,16 +554,16 @@
     {
       "page": "https://cynthiabrowndds.com/resources/insights/tiktok-teeth-trends/",
       "clicks": 0,
-      "impressions": 19,
+      "impressions": 20,
       "ctr": 0,
       "position": 25.05
     },
     {
       "page": "https://cynthiabrowndds.com/services/",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 11,
       "ctr": 0,
-      "position": 22.31
+      "position": 16.82
     },
     {
       "page": "https://cynthiabrowndds.com/smile-philosophy/",
@@ -553,11 +574,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-21",
-      "clicks": 1,
-      "impressions": 13
-    },
     {
       "date": "2026-11-22",
       "clicks": 0,
@@ -697,6 +713,11 @@
       "date": "2026-12-19",
       "clicks": 0,
       "impressions": 18
+    },
+    {
+      "date": "2026-12-20",
+      "clicks": 0,
+      "impressions": 38
     }
   ]
 }
