@@ -3,18 +3,18 @@
   "week": "2026-W52",
   "site": "cynthiabrowndds.com",
   "tier": "friend",
-  "generated_at": "2026-12-21T22:05:58.818Z",
+  "generated_at": "2026-12-22T20:38:56.325Z",
   "state": "running",
-  "published": 3,
+  "published": 1,
   "indexed": 22,
   "pace": 10,
   "ai_visitors": 0,
-  "ai_bot_hits": 141,
+  "ai_bot_hits": 139,
   "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
-  "wins": 1,
+  "wins": 0,
   "undone": 0,
   "merged": 0,
-  "held_by_cap": 64,
+  "held_by_cap": 50,
   "redirected": [
     {
       "query": "dentist office on lamar in memphis tn",
@@ -27,16 +27,22 @@
       "strengthen": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
       "matched_by": "high token overlap (0.67 >= 0.6)",
       "at": "2026-12-21"
+    },
+    {
+      "query": "pediatric dentist olive branch ms",
+      "strengthen": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-22"
     }
   ],
   "cap": {
     "max_live_pages": 31,
-    "live": 28,
-    "room": 3,
+    "live": 29,
+    "room": 2,
     "why": "up from 28 to 31: Google impressions 883 in the last 28 days beat 555 in the 28 before"
   },
   "notes": [
-    "AI totals cover 7 measured day(s): 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
+    "AI totals cover 7 measured day(s): 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-20, 2026-12-21, 2026-12-22. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
   ],
   "lanes": {
     "ratio": {
@@ -44,7 +50,7 @@
       "striking": 1
     },
     "can_be_one": {
-      "pages": 5,
+      "pages": 6,
       "measured": 2,
       "top3": 0,
       "hit_rate": 0
@@ -72,7 +78,7 @@
     "new_candidates": [],
     "skipped": [],
     "rejected": [],
-    "could_not_tell": 8
+    "could_not_tell": 7
   },
   "comparison": {
     "pulled": "ok: 0 row(s)",
@@ -81,5 +87,5 @@
     "queued": []
   },
   "seeds": "not read: this site has no seeds in its config",
-  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/50901060815"
+  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/51151149892"
 }
