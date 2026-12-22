@@ -58,7 +58,8 @@
         "dentist southaven ms accepting payment plans",
         "emergency dentist olive branch ms",
         "dentist office olive branch ms",
-        "family dentist olive branch ms"
+        "family dentist olive branch ms",
+        "pediatric dentist olive branch ms"
       ],
       "inspected_at": "2026-11-16",
       "indexed": true,
@@ -1933,6 +1934,73 @@
       ],
       "checks": {},
       "indexnow_at": "2026-12-15"
+    },
+    {
+      "slug": "braces-in-olive-branch-ms",
+      "query": "braces in olive branch ms",
+      "lane": "can_be_one",
+      "score": 54.7,
+      "scores": {
+        "striking": 30,
+        "can_be_one": 54.7
+      },
+      "reasons": [
+        "easy-win neighbour of \"dentist olive branch ms\" (top 1 with 1 impressions)",
+        "weak top 10 (0.46): 3 directories, 0 forums, 1 off-target national, 2 thin or old, 3 answer the exact question",
+        "people search it (autocomplete or impressions)"
+      ],
+      "signals": {
+        "words": 5,
+        "question": false,
+        "google_suggest": true,
+        "local": true,
+        "neighbour": {
+          "sim": 0.75,
+          "of": "dentist olive branch ms",
+          "why": "top 1 with 1 impressions"
+        },
+        "top10": {
+          "provider": "brave",
+          "weakness": 0.46,
+          "counts": {
+            "results": 10,
+            "directories": 3,
+            "forums": 0,
+            "off_target_national": 1,
+            "thin_or_old": 2,
+            "exact_answer": 3
+          },
+          "reasons": [
+            "top 10: 3 directories, 0 forums, 1 off-target national, 2 thin or old, 3 answer the exact question"
+          ]
+        }
+      },
+      "rel": "questions/braces-in-olive-branch-ms/index.html",
+      "route": "/questions/braces-in-olive-branch-ms/",
+      "url": "https://cynthiabrowndds.com/questions/braces-in-olive-branch-ms/",
+      "published_at": "2026-12-22",
+      "status": "live",
+      "hash": "ba56f28ceabe854baabd359de0d9a867403a4c5645a8c4cda68ade823bb41fb0",
+      "model": "free-route",
+      "facts": [
+        "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+        "https://www.nidcr.nih.gov/health-info/oral-hygiene"
+      ],
+      "linked_from": [
+        {
+          "rel": "questions/dental-olive-branch-ms/index.html",
+          "route": "/questions/dental-olive-branch-ms/",
+          "before_hash": "875b2ba2328908c81c6dda331dec637d731d50bbf2c4264c5f4425f766e8d5cc",
+          "after_hash": "a9c4201c2481ec8914f6cb77ddf19c69d3b34301c1f7635f1d152c325c256ca1"
+        },
+        {
+          "rel": "questions/dentist-in-olive-branch-ms-on-goodman-rd/index.html",
+          "route": "/questions/dentist-in-olive-branch-ms-on-goodman-rd/",
+          "before_hash": "bc76d2205640eb31f4dc7ba8ed902f4d3e549b1d29b3b6e3af0062640406101a",
+          "after_hash": "666a4752ec6b997e5624ff8a78f92d64dbf9f38ec8a4b074dd8612baeb197ef4"
+        }
+      ],
+      "checks": {}
     }
   ],
   "dropped": [
@@ -2237,6 +2305,45 @@
       "reason": [
         "invented: credential or expert claim \"Dr. C\""
       ]
+    },
+    {
+      "query": "orthodontist olive branch ms",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "off-audience: The search is for an orthodontist, a dental specialist. Cynthia Brown DDS is a general dental practice whose listed serv"
+      ]
+    },
+    {
+      "query": "orthodontics olive branch ms",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "b4 direct answer under the H1 is 19 words (aim 40-60)"
+      ]
+    },
+    {
+      "query": "ortho olive branch ms",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "b2 meta description is 78 chars (aim 120-160)",
+        "b4 direct answer under the H1 is 17 words (aim 40-60)",
+        "b5 FAQ answer is 22 words (aim 40-60): \"What is the difference between orthodontics and ge\"",
+        "b5 FAQ answer is 18 words (aim 40-60): \"Do I need to see a specialist for orthodontic care\"",
+        "b5 FAQ answer is 16 words (aim 40-60): \"How long does orthodontic treatment typically take\""
+      ]
+    },
+    {
+      "query": "dr brown dentist",
+      "at": "2026-12-22",
+      "gate": 2,
+      "reason": [
+        "b2 meta description is 20 chars (aim 120-160)",
+        "b4 direct answer under the H1 is 21 words (aim 40-60)",
+        "b5 FAQ answer is 25 words (aim 40-60): \"What services does Dr Brown offer?\"",
+        "b5 FAQ answer is 27 words (aim 40-60): \"Can I get emergency dental care from Dr Brown?\""
+      ]
     }
   ],
   "redirected": [
@@ -2458,6 +2565,16 @@
       "kind": "engine",
       "matched_by": "high token overlap (0.67 >= 0.6)",
       "matched_text": "dentist office in memphis tn",
+      "stage": "search"
+    },
+    {
+      "query": "pediatric dentist olive branch ms",
+      "at": "2026-12-22",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "route": "/questions/dentist-olive-branch-mississippi/",
+      "kind": "engine",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "matched_text": "dentist olive branch mississippi",
       "stage": "search"
     }
   ]

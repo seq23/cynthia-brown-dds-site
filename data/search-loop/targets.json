@@ -3649,6 +3649,15 @@
   ],
   "strengthen": [
     {
+      "query": "pediatric dentist olive branch ms",
+      "page": "/questions/dentist-olive-branch-mississippi/",
+      "url": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "score": 44,
+      "from": "distinct-gate",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-22"
+    },
+    {
       "query": "dentist office open on saturday memphis tn",
       "page": "/questions/dentist-office-in-memphis-tn/",
       "url": "https://cynthiabrowndds.com/questions/dentist-office-in-memphis-tn/",
