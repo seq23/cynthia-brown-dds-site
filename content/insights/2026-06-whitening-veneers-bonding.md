@@ -85,7 +85,12 @@ For millennial patients and younger adults, the issue is often not a lack of car
 
 ## What patients often misunderstand
 
-People often think cosmetic dentistry begins with choosing the final look. In reality, it begins with understanding the foundation. If there is decay, gum inflammation, tooth wear, sensitivity, bite pressure, or an old restoration that needs attention, those facts can change what is safe, realistic, or worth doing first. Whitening may not change the color of crowns, fillings, or veneers. Veneers may require permanent changes to natural teeth. Bonding can be beautiful, but it may stain or chip depending on habits. Aligners can shift teeth, but they do not replace gum health or routine cleanings.
+People often think cosmetic dentistry begins with choosing the final look. In reality, it begins with understanding the foundation. If there is decay, gum inflammation, tooth wear, sensitivity, bite pressure, or an old restoration that needs attention, those facts can change what is safe, realistic, or worth doing first.
+
+- Whitening may not change the color of crowns, fillings, or veneers.
+- Veneers may require permanent changes to natural teeth.
+- Bonding can be beautiful, but it may stain or chip depending on habits.
+- Aligners can shift teeth, but they do not replace gum health or routine cleanings.
 
 Another misunderstanding is that embarrassment is useful. It is not. Shame does not clean teeth, explain benefits, repair a chipped tooth, or help someone ask a better question. The better move is to get clear: What is urgent? What is cosmetic? What is preventive? What can wait? What should not wait? What will cost money now, and what could cost more if ignored?
 

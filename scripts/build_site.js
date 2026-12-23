@@ -19,20 +19,24 @@ function parseMd(file) {
   if (!m) throw new Error('Invalid frontmatter ' + file);
   const meta = JSON.parse(m[1]);
   const body = m[2];
-  return { meta, body, wordCount: body.trim().split(/\s+/).filter(Boolean).length, file };
+  return { meta, body, wordCount: body.replace(/^\s*(-|\d+\.) +/gm, '').trim().split(/\s+/).filter(Boolean).length, file };
 }
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[c])); }
 function mdToHtml(md) {
-  let html = ''; let paras = [];
+  let html = ''; let paras = []; let list = null; let items = [];
   function flush() { if (paras.length) { html += `<p>${paras.join(' ')}</p>\n`; paras = []; } }
+  // Steps and compared options are lists (Search Readiness d2). Blank lines do not end a list.
+  function endList() { if (list) { html += `<${list}>${items.map(i => `<li>${i}</li>`).join('')}</${list}>\n`; list = null; items = []; } }
   for (const line of md.split(/\r?\n/)) {
     const t = line.trim();
     if (!t) { flush(); continue; }
-    if (t.startsWith('## ')) { flush(); html += `<h2>${esc(t.slice(3))}</h2>\n`; }
-    else if (t.startsWith('# ')) { flush(); html += `<h1>${esc(t.slice(2))}</h1>\n`; }
-    else { paras.push(esc(t)); }
+    const item = t.match(/^(-|\d+\.) +(.*)$/);
+    if (item) { flush(); const tag = item[1] === '-' ? 'ul' : 'ol'; if (list !== tag) endList(); list = tag; items.push(esc(item[2])); continue; }
+    if (t.startsWith('## ')) { flush(); endList(); html += `<h2>${esc(t.slice(3))}</h2>\n`; }
+    else if (t.startsWith('# ')) { flush(); endList(); html += `<h1>${esc(t.slice(2))}</h1>\n`; }
+    else { endList(); paras.push(esc(t)); }
   }
-  flush(); return html;
+  flush(); endList(); return html;
 }
 function isDue(dateString) {
   const d = new Date(dateString);

@@ -105,15 +105,15 @@ The useful questions are better than the dramatic ones. Instead of “Are my tee
 
 ## A practical framework for better dental decisions
 
-Start with the foundation. That means exam, cleaning needs, X-rays or imaging when appropriate, gum evaluation, existing dental work, bite, sensitivity, and medical history. This is not glamorous, but it protects the outcome. A cosmetic plan built on an unstable foundation can become expensive and frustrating.
+1. Start with the foundation. That means exam, cleaning needs, X-rays or imaging when appropriate, gum evaluation, existing dental work, bite, sensitivity, and medical history. This is not glamorous, but it protects the outcome. A cosmetic plan built on an unstable foundation can become expensive and frustrating.
 
-Second, separate urgent care from elective care. Pain, swelling, infection signs, trauma, broken teeth, or sudden changes deserve prompt attention. Whitening for photos can usually be planned. Veneers can be discussed. Aligners can be considered. But urgent symptoms should not be ignored while waiting for the perfect cosmetic moment.
+2. Second, separate urgent care from elective care. Pain, swelling, infection signs, trauma, broken teeth, or sudden changes deserve prompt attention. Whitening for photos can usually be planned. Veneers can be discussed. Aligners can be considered. But urgent symptoms should not be ignored while waiting for the perfect cosmetic moment.
 
-Third, define the real goal. Does the patient want a brighter shade, straighter appearance, repair of a chip, closing of a gap, fresher breath, less gum bleeding, more confidence in photos, or a full transformation? Different goals require different options. Sometimes whitening meets the desire. Sometimes bonding is enough. Sometimes orthodontic movement should come before cosmetic work. Sometimes the right answer is to treat gum inflammation first.
+3. Third, define the real goal. Does the patient want a brighter shade, straighter appearance, repair of a chip, closing of a gap, fresher breath, less gum bleeding, more confidence in photos, or a full transformation? Different goals require different options. Sometimes whitening meets the desire. Sometimes bonding is enough. Sometimes orthodontic movement should come before cosmetic work. Sometimes the right answer is to treat gum inflammation first.
 
-Fourth, ask about maintenance. Every option has maintenance. Whitening may require touch-ups. Bonding may stain or chip. Veneers require hygiene, gum care, and long-term replacement planning. Aligners require retention. Dentures and implants require ongoing care. A good decision includes the life after the reveal.
+4. Fourth, ask about maintenance. Every option has maintenance. Whitening may require touch-ups. Bonding may stain or chip. Veneers require hygiene, gum care, and long-term replacement planning. Aligners require retention. Dentures and implants require ongoing care. A good decision includes the life after the reveal.
 
-Fifth, ask about cost and sequencing early. Many patients feel awkward talking about money, but money is part of health planning. A phased plan can still be a strong plan. The most expensive option is not automatically the best option. The fastest option is not automatically the safest option. The most dramatic result is not automatically the most flattering.
+5. Fifth, ask about cost and sequencing early. Many patients feel awkward talking about money, but money is part of health planning. A phased plan can still be a strong plan. The most expensive option is not automatically the best option. The fastest option is not automatically the safest option. The most dramatic result is not automatically the most flattering.
 
 
 ## What to ask at an appointment
