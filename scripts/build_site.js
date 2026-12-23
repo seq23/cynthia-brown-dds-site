@@ -19,16 +19,26 @@ function parseMd(file) {
   if (!m) throw new Error('Invalid frontmatter ' + file);
   const meta = JSON.parse(m[1]);
   const body = m[2];
-  return { meta, body, wordCount: body.replace(/^\s*(-|\d+\.) +/gm, '').trim().split(/\s+/).filter(Boolean).length, file };
+  return { meta, body, wordCount: body.replace(/^\s*(-|\d+\.) +/gm, '').replace(/^\|[-:| ]+\|$/gm, '').replace(/\|/g, ' ').trim().split(/\s+/).filter(Boolean).length, file };
 }
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[c])); }
 function mdToHtml(md) {
-  let html = ''; let paras = []; let list = null; let items = [];
+  let html = ''; let paras = []; let list = null; let items = []; let rows = [];
   function flush() { if (paras.length) { html += `<p>${paras.join(' ')}</p>\n`; paras = []; } }
   // Steps and compared options are lists (Search Readiness d2). Blank lines do not end a list.
   function endList() { if (list) { html += `<${list}>${items.map(i => `<li>${i}</li>`).join('')}</${list}>\n`; list = null; items = []; } }
+  // A comparison is a table (Search Readiness d2): a header row, a rule row, then one row per option.
+  function endTable() {
+    if (!rows.length) return;
+    const cells = (row, tag) => row.slice(1, -1).split('|').map(c => `<${tag}>${esc(c.trim())}</${tag}>`).join('');
+    const [head, , ...body] = rows;
+    html += `<div class="table-scroll"><table><thead><tr>${cells(head, 'th')}</tr></thead><tbody>${body.map(r => `<tr>${cells(r, 'td')}</tr>`).join('')}</tbody></table></div>\n`;
+    rows = [];
+  }
   for (const line of md.split(/\r?\n/)) {
     const t = line.trim();
+    if (t.startsWith('|') && t.endsWith('|')) { flush(); endList(); rows.push(t); continue; }
+    endTable();
     if (!t) { flush(); continue; }
     const item = t.match(/^(-|\d+\.) +(.*)$/);
     if (item) { flush(); const tag = item[1] === '-' ? 'ul' : 'ol'; if (list !== tag) endList(); list = tag; items.push(esc(item[2])); continue; }
@@ -36,7 +46,7 @@ function mdToHtml(md) {
     else if (t.startsWith('# ')) { flush(); endList(); html += `<h1>${esc(t.slice(2))}</h1>\n`; }
     else { endList(); paras.push(esc(t)); }
   }
-  flush(); endList(); return html;
+  flush(); endList(); endTable(); return html;
 }
 function isDue(dateString) {
   const d = new Date(dateString);
@@ -113,11 +123,16 @@ function portraitBand() {
 function locationsBlock() {
   return `<section class="section"><div class="container"><h2 class="section-title">Choose a location.</h2><div class="grid two"><div class="card"><span class="tag">Olive Branch</span><h3>Olive Branch, Mississippi</h3><p>Continue to the current approved external scheduling page for appointment options.</p><a class="btn" href="${esc(booking.locations[0].bookingUrl)}">View Olive Branch Booking</a></div><div class="card"><span class="tag">Southaven</span><h3>Southaven, Mississippi</h3><p>Continue to the current approved external scheduling page for appointment options.</p><a class="btn" href="${esc(booking.locations[1].bookingUrl)}">View Southaven Booking</a></div></div></div></section>`;
 }
+function dateLine(item) {
+  const d = String(item.meta.scheduledAt).slice(0, 10);
+  const shown = new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  return `<p><time datetime="${esc(d)}">${esc(shown)}</time></p>`;
+}
 function resourceCard(item, preview = false) {
   const isWhite = item.meta.type === 'quarterly_white_paper';
   const type = isWhite ? 'Quarterly white paper' : 'Monthly insight';
   const href = preview ? `/previews/resources/${isWhite ? 'white-papers' : 'insights'}/${item.meta.slug}/` : `/resources/${isWhite ? 'white-papers' : 'insights'}/${item.meta.slug}/`;
-  return `<article class="card resource-card"><span class="tag">${type}</span><h3>${esc(item.meta.title)}</h3><p>${esc(item.meta.summary || 'Educational resource.')}</p><p><strong>${item.wordCount} words</strong> · ${esc(item.meta.scheduledAt)}</p><p><strong>Status:</strong> ${esc(item.meta.status)}</p><p style="margin-top:auto"><a class="btn secondary" href="${href}">${preview ? 'Preview' : 'Read'}</a></p></article>`;
+  return `<article class="card resource-card"><span class="tag">${type}</span><h3>${esc(item.meta.title)}</h3><p>${esc(item.meta.summary || 'Educational resource.')}</p>${preview ? `<p><strong>${item.wordCount} words</strong> · ${esc(item.meta.scheduledAt)}</p><p><strong>Status:</strong> ${esc(item.meta.status)}</p>` : dateLine(item)}<p style="margin-top:auto"><a class="btn secondary" href="${href}">${preview ? 'Preview' : 'Read'}</a></p></article>`;
 }
 function resourcesPreview(items) {
   const visible = items.filter(isPublic);
@@ -131,9 +146,13 @@ function articlePage(item, isPreview = false) {
   const quick = item.meta.quickAnswer ? `<section class="quick-answer"><h2>Quick answer</h2><p>${esc(item.meta.quickAnswer)}</p></section>` : '';
   const takeaway = item.meta.usefulTakeaway ? `<aside class="useful-takeaway"><strong>Useful takeaway:</strong> ${esc(item.meta.usefulTakeaway)}</aside>` : '';
   const faqs = Array.isArray(item.meta.faqs) && item.meta.faqs.length ? `<section class="faq-block"><h2>Questions patients often ask</h2>${item.meta.faqs.map(f => `<details><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('')}</section>` : '';
-  const trace = item.meta.queryClusterId ? `<p class="source-note"><strong>Query cluster:</strong> ${esc(item.meta.queryClusterId)}</p>` : '';
+  // Internal notes belong on the noindex review page only (23 Dec 2026).
+  const trace = isPreview && item.meta.queryClusterId ? `<p class="source-note"><strong>Query cluster:</strong> ${esc(item.meta.queryClusterId)}</p>` : '';
+  const dated = isPreview ? `<p><strong>Scheduled:</strong> ${esc(item.meta.scheduledAt)} · <strong>${item.wordCount} words</strong></p>` : dateLine(item);
+  // The quick-answer box holds the body's own "Quick answer" section, so the body does not repeat it.
+  const body = quick ? item.body.replace(/^## Quick answer\n[\s\S]*?(?=^## )/m, '') : item.body;
   if (!item.meta.seoTitle || !item.meta.seoDescription) { console.error(`NAMED STOP [RESOURCE_SEO_MISSING] ${item.file} has no seoTitle/seoDescription (Search Readiness b1/b2)`); process.exit(1); }
-  return layout(`${item.meta.seoTitle.split(" | ")[0]} | ${entity.name}`, item.meta.seoDescription, `<main class="article"><div class="container article-inner"><span class="tag">${isWhite ? 'Quarterly white paper' : 'Monthly insight'}</span><h1>${esc(item.meta.title)}</h1>${byline()}<p><strong>Scheduled:</strong> ${esc(item.meta.scheduledAt)} · <strong>${item.wordCount} words</strong></p>${statusNote}${quick}${takeaway}${trace}${mdToHtml(item.body)}${faqs}</div></main>`, '', { noindex: isPreview });
+  return layout(`${item.meta.seoTitle.split(" | ")[0]} | ${entity.name}`, item.meta.seoDescription, `<main class="article"><div class="container article-inner"><span class="tag">${isWhite ? 'Quarterly white paper' : 'Monthly insight'}</span><h1>${esc(item.meta.title)}</h1>${byline()}${dated}${statusNote}${quick}${takeaway}${trace}${mdToHtml(body)}${faqs}</div></main>`, '', { noindex: isPreview });
 }
 
 rm(dist); mkdir(dist);
