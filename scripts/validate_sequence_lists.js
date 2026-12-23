@@ -5,6 +5,12 @@ const root = path.resolve(__dirname, '..');
 const LISTS = [
   ['dist/resources/white-papers/modern-smile-confidence-guide/index.html', 'ol', 'Start with the foundation.', 5],
   ['dist/questions/why-is-dental-anxiety-so-common/index.html', 'ul', 'Start by acknowledging your feelings', 4],
+  ['dist/resources/white-papers/modern-smile-confidence-guide/index.html', 'ul', 'Myth one:', 5],
+  ['dist/resources/white-papers/modern-smile-confidence-guide/index.html', 'ul', 'Instead of “Are my teeth bad?”', 3],
+  ['dist/resources/white-papers/modern-smile-confidence-guide/index.html', 'ul', 'Bring your main concern in one sentence.', 4],
+  ['dist/resources/white-papers/modern-smile-confidence-guide/index.html', 'ul', 'What do you see that is healthy?', 15],
+  ['dist/resources/white-papers/modern-smile-confidence-guide/index.html', 'ul', 'Do I understand the reason for this recommendation?', 6],
+  ['dist/questions/is-dental-anxiety-real/index.html', 'ol', 'We want to hear about your dental history', 3],
 ];
 let failed = false;
 const TABLE = 'dist/resources/insights/whitening-veneers-bonding/index.html';
