@@ -44,7 +44,7 @@
     }
   ],
   "queryClusterId": "black-women-confidence-care",
-  "quickAnswer": "A long-form guide for informed, confidence-centered dental decisions. Treatment decisions should be discussed with a licensed dental professional after an exam. This is general education only, not diagnosis or a treatment recommendation. It is designed to help patients slow down decisions, understand common options, prepare better appointment questions, and remember that treatment recommendations require an exam with a licensed dental professional.",
+  "quickAnswer": "Be cautious with trends that involve filing teeth, harsh abrasives, unknown chemicals, gluing objects to teeth, or veneers without a full dental evaluation. A ten-second clip cannot show a dental history, gum measurements, bite analysis or X-rays. Book an exam before copying a look.",
   "usefulTakeaway": "Start with a real exam, ask clear questions, and make dental decisions from health, timing, and confidence instead of internet pressure.",
   "faqs": [
     {

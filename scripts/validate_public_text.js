@@ -20,6 +20,15 @@ for (const dir of ['content/insights', 'content/white-papers']) {
   }
 }
 
+// One boilerplate answer under many titles answers none of them: take each title out, then no two may match.
+const seen = new Map();
+for (const { file, meta } of sources) {
+  const rest = String(meta.quickAnswer || '').split(meta.title).join('').replace(/\s+/g, ' ').trim().toLowerCase();
+  if (!rest) fail.push(`${file}: no quick answer`);
+  else if (seen.has(rest)) fail.push(`${file}: same quick answer as ${seen.get(rest)}`);
+  else seen.set(rest, file);
+}
+
 const pages = [];
 for (const dir of ['dist/resources']) {
   const walk = d => { for (const e of fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }) : []) e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') && pages.push(path.join(d, e.name)); };
