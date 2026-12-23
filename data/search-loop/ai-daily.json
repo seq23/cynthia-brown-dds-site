@@ -992,15 +992,19 @@
         "source": "web-analytics"
       },
       "ai_bot_hits": {
-        "total": 19,
+        "total": 20,
         "by_bot": {
           "ChatGPT-User (ChatGPT fetch)": 3,
           "OAI-SearchBot (ChatGPT search)": 4,
           "Amazonbot": 2,
-          "PerplexityBot": 5,
+          "PerplexityBot": 6,
           "GPTBot (OpenAI training)": 4,
           "DuckAssistBot": 1
         }
+      },
+      "window": {
+        "since": "2026-12-22T20:13:28.130Z",
+        "until": "2026-12-23T20:13:28.130Z"
       }
     }
   }
