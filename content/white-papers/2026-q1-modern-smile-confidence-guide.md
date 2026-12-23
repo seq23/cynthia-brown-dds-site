@@ -44,7 +44,7 @@
     }
   ],
   "queryClusterId": "black-women-confidence-care",
-  "quickAnswer": "A long-form guide for informed, confidence-centered dental decisions. Treatment decisions should be discussed with a licensed dental professional after an exam. This is general education only, not diagnosis or a treatment recommendation. It is designed to help patients slow down decisions, understand common options, prepare better appointment questions, and remember that treatment recommendations require an exam with a licensed dental professional.",
+  "quickAnswer": "Start with the foundation: an exam, gum evaluation, existing dental work, bite, sensitivity and medical history. Then separate urgent care from elective care, define your real goal, and ask about maintenance, cost and sequencing. The most dramatic, fastest or most expensive option is not automatically the best one.",
   "usefulTakeaway": "Start with a real exam, ask clear questions, and make dental decisions from health, timing, and confidence instead of internet pressure.",
   "faqs": [
     {

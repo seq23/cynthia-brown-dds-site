@@ -45,4 +45,5 @@ The head/schema validator also checks every built local img src exists and is at
 Added 23 Dec 2026: `validate_public_text.js` reads the built public resource pages: no schedule, word
 count, status or query-cluster notes (those print on the noindex review pages only), "Quick answer"
 once, and each stored `quickAnswer` equal to the whole section in the article body (it had been cut
-off at about 600 characters). A comparison in an article body is written as a pipe table.
+off at about 600 characters). A comparison in an article body is written as a pipe table. No two articles may
+share a `quickAnswer` once each title is taken out, and none may be empty.

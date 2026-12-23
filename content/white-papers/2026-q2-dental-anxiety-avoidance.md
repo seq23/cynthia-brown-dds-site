@@ -44,7 +44,7 @@
     }
   ],
   "queryClusterId": "black-women-confidence-care",
-  "quickAnswer": "A long-form guide for informed, confidence-centered dental decisions. Treatment decisions should be discussed with a licensed dental professional after an exam. This is general education only, not diagnosis or a treatment recommendation. It is designed to help patients slow down decisions, understand common options, prepare better appointment questions, and remember that treatment recommendations require an exam with a licensed dental professional.",
+  "quickAnswer": "If you are anxious, say so. You can ask for explanations before each step, breaks during care, a slower conversation about options, written estimates and time to think before elective work. If embarrassment keeps you postponing, book an information visit and let the facts replace the fear.",
   "usefulTakeaway": "Start with a real exam, ask clear questions, and make dental decisions from health, timing, and confidence instead of internet pressure.",
   "faqs": [
     {
