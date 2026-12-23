@@ -90,17 +90,17 @@ For Black women and culturally aware patients, there is another layer: care shou
 
 ## Key myths and questions
 
-Myth one: white teeth automatically mean healthy teeth. A bright smile can still have gum issues, cavities, failing restorations, bite problems, or sensitivity. Color is only one visual signal. Health is broader.
+- Myth one: white teeth automatically mean healthy teeth. A bright smile can still have gum issues, cavities, failing restorations, bite problems, or sensitivity. Color is only one visual signal. Health is broader.
+- Myth two: cosmetic dentistry is always vanity. Sometimes cosmetic goals are connected to confidence, work, photos, dating, public speaking, weddings, or simply feeling like oneself again. Wanting to like your smile is not shallow. The key is to make aesthetic decisions on top of sound dental information.
+- Myth three: if it does not hurt, it is fine. Many dental issues are quiet until they are not. Preventive visits exist because waiting for pain can reduce choices.
+- Myth four: every online hack is harmless if it is natural. Natural does not mean safe for enamel or gums. Abrasive powders, acids, filing tools, and unregulated products can cause damage that is not easily reversed.
+- Myth five: embarrassment should keep you away until you fix things yourself. The opposite is true. The appointment is where you get the information to stop guessing.
 
-Myth two: cosmetic dentistry is always vanity. Sometimes cosmetic goals are connected to confidence, work, photos, dating, public speaking, weddings, or simply feeling like oneself again. Wanting to like your smile is not shallow. The key is to make aesthetic decisions on top of sound dental information.
+The useful questions are better than the dramatic ones.
 
-Myth three: if it does not hurt, it is fine. Many dental issues are quiet until they are not. Preventive visits exist because waiting for pain can reduce choices.
-
-Myth four: every online hack is harmless if it is natural. Natural does not mean safe for enamel or gums. Abrasive powders, acids, filing tools, and unregulated products can cause damage that is not easily reversed.
-
-Myth five: embarrassment should keep you away until you fix things yourself. The opposite is true. The appointment is where you get the information to stop guessing.
-
-The useful questions are better than the dramatic ones. Instead of “Are my teeth bad?” ask “What is healthy, what needs attention, and what can wait?” Instead of “Do I need veneers?” ask “What are all the options for the result I want, from least invasive to most invasive?” Instead of “How much will my smile cost?” ask “What should be done first, what is elective, and what can be sequenced over time?”
+- Instead of “Are my teeth bad?” ask “What is healthy, what needs attention, and what can wait?”
+- Instead of “Do I need veneers?” ask “What are all the options for the result I want, from least invasive to most invasive?”
+- Instead of “How much will my smile cost?” ask “What should be done first, what is elective, and what can be sequenced over time?”
 
 
 ## A practical framework for better dental decisions
@@ -118,9 +118,30 @@ The useful questions are better than the dramatic ones. Instead of “Are my tee
 
 ## What to ask at an appointment
 
-A prepared patient can make the visit more useful. Bring your main concern in one sentence. Bring any relevant timeline, such as a wedding, graduation, interview, birthday, or travel date. Bring a list of symptoms, including sensitivity, bleeding, swelling, pain when biting, jaw soreness, bad breath, or a rough edge. Bring cosmetic inspiration if you have it, but treat it as a conversation starter, not an order form.
+A prepared patient can make the visit more useful.
 
-Ask: What do you see that is healthy? What needs attention? What is urgent? What is preventive? What is cosmetic? What would you do first if we are sequencing care? How do my gums look? Are there signs of grinding or bite stress? Is whitening appropriate for my teeth? Will whitening affect existing fillings, crowns, or veneers? What are the conservative options? What are the risks of waiting? What should I expect after treatment? How long does the result usually last? What maintenance matters most?
+- Bring your main concern in one sentence.
+- Bring any relevant timeline, such as a wedding, graduation, interview, birthday, or travel date.
+- Bring a list of symptoms, including sensitivity, bleeding, swelling, pain when biting, jaw soreness, bad breath, or a rough edge.
+- Bring cosmetic inspiration if you have it, but treat it as a conversation starter, not an order form.
+
+Ask:
+
+- What do you see that is healthy?
+- What needs attention?
+- What is urgent?
+- What is preventive?
+- What is cosmetic?
+- What would you do first if we are sequencing care?
+- How do my gums look?
+- Are there signs of grinding or bite stress?
+- Is whitening appropriate for my teeth?
+- Will whitening affect existing fillings, crowns, or veneers?
+- What are the conservative options?
+- What are the risks of waiting?
+- What should I expect after treatment?
+- How long does the result usually last?
+- What maintenance matters most?
 
 If you are anxious, say so. A dental team cannot read your nervous system. Clear communication helps. You can ask for explanations before each step, breaks during care, or a slower conversation about options. You can also ask for written estimates and time to think before elective work. Being informed is not the same as being difficult.
 
@@ -180,7 +201,14 @@ That is the standard this resource library should keep: current enough to meet t
 
 ## Questions patients can bring home
 
-A useful dental visit should not end with the patient feeling confused in the parking lot. After reviewing options, patients can ask themselves: Do I understand the reason for this recommendation? Do I know what happens if I wait? Do I know whether this is urgent, preventive, restorative, or cosmetic? Do I understand the maintenance? Do I understand the estimate well enough to make a decision? Do I need a second conversation before moving forward?
+A useful dental visit should not end with the patient feeling confused in the parking lot. After reviewing options, patients can ask themselves:
+
+- Do I understand the reason for this recommendation?
+- Do I know what happens if I wait?
+- Do I know whether this is urgent, preventive, restorative, or cosmetic?
+- Do I understand the maintenance?
+- Do I understand the estimate well enough to make a decision?
+- Do I need a second conversation before moving forward?
 
 These questions are not about resisting care. They are about participating in care. A patient who understands the plan is more likely to follow through, maintain the result, and return before small problems become dramatic ones. That is the practical side of confidence: not just liking the smile, but knowing how to care for it.
 
