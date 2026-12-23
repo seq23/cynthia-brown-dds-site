@@ -1,0 +1,100 @@
+{
+  "h1": "Who is Cynthia Brown DDS?",
+  "title_lead": "Cynthia Brown DDS",
+  "meta_description": "Learn about Cynthia Brown DDS, a dental practice serving Olive Branch, Southaven, and the Memphis area with preventive, restorative, and cosmetic care.",
+  "direct_answer": "Cynthia Brown DDS is a dental practice serving adults in Olive Branch, Southaven, and the greater Memphis area. The practice offers preventive care, restorative care, cosmetic dentistry, emergency dental care, dentures and implants, and whitening. Every treatment decision starts with an exam by a licensed dental professional.",
+  "sections": [
+    {
+      "heading": "What services does the practice offer?",
+      "paragraphs": [
+        "Cynthia Brown DDS provides care for adults in Olive Branch, Southaven, and nearby Memphis communities. Services include preventive care, restorative care, cosmetic dentistry, emergency dental care, dentures and implants, and whitening. If you have not seen a dentist in years, you are welcome here without judgment. A licensed dental professional will examine your mouth before recommending any treatment."
+      ],
+      "bullets": [
+        "Preventive care",
+        "Restorative care",
+        "Cosmetic dentistry",
+        "Emergency dental care",
+        "Dentures and implants",
+        "Whitening"
+      ]
+    },
+    {
+      "heading": "Where is the office located?",
+      "paragraphs": [
+        "The practice serves patients from Olive Branch, Southaven, and the Memphis area. One office location is at 50 Goodman Rd W in Southaven, MS. You can also book a visit in Olive Branch. No hours are listed here, so contact the office directly to ask about scheduling and availability."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What if it has been a while since your last visit?",
+      "paragraphs": [
+        "Returning to the dentist after time away can feel stressful. The practice welcomes patients who have delayed care. No one will shame you for the condition of your teeth. The first step is usually an exam so a licensed dental professional can understand your current oral health and talk through options that fit your needs."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What about nervous patients and cosmetic questions?",
+      "paragraphs": [
+        "If you feel anxious about dental care, let the team know before your visit. Many people share that feeling, and the office can discuss ways to help you feel more comfortable. For those curious about whitening or other cosmetic options, an exam comes first. A licensed dental professional can explain what may be appropriate for your mouth without promising any specific result."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How do you get started?",
+      "paragraphs": [
+        "Booking a visit is the first step. You can schedule in Olive Branch or Southaven. Bring your questions about preventive care, restorative treatment, cosmetic dentistry, or whitening. The practice will help you understand the next steps after an exam by a licensed dental professional."
+      ],
+      "bullets": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does the practice see new patients who have not visited a dentist in years?",
+      "a": "Yes. The practice welcomes adults returning to dental care after time away. There is no judgment, and an exam by a licensed dental professional comes before any treatment plan. The dentist will check your teeth and gums. You can ask questions during the visit. A care plan follows the exam. The team will explain each step clearly. You may book an appointment today."
+    },
+    {
+      "q": "Can I book a visit in Olive Branch?",
+      "a": "Yes. The practice invites readers to book a visit in Olive Branch or Southaven. Contact the office to ask about available appointment times. You may call the clinic directly. The staff will help you pick a day. They will confirm the time with you. A visit can be set soon. The office is ready to assist."
+    },
+    {
+      "q": "Is whitening available at this practice?",
+      "a": "Whitening is listed among the services offered. A licensed dental professional must examine your teeth first to discuss whether it may be appropriate for you. The exam checks your oral health. The dentist will explain the options. You can decide after the review. The team will answer your questions. A plan is made for you."
+    },
+    {
+      "q": "Where is the Southaven office?",
+      "a": "One office is located at 50 Goodman Rd W in Southaven, MS. The practice serves Olive Branch, Southaven, and the Memphis area. Patients from nearby towns may visit. The location is easy to find. You can call for directions. The team welcomes new patients. Appointments are available at this site."
+    }
+  ],
+  "facts_heading": "Helpful information to know before your visit",
+  "facts": [
+    {
+      "claim": "Brushing twice a day with fluoride toothpaste and cleaning between teeth daily helps prevent cavities and gum disease.",
+      "source_url": "https://www.cdc.gov/oral-health/prevention/oral-health-tips-for-adults.html",
+      "source_name": "CDC",
+      "verified": true,
+      "checked_status": 200
+    },
+    {
+      "claim": "Gum disease is an infection of the tissues that hold your teeth in place and can lead to tooth loss if untreated.",
+      "source_url": "https://www.nidcr.nih.gov/health-info/gum-disease",
+      "source_name": "NIDCR",
+      "verified": true,
+      "checked_status": 200
+    },
+    {
+      "claim": "A knocked-out tooth is a dental emergency, and seeing a dentist quickly improves the chance of saving it.",
+      "source_url": "https://medlineplus.gov/ency/article/000058.htm",
+      "source_name": "MedlinePlus",
+      "verified": true,
+      "checked_status": 200
+    },
+    {
+      "claim": "Tooth whitening products can cause tooth sensitivity or gum irritation in some people.",
+      "source_url": "https://www.mouthhealthy.org/all-topics-a-z/teeth-whitening",
+      "source_name": "ADA MouthHealthy",
+      "verified": true,
+      "checked_status": 200
+    }
+  ],
+  "language": "en"
+}
