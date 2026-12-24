@@ -1638,8 +1638,25 @@
           "after_hash": "875b2ba2328908c81c6dda331dec637d731d50bbf2c4264c5f4425f766e8d5cc"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-12-10"
+      "checks": {
+        "w2": {
+          "at": "2026-12-24",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 8.3,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-12-10",
+      "inspected_at": "2026-12-24",
+      "indexed": true,
+      "indexed_at": "2026-12-24",
+      "winner": "2026-12-24"
     },
     {
       "slug": "dentist-southaven-ms-church-rd",
@@ -1686,8 +1703,25 @@
           "after_hash": "4b4b529d4d99a8861b3174262280375138083d4430ae7e54f2a36943c4d7c989"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-12-10"
+      "checks": {
+        "w2": {
+          "at": "2026-12-24",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 5,
+          "position": 9.6,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-12-10",
+      "inspected_at": "2026-12-24",
+      "indexed": true,
+      "indexed_at": "2026-12-24",
+      "winner": "2026-12-24"
     },
     {
       "slug": "dentist-southaven-ms-accepting-payment-plans",
@@ -1734,8 +1768,25 @@
           "after_hash": "fa6615306a9bda3bb82e0283690cefa3f42d1880c057b7fb7c38fda02432fde6"
         }
       ],
-      "checks": {},
-      "indexnow_at": "2026-12-10"
+      "checks": {
+        "w2": {
+          "at": "2026-12-24",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 4,
+          "position": 7.8,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w2",
+          "lane": "striking",
+          "top3": false
+        }
+      },
+      "indexnow_at": "2026-12-10",
+      "inspected_at": "2026-12-24",
+      "indexed": true,
+      "indexed_at": "2026-12-24",
+      "winner": "2026-12-24"
     },
     {
       "slug": "50-goodman-rd-w-southaven-ms-38671",
@@ -2061,7 +2112,8 @@
         "b1 title is 28 chars (aim 30-65)",
         "b1 title does not put the search first",
         "b5 FAQ answer is 63 words (aim 40-60): \"Does the practice see new patients who have not vi\""
-      ]
+      ],
+      "indexnow_at": "2026-12-24"
     },
     {
       "slug": "ortho-one-olive-branch-ms",
@@ -2123,7 +2175,8 @@
         "left": [
           "filler: \"book a visit in olive branch or southaven\" appears 4 times"
         ]
-      }
+      },
+      "indexnow_at": "2026-12-24"
     }
   ],
   "dropped": [
