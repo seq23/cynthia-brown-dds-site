@@ -1015,15 +1015,19 @@
         "source": "web-analytics"
       },
       "ai_bot_hits": {
-        "total": 10,
+        "total": 12,
         "by_bot": {
           "Meta-ExternalAgent": 2,
           "OAI-SearchBot (ChatGPT search)": 2,
           "Amazonbot": 1,
-          "PerplexityBot": 1,
+          "PerplexityBot": 3,
           "GPTBot (OpenAI training)": 3,
           "DuckAssistBot": 1
         }
+      },
+      "window": {
+        "since": "2026-12-23T19:45:36.709Z",
+        "until": "2026-12-24T19:45:36.709Z"
       }
     }
   }
