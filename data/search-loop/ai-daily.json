@@ -1029,6 +1029,22 @@
         "since": "2026-12-23T19:45:36.709Z",
         "until": "2026-12-24T19:45:36.709Z"
       }
+    },
+    "2026-12-25": {
+      "ai_visitors": {
+        "total": 0,
+        "by_engine": {},
+        "by_path": {},
+        "source": "web-analytics"
+      },
+      "ai_bot_hits": {
+        "total": 7,
+        "by_bot": {
+          "OAI-SearchBot (ChatGPT search)": 3,
+          "Amazonbot": 2,
+          "PerplexityBot": 2
+        }
+      }
     }
   }
 }
