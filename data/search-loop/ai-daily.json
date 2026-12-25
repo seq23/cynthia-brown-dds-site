@@ -1038,12 +1038,15 @@
         "source": "web-analytics"
       },
       "ai_bot_hits": {
-        "total": 7,
+        "total": 6,
         "by_bot": {
           "OAI-SearchBot (ChatGPT search)": 3,
-          "Amazonbot": 2,
-          "PerplexityBot": 2
+          "Amazonbot": 3
         }
+      },
+      "window": {
+        "since": "2026-12-24T19:42:05.173Z",
+        "until": "2026-12-25T19:42:05.173Z"
       }
     }
   }
