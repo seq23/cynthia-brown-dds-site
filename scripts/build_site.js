@@ -145,7 +145,7 @@ function articlePage(item, isPreview = false) {
   const statusNote = isPreview ? `<p class="disclaimer"><strong>Preview status:</strong> ${esc(item.meta.status)}. This draft is for review only and is not linked from the public resources archive until approved and date-gated.</p>` : '';
   const quick = item.meta.quickAnswer ? `<section class="quick-answer"><h2>Quick answer</h2><p>${esc(item.meta.quickAnswer)}</p></section>` : '';
   const takeaway = item.meta.usefulTakeaway ? `<aside class="useful-takeaway"><strong>Useful takeaway:</strong> ${esc(item.meta.usefulTakeaway)}</aside>` : '';
-  const faqs = Array.isArray(item.meta.faqs) && item.meta.faqs.length ? `<section class="faq-block"><h2>Questions patients often ask</h2>${item.meta.faqs.map(f => `<details><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('')}</section>` : '';
+  const faqs = Array.isArray(item.meta.faqs) && item.meta.faqs.length ? `<section class="faq-block"><h2>What do patients often ask?</h2>${item.meta.faqs.map(f => `<details><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('')}</section>` : '';
   // Internal notes belong on the noindex review page only (23 Dec 2026).
   const trace = isPreview && item.meta.queryClusterId ? `<p class="source-note"><strong>Query cluster:</strong> ${esc(item.meta.queryClusterId)}</p>` : '';
   const dated = isPreview ? `<p><strong>Scheduled:</strong> ${esc(item.meta.scheduledAt)} · <strong>${item.wordCount} words</strong></p>` : dateLine(item);
