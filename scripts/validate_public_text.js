@@ -43,8 +43,11 @@ for (const page of pages) {
   if (!item) continue;
   articles += 1;
   if (item.meta.queryClusterId && html.replace(/<script[\s\S]*?<\/script>/g, '').includes(item.meta.queryClusterId)) fail.push(`${rel}: shows the query cluster id`);
-  const answers = html.split('<h2>Quick answer</h2>').length - 1;
-  if (answers > 1) fail.push(`${rel}: prints "Quick answer" ${answers} times`);
+  const headings = [...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map(h => h[1].trim());
+  const answers = headings.filter(h => /quick answer/i.test(h)).length;
+  if (answers > 1) fail.push(`${rel}: prints the quick answer heading ${answers} times`);
+  // Search check b3: article section headings are the questions people ask.
+  for (const h of headings) if (!h.endsWith('?')) fail.push(`${rel}: heading is not a question: "${h}"`);
 }
 if (!articles) fail.push('no built resource article was read (run the build first)');
 if (fail.length) { for (const f of fail) console.error(`FAIL: ${f}`); process.exit(1); }
