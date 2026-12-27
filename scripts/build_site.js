@@ -143,7 +143,7 @@ function pageHero(title, copy, opts = {}) { return `<section class="page-hero se
 function articlePage(item, isPreview = false) {
   const isWhite = item.meta.type === 'quarterly_white_paper';
   const statusNote = isPreview ? `<p class="disclaimer"><strong>Preview status:</strong> ${esc(item.meta.status)}. This draft is for review only and is not linked from the public resources archive until approved and date-gated.</p>` : '';
-  const quick = item.meta.quickAnswer ? `<section class="quick-answer"><h2>Quick answer</h2><p>${esc(item.meta.quickAnswer)}</p></section>` : '';
+  const quick = item.meta.quickAnswer ? `<section class="quick-answer"><h2>What is the quick answer?</h2><p>${esc(item.meta.quickAnswer)}</p></section>` : '';
   const takeaway = item.meta.usefulTakeaway ? `<aside class="useful-takeaway"><strong>Useful takeaway:</strong> ${esc(item.meta.usefulTakeaway)}</aside>` : '';
   const faqs = Array.isArray(item.meta.faqs) && item.meta.faqs.length ? `<section class="faq-block"><h2>What do patients often ask?</h2>${item.meta.faqs.map(f => `<details><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p></details>`).join('')}</section>` : '';
   // Internal notes belong on the noindex review page only (23 Dec 2026).
