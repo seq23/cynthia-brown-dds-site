@@ -1,0 +1,79 @@
+{
+  "schema": "search-loop-week-v1",
+  "week": "2026-W53",
+  "site": "cynthiabrowndds.com",
+  "tier": "friend",
+  "generated_at": "2026-12-28T13:30:20.527Z",
+  "state": "running",
+  "published": 3,
+  "indexed": 25,
+  "pace": 10,
+  "ai_visitors": 0,
+  "ai_bot_hits": 91,
+  "conversions": "not read: no conversion source configured for this site (form fills / checkouts)",
+  "wins": 3,
+  "undone": 0,
+  "merged": 0,
+  "held_by_cap": 48,
+  "redirected": [
+    {
+      "query": "pediatric dentist olive branch ms",
+      "strengthen": "https://cynthiabrowndds.com/questions/dentist-olive-branch-mississippi/",
+      "matched_by": "high token overlap (0.60 >= 0.6)",
+      "at": "2026-12-22"
+    }
+  ],
+  "cap": {
+    "max_live_pages": 31,
+    "live": 31,
+    "room": 0,
+    "why": "up from 28 to 31: Google impressions 883 in the last 28 days beat 555 in the 28 before"
+  },
+  "notes": [
+    "AI totals cover 7 measured day(s): 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-25, 2026-12-26, 2026-12-27, 2026-12-28. Unread days are excluded, never zero-filled. Bot counts are requests, not people; referrals come from aggregate hostname-only analytics."
+  ],
+  "lanes": {
+    "ratio": {
+      "can_be_one": 2,
+      "striking": 1
+    },
+    "can_be_one": {
+      "pages": 8,
+      "measured": 2,
+      "top3": 0,
+      "hit_rate": 0
+    },
+    "striking": {
+      "pages": 23,
+      "measured": 23,
+      "top3": 0,
+      "hit_rate": 0
+    },
+    "weights": {
+      "neighbour": 35,
+      "unanswered": 30,
+      "weak_top10": 40,
+      "demand": 10
+    },
+    "weight_changes": [],
+    "competition": "ok: 15 top-10 read(s) via brave"
+  },
+  "ai_misses": {
+    "read": "not read: no BOSS_OPEN_LOOPS_TOKEN in this run (pass it in the caller's secrets: block)",
+    "week": null,
+    "misses": 0,
+    "strengthened": [],
+    "new_candidates": [],
+    "skipped": [],
+    "rejected": [],
+    "could_not_tell": 6
+  },
+  "comparison": {
+    "pulled": "ok: 0 row(s)",
+    "candidates": 0,
+    "confirmed": "not read: free-model screen (every $0 lane of kind 4 is out — workers_ai_cf2: Workers AI daily allowance used (AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers ) (openrouter_free:nemotron-3-ultra-550b-a55b:free:http_503, openrouter_free:nemotron-3.5-super-vl:free:empty, workers_ai_cf2:llama-3.3-70b-instruct-fp8-fast:allowance used); nothing was generated and no paid model was tried); no comparison priority this run",
+    "queued": []
+  },
+  "seeds": "not read: this site has no seeds in its config",
+  "run_url": "https://github.com/seq23/cynthia-brown-dds-site/actions/runs/52297550168"
+}
