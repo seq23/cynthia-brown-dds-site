@@ -1118,12 +1118,17 @@
         "source": "web-analytics"
       },
       "ai_bot_hits": {
-        "total": 8,
+        "total": 9,
         "by_bot": {
           "OAI-SearchBot (ChatGPT search)": 2,
           "Amazonbot": 4,
-          "PerplexityBot": 2
+          "PerplexityBot": 2,
+          "GPTBot (OpenAI training)": 1
         }
+      },
+      "window": {
+        "since": "2026-12-28T13:34:41.663Z",
+        "until": "2026-12-29T13:34:41.663Z"
       }
     }
   }
