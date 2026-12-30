@@ -49,6 +49,20 @@
         "Mention any respiratory conditions or allergies you experience.",
         "Ask about expected recovery times after your appointment."
       ]
+    },
+    {
+      "heading": "Can a dentist prescribe diazepam, Xanax, or Zofran for a dental visit?",
+      "paragraphs": [
+        "Dentists who hold a valid DEA registration can prescribe certain medications for dental-related anxiety or nausea, but the specific drug depends on state regulations, the dentist's training, and your health history. Benzodiazepines such as diazepam or alprazolam (Xanax) are sometimes prescribed as a single dose to take before an appointment. Anti-nausea medications like ondansetron (Zofran) may be considered if anxiety triggers gagging or vomiting. However, not every dental office offers these options, and many providers prefer to manage anxiety with in-office sedation methods such as nitrous oxide or oral sedatives administered at the visit. A dentist will review your current medications, medical conditions, and allergy history before deciding if a prescription is appropriate. If you are already taking anxiety medication prescribed by another clinician, it is important to disclose that information so the dental team can plan safely."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What if I need a house call or have severe dental phobia?",
+      "paragraphs": [
+        "Some dental practices offer house calls or hospital-based care for patients who cannot tolerate a traditional office setting due to severe anxiety, medical complexity, or mobility limitations. These arrangements typically involve coordination with a physician or anesthesiologist and may include deeper levels of sedation or general anesthesia. Availability varies widely by location and provider. If leaving home for dental care feels impossible, ask the dental office whether they partner with mobile dentistry services or hospital dental programs. A preliminary phone consultation can help the team understand your needs and outline what options exist in your area. Even if a house call is not available, many offices can schedule longer visits, quiet appointment times, or gradual exposure appointments to help you build comfort at your own pace."
+      ],
+      "bullets": []
     }
   ],
   "faq": [
@@ -71,6 +85,10 @@
     {
       "q": "Can a dentist prescribe anxiety meds for my visit?",
       "a": "Yes, oral conscious sedation is a method where a licensed dentist prescribes medication to help you relax. Before any medication is prescribed, a dental professional must perform a complete clinical evaluation of your health history. This ensures the chosen method is safe and appropriate for your specific health background and dental needs."
+    },
+    {
+      "q": "Will a dentist prescribe anxiety medication at my first visit?",
+      "a": "A dentist may prescribe a pre-appointment sedative after reviewing your health history and discussing your anxiety. This decision is made case by case and requires an exam. Some offices prefer to use in-office sedation instead of a take-home prescription."
     }
   ],
   "facts": [

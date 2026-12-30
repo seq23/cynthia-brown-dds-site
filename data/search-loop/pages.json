@@ -1463,6 +1463,18 @@
           "checkpoint": "w4",
           "lane": "striking",
           "top3": false
+        },
+        "w8": {
+          "at": "2026-12-30",
+          "source": "search_console",
+          "clicks": 0,
+          "impressions": 0,
+          "position": null,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w8",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1533,6 +1545,18 @@
           "checkpoint": "w4",
           "lane": "striking",
           "top3": false
+        },
+        "w8": {
+          "at": "2026-12-30",
+          "source": "search_console",
+          "clicks": 2,
+          "impressions": 297,
+          "position": 10.8,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w8",
+          "lane": "striking",
+          "top3": false
         }
       },
       "gate_notes": [
@@ -1546,7 +1570,7 @@
       "indexed": true,
       "indexed_at": "2026-11-18",
       "winner": "2026-11-18",
-      "modified_at": "2026-12-18",
+      "modified_at": "2026-12-30",
       "refreshed": {
         "at": "2026-12-18",
         "changes": [
@@ -1554,6 +1578,28 @@
         ],
         "before_hash": "0adfdf1149261d0e73b3df98af69c6721a29f2d7d315cf3e32df52c14de59737",
         "after_hash": "d148aa78e2f7a35815217b1de0c765e83f9b9ec6c1c562ac81ec659d535a0fae"
+      },
+      "strengthen": {
+        "at": "2026-12-30",
+        "before_hash": "0e257a7f8a21e66b9409fe5180a2f6e665376faed3ef0678ecf2ba559a91707b",
+        "after_hash": "4f4e3ce7195417f86c4aa77b988f697d089055a7855755892d7b04f022c9570c",
+        "baseline_position": 10.8,
+        "queries": [
+          "can a dentist prescribe anxiety medication",
+          "can a dentist prescribe diazepam?",
+          "can a dentist prescribe zofran",
+          "can dentist give you something for anxiety",
+          "can dentist prescribe anxiety meds",
+          "can dentist prescribe xanax",
+          "can dentist prescribe zofran",
+          "can dentists prescribe diazepam",
+          "can dentists prescribe xanax",
+          "can dentists prescribe zofran",
+          "dental anxiety drugs",
+          "dental anxiety medication",
+          "dentist anxiety medication",
+          "house call dentist xanax"
+        ]
       }
     },
     {
@@ -1615,6 +1661,18 @@
           "ai_visits_today": 0,
           "indexed": true,
           "checkpoint": "w4",
+          "lane": "striking",
+          "top3": false
+        },
+        "w8": {
+          "at": "2026-12-30",
+          "source": "search_console",
+          "clicks": 2,
+          "impressions": 93,
+          "position": 10.3,
+          "ai_visits_today": 0,
+          "indexed": true,
+          "checkpoint": "w8",
           "lane": "striking",
           "top3": false
         }
@@ -1828,7 +1886,11 @@
       "inspected_at": "2026-12-29",
       "indexed": true,
       "indexed_at": "2026-12-15",
-      "winner": "2026-12-15"
+      "winner": "2026-12-15",
+      "refreshed": {
+        "at": "2026-12-30",
+        "changes": []
+      }
     },
     {
       "slug": "dentist-olive-branch-ms-hacks-cross",
@@ -2525,7 +2587,8 @@
         "left": [
           "filler: \"preventive care such as routine cleanings and exams\" appears 4 times"
         ]
-      }
+      },
+      "indexnow_at": "2026-12-30"
     },
     {
       "slug": "8179-mcgregor-crossing-olive-branch-ms",
@@ -2583,7 +2646,8 @@
       ],
       "extra_queries": [
         "mcgregor crossing olive branch ms 38654"
-      ]
+      ],
+      "indexnow_at": "2026-12-30"
     },
     {
       "slug": "dentist-hernando-ms",
@@ -2629,7 +2693,8 @@
           "after_hash": "9bf39c205593ba272d4b7f734fcb3dda349db0dc6350f4a01bf4bc857f96b011"
         }
       ],
-      "checks": {}
+      "checks": {},
+      "indexnow_at": "2026-12-30"
     },
     {
       "slug": "dentist-memphis-ms",
@@ -2677,7 +2742,8 @@
       "checks": {},
       "gate_notes": [
         "b2 meta description is 106 chars (aim 120-160)"
-      ]
+      ],
+      "indexnow_at": "2026-12-30"
     }
   ],
   "dropped": [
