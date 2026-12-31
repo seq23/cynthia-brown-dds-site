@@ -4,7 +4,7 @@
   "type": "quarterly_white_paper",
   "title": "The Year-End Oral Health Planning Guide: Benefits, Budgets, Emergencies, and Next-Year Smile Goals",
   "slug": "year-end-oral-health-planning",
-  "status": "approved",
+  "status": "published",
   "scheduledAt": "2026-12-31",
   "summary": "A long-form guide for informed, confidence-centered dental decisions.",
   "minimumWords": 2500,
@@ -63,7 +63,8 @@
   "schemaType": "Article",
   "lastReviewed": "2026-06-03",
   "seoTitle": "Year-End Oral Health Planning",
-  "seoDescription": "Benefits, budgets, urgent symptoms and next-year smile goals, in one place, so year-end dental planning is a short conversation rather than a scramble."
+  "seoDescription": "Benefits, budgets, urgent symptoms and next-year smile goals, in one place, so year-end dental planning is a short conversation rather than a scramble.",
+  "publishedAt": "2026-12-31"
 }
 ---
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:22:01.771Z",
+  "generatedAt": "2026-12-31T17:51:06.652Z",
   "adminSecurityNotice": "The static admin panel is a convenience review dashboard, not real authentication. It must not contain patient data, secrets, or private health information.",
   "items": [
     {
@@ -775,12 +775,12 @@
       "type": "quarterly_white_paper",
       "title": "The Year-End Oral Health Planning Guide: Benefits, Budgets, Emergencies, and Next-Year Smile Goals",
       "slug": "year-end-oral-health-planning",
-      "status": "approved",
+      "status": "published",
       "scheduledAt": "2026-12-31",
       "wordCount": 2541,
       "minimumWords": 2500,
       "validationPassed": true,
-      "publicPath": null,
+      "publicPath": "/resources/white-papers/year-end-oral-health-planning/",
       "previewPath": "/previews/resources/white-papers/year-end-oral-health-planning/",
       "githubEditUrl": "https://github.com/seq23/cynthia-brown-dds-site/edit/main/content/white-papers/2026-q4-year-end-oral-health-planning.md",
       "sourceBasis": [
